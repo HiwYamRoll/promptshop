@@ -203,6 +203,17 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                 แอด LINE ขอตัวอย่างฟรี
                 <ExternalLink className="h-4 w-4" />
               </a>
+              {AGENCY_CONFIG.contactMessengerUrl && (
+                <a
+                  href={AGENCY_CONFIG.contactMessengerUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-2xl bg-[#1877F2] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#1465d1]"
+                >
+                  เพจ Facebook
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              )}
               <button
                 type="button"
                 onClick={handleCopyLineId}
@@ -588,16 +599,31 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
           {AGENCY_CONFIG.brandName} ({AGENCY_CONFIG.brandNameTh})
         </p>
         <p className="mt-1">เว็บหน้าร้าน เมนู QR และระบบจองคิวเข้า LINE สำหรับธุรกิจไทย • จ่ายครั้งเดียว ไม่มีรายเดือน</p>
-        <p className="mt-2 font-semibold text-emerald-800">
-          ติดต่อสอบถาม / ขอตัวอย่างเว็บฟรี — LINE ID:{' '}
-          <a
-            href={AGENCY_CONFIG.contactLineUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="underline hover:text-emerald-600"
-          >
-            {AGENCY_CONFIG.contactLineId}
-          </a>
+        <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">
+          <span>
+            LINE ID:{' '}
+            <a
+              href={AGENCY_CONFIG.contactLineUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="underline hover:text-emerald-600"
+            >
+              {AGENCY_CONFIG.contactLineId}
+            </a>
+          </span>
+          {AGENCY_CONFIG.contactMessengerUrl && (
+            <span>
+              •{' '}
+              <a
+                href={AGENCY_CONFIG.contactMessengerUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="text-[#1877F2] underline hover:text-blue-700"
+              >
+                Facebook Page: PromptShop Studio
+              </a>
+            </span>
+          )}
         </p>
       </footer>
     </div>

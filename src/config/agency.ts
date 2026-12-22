@@ -33,7 +33,7 @@ export const AGENCY_CONFIG: AgencyConfig = {
   contactLineId: 'nuwissanu251148',
   contactLineUrl: 'https://line.me/ti/p/~nuwissanu251148',
   contactLineOaId: '',
-  contactMessengerUrl: '',
+  contactMessengerUrl: 'https://www.facebook.com/profile.php?id=61598107132438',
   publicBaseUrl: 'https://hiwyamroll.github.io/promptshop',
   masterSheetTemplateUrl: '',
   packages: [
