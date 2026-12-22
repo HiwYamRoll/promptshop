@@ -1,0 +1,84 @@
+{
+  "slug": "siam-pool-villa",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "สยาม คาบาน่า พูลวิลล่า หัวหิน",
+  "nameEn": "Siam Cabana Pool Villa Hua Hin",
+  "tagline": "พูลวิลล่าส่วนตัวสไตล์ทรอปิคอลโมเดิร์น สระน้ำเกลือขนาดใหญ่ 10 เมตร ใกล้ทะเลหัวหินเพียง 7 นาที",
+  "taglineEn": "Private tropical modern pool villa with 10m saltwater infinity pool, 7 mins from Hua Hin beach.",
+  "categoryLabel": "Private Pool Villa • Hua Hin",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "ซอยหัวหิน 102 ตำบลหนองแก อำเภอหัวหิน จังหวัดประจวบคีรีขันธ์",
+  "district": "หัวหิน • ประจวบคีรีขันธ์",
+  "openHours": "เช็กอิน 14:00 น. • เช็กเอาต์ 11:00 น. (แอดมินตอบแชท 08:00–22:00 น.)",
+  "phone": "081-000-7788",
+  "lineOaId": "@siamvillademo",
+  "lineUrl": "https://line.me/R/ti/p/@siamvillademo",
+  "googleMapsUrl": "https://maps.google.com/?q=Hua+Hin+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "สยาม คาบาน่า วิลล่า (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "สระว่ายน้ำระบบเกลือ 4×10 ม. พร้อมจากุซซี่และห่วงยางแฟนซี",
+    "คาราโอเกะลำโพง Marshall + โต๊ะพูล + เตาปิ้งย่าง BBQ ครบชุด",
+    "ครัวไทย-ฝรั่งพร้อมอุปกรณ์ทำอาหาร ไมโครเวฟ และน้ำแข็งฟรี 2 กระสอบ",
+    "จอดรถในรั้วบ้านได้ 4 คัน และหน้าบ้านอีก 2 คัน ปลอดภัยมีกล้องวงจรปิด"
+  ],
+  "theme": {
+    "primary": "#0D2C34",
+    "accent": "#D95D39",
+    "surface": "#F6F4EE",
+    "ink": "#0D2C34"
+  },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "villa-3br",
+      "name": "แพ็กเกจ Villa 3 ห้องนอน (เหมาะกับครอบครัว)",
+      "nameEn": "3-Bedroom Private Villa",
+      "subtitle": "พักได้สูงสุด 8 ท่าน (เสริมได้อีก 2 ท่าน)",
+      "priceWeekday": 4900,
+      "priceWeekend": 6900,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "3 ห้องนอน 4 ห้องน้ำ (ห้องน้ำในตัวทุกห้อง)",
+        "ฟรี! น้ำแข็ง 2 กระสอบ + ถ่านปิ้งย่าง 2 ถุง",
+        "คาราโอเกะ YouTube พรีเมียม + Smart TV 65 นิ้ว"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "villa-4br",
+      "name": "แพ็กเกจ Grand Villa 4 ห้องนอน (ปาร์ตี้แก๊งเพื่อน)",
+      "nameEn": "4-Bedroom Grand Pool Villa",
+      "subtitle": "พักได้สูงสุด 12 ท่าน (เสริมได้อีก 4 ท่าน)",
+      "priceWeekday": 6500,
+      "priceWeekend": 8900,
+      "maxGuests": 12,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "4 ห้องนอน 5 ห้องน้ำ + ห้องนั่งเล่นวิวสระเต็มบาน",
+        "โต๊ะพูลมาตรฐาน + เซ็ต BBQ ริมสระ + ห่วงยางแฟนซี",
+        "ฟรี! Floating Breakfast 1 เซ็ต สำหรับจอง 2 คืนขึ้นไป"
+      ],
+      "recommended": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "ใช้เสียงริมสระได้ถึงกี่โมงครับ?",
+      "a": "สามารถเปิดเพลงและสังสรรค์บริเวณสระได้ถึง 22:00 น. หลังจากนั้นสามารถร้องคาราโอเกะและสังสรรค์ต่อในห้องแอร์ปิดประตูได้ตลอดคืนครับ"
+    },
+    {
+      "q": "นำสัตว์เลี้ยงเข้าพักได้ไหม?",
+      "a": "ยินดีต้อนรับน้องหมาพันธุ์เล็กน้ำหนักไม่เกิน 8 กก. ครับ มีค่าทำความสะอาดเพิ่ม 500 บาท/ตัว/คืน (รบกวนไม่พาน้องลงสระว่ายน้ำ)"
+    },
+    {
+      "q": "ขั้นตอนการจองและการชำระมัดจำเป็นอย่างไร?",
+      "a": "โอนมัดจำ 50% เพื่อล็อกวันเข้าพักผ่านบัญชีพร้อมเพย์ที่ตรวจสอบชื่อบัญชีได้ทันที ส่วนที่เหลือ 50% ชำระในวันเช็กอิน พร้อมค่าประกันบ้าน 3,000 บาท (คืนเต็มจำนวนวันเช็กเอาต์หากไม่มีของเสียหาย)"
+    }
+  ]
+}

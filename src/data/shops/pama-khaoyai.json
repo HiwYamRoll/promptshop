@@ -1,0 +1,45 @@
+{
+  "slug": "pama-khaoyai",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "PAMA Khaoyai Pool Villas",
+  "tagline": "หน้าเว็บตัวอย่างเฉพาะกิจสำหรับ PAMA Khaoyai Pool Villas — เปิดดูง่ายบนมือถือ ไม่มีรายเดือน",
+  "categoryLabel": "Private Villa & Service",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "หมูสี • เขาใหญ่ (ปรับใส่ที่อยู่จริงของร้านได้ทันที)",
+  "district": "หมูสี • เขาใหญ่",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 20:00 น.",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "PAMA Khaoyai Pool Villas (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "คำนวณราคาวันธรรมดา-วันหยุดอัตโนมัติ",
+    "ส่งสรุปเช็กวันว่างเข้า LINE ใน 1 คลิก",
+    "สร้าง QR มัดจำพร้อมเพย์ตรงตามยอด",
+    "โหลดไว เหมาะลง Google Maps และยิงแอด"
+  ],
+  "theme": {
+    "primary": "#0D2C34",
+    "accent": "#D95D39",
+    "surface": "#F6F4EE",
+    "ink": "#0D2C34"
+  },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pkg-standard",
+      "name": "แพ็กเกจมาตรฐาน",
+      "subtitle": "ปรับจำนวนผู้เข้าพักและเงื่อนไขได้ตามจริง",
+      "priceWeekday": 4500,
+      "priceWeekend": 6500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "ปรับรายละเอียดสิ่งอำนวยความสะดวกได้ครบ",
+        "แสดงราคาโปร่งใส ลดการตอบแชทซ้ำ"
+      ],
+      "recommended": true
+    }
+  ]
+}

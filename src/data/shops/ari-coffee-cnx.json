@@ -1,0 +1,69 @@
+{
+  "slug": "ari-coffee-cnx",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "Ari.coffee พระสิงห์ เชียงใหม่",
+  "tagline": "หน้าเว็บตัวอย่างเฉพาะกิจสำหรับ Ari.coffee พระสิงห์ เชียงใหม่ — เปิดดูง่ายบนมือถือ ไม่มีรายเดือน",
+  "categoryLabel": "Cafe & Eatery",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "พระสิงห์ • เชียงใหม่ (ปรับใส่ที่อยู่จริงของร้านได้ทันที)",
+  "district": "พระสิงห์ • เชียงใหม่",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 20:00 น.",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Ari.coffee พระสิงห์ เชียงใหม่ (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "สแกน QR ดูเมนูได้ทันทีไม่ต้องโหลดแอป",
+    "กดสั่งเข้า LINE ร้านพร้อม QR พร้อมเพย์",
+    "แก้ราคาเองผ่าน Google Sheet ฟรี"
+  ],
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "items": [
+    {
+      "id": "menu-1",
+      "category": "เมนูซิกเนเจอร์",
+      "name": "เมนูแนะนำประจำร้าน (ปรับแก้ได้)",
+      "price": 95,
+      "description": "สามารถปรับชื่อเมนู รูปภาพ ราคา และกดหมดชั่วคราวเองได้ผ่าน Google Sheet",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "ระดับความหวาน",
+          "required": true,
+          "choices": [
+            {
+              "label": "หวานปกติ",
+              "priceDelta": 0
+            },
+            {
+              "label": "หวานน้อย",
+              "priceDelta": 0
+            },
+            {
+              "label": "ไม่หวาน",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-2",
+      "category": "เครื่องดื่ม",
+      "name": "เครื่องดื่มเย็นสูตรร้าน",
+      "price": 75,
+      "description": "ลูกค้าเลือกตัวเลือกแล้วส่งสรุปออเดอร์เข้า LINE ร้านได้ทันที",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

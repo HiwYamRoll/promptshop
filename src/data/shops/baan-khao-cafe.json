@@ -1,0 +1,191 @@
+{
+  "slug": "baan-khao-cafe",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "บ้านข้าว คาเฟ่ & โรสเตอร์",
+  "nameEn": "Baan Khao Coffee & Roastery",
+  "tagline": "กาแฟคั่วสดเมล็ดดอยช้าง ครัวซองต์เนยฝรั่งเศสอบใหม่ทุกเช้า",
+  "taglineEn": "Small-batch Thai specialty coffee & warm butter pastries baked daily.",
+  "categoryLabel": "Specialty Cafe & Bakery",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "ซอยอารีย์ 4 (ฝั่งเหนือ) พญาไท กรุงเทพฯ (มีที่จอดรถหน้าร้าน 6 คัน)",
+  "district": "อารีย์ • กรุงเทพฯ",
+  "openHours": "เปิดทุกวัน 07:30 – 18:00 น.",
+  "phone": "02-000-8899",
+  "lineOaId": "@baankhaodemo",
+  "lineUrl": "https://line.me/R/ti/p/@baankhaodemo",
+  "googleMapsUrl": "https://maps.google.com/?q=Ari+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "บจก. บ้านข้าว คาเฟ่ (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "คั่วเมล็ดใหม่ทุกสัปดาห์",
+    "มีนมโอ๊ต / นมอัลมอนด์",
+    "สแกนสั่งที่โต๊ะหรือรับหน้าร้านได้ทันที"
+  ],
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "items": [
+    {
+      "id": "bk-dirty",
+      "category": "กาแฟซิกเนเจอร์",
+      "categoryEn": "Signature Coffee",
+      "name": "บ้านข้าว เดอร์ตี้ คอฟฟี่",
+      "nameEn": "Baan Khao Dirty Coffee",
+      "price": 125,
+      "description": "นมเย็นจัดสูตรเฉพาะร้าน ราดช็อตริสเทรตโต้คั่วกลาง หอมคาราเมลนัทตี้ละมุน",
+      "descriptionEn": "Chilled house-blended milk topped with medium-roast ristretto.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "ขายดีอันดับ 1",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "ระดับความหวาน",
+          "nameEn": "Sweetness",
+          "required": true,
+          "choices": [
+            { "label": "หวานสูตรร้าน (แนะนำ)", "labelEn": "House Standard", "priceDelta": 0 },
+            { "label": "หวานน้อย", "labelEn": "Less Sweet", "priceDelta": 0 },
+            { "label": "ไม่หวาน", "labelEn": "Unsweetened", "priceDelta": 0 }
+          ]
+        },
+        {
+          "name": "ชนิดนม",
+          "nameEn": "Milk Choice",
+          "required": true,
+          "choices": [
+            { "label": "นมสดสูตรร้าน", "labelEn": "Fresh Milk", "priceDelta": 0 },
+            { "label": "นมโอ๊ต Oatside", "labelEn": "Oat Milk", "priceDelta": 20 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk-yuzu",
+      "category": "กาแฟซิกเนเจอร์",
+      "categoryEn": "Signature Coffee",
+      "name": "ยูสุ อเมริกาโน่ โทนิค",
+      "nameEn": "Yuzu Espresso Tonic",
+      "price": 130,
+      "description": "เอสเปรสโซ่คั่วอ่อนเอธิโอเปีย ผสมน้ำส้มยูสุญี่ปุ่นแท้และโทนิคซ่าสดชื่น",
+      "descriptionEn": "Light-roast Ethiopian espresso layered over Japanese yuzu and crisp tonic.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "สดชื่นแนะนำ",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "เมล็ดกาแฟ",
+          "nameEn": "Beans",
+          "required": true,
+          "choices": [
+            { "label": "คั่วกลาง (หอมถั่ว-ช็อกโกแลต)", "labelEn": "Medium Roast", "priceDelta": 0 },
+            { "label": "คั่วอ่อน (ฟรุตตี้สดใส)", "labelEn": "Light Roast", "priceDelta": 15 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk-latte",
+      "category": "กาแฟคลาสสิก",
+      "categoryEn": "Classic Coffee",
+      "name": "คาเฟ่ ลาเต้",
+      "nameEn": "Cafe Latte",
+      "price": 90,
+      "description": "เอสเปรสโซ่ดับเบิ้ลช็อตกับนมสดสตีมเนียนนุ่ม ดื่มง่ายได้ทุกวัน",
+      "descriptionEn": "Double espresso balanced with velvety steamed milk.",
+      "available": true,
+      "recommended": false,
+      "optionGroups": [
+        {
+          "name": "รูปแบบ",
+          "nameEn": "Style",
+          "required": true,
+          "choices": [
+            { "label": "ร้อน", "labelEn": "Hot", "priceDelta": 0 },
+            { "label": "เย็น", "labelEn": "Iced", "priceDelta": 10 }
+          ]
+        },
+        {
+          "name": "ระดับความหวาน",
+          "nameEn": "Sweetness",
+          "required": true,
+          "choices": [
+            { "label": "ไม่หวาน", "labelEn": "0%", "priceDelta": 0 },
+            { "label": "หวานน้อย 50%", "labelEn": "50%", "priceDelta": 0 },
+            { "label": "หวานปกติ 100%", "labelEn": "100%", "priceDelta": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk-matcha",
+      "category": "ชา & ไม่ใช่กาแฟ",
+      "categoryEn": "Tea & Non-Coffee",
+      "name": "อูจิ มัทฉะ ลาเต้ (Ceremonial)",
+      "nameEn": "Ceremonial Uji Matcha Latte",
+      "price": 135,
+      "description": "ผงมัทฉะเกรดพิธีชงจากเมืองอูจิ ตีสดถ้วยต่อถ้วย ไม่ขมฝาด หอมอูมามิ",
+      "descriptionEn": "Hand-whisked ceremonial Uji matcha with silky milk.",
+      "badge": "Best Seller",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "ระดับความหวาน",
+          "nameEn": "Sweetness",
+          "required": true,
+          "choices": [
+            { "label": "หวานน้อย (แนะนำ)", "labelEn": "Less Sweet", "priceDelta": 0 },
+            { "label": "ไม่หวาน", "labelEn": "No Sugar", "priceDelta": 0 },
+            { "label": "หวานปกติ", "labelEn": "Regular", "priceDelta": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bk-croissant",
+      "category": "เบเกอรี่อบสด",
+      "categoryEn": "Fresh Bakery",
+      "name": "ครัวซองต์เนยฝรั่งเศส AOP",
+      "nameEn": "French AOP Butter Croissant",
+      "price": 95,
+      "description": "รีดแป้ง 27 ชั้นด้วยเนยฝรั่งเศสแท้ กรอบนอก นุ่มชุ่มเนยด้านใน อบรอบ 07:30 และ 11:30",
+      "descriptionEn": "27-layer laminated French AOP butter croissant baked twice daily.",
+      "badge": "อบสดใหม่",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bk-basque",
+      "category": "เบเกอรี่อบสด",
+      "categoryEn": "Fresh Bakery",
+      "name": "ชีสเค้กหน้าไหม้ บาสก์",
+      "nameEn": "Burnt Basque Cheesecake",
+      "price": 145,
+      "description": "ครีมชีสออสเตรเลียเนื้อเนียนฉ่ำ หอมคาราเมลไหม้อ่อนๆ หวานน้อยละลายในปาก",
+      "descriptionEn": "Creamy caramelized Basque cheesecake with a light custard center.",
+      "image": "./images/cafe-signature.jpg",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "bk-cannele",
+      "category": "เบเกอรี่อบสด",
+      "categoryEn": "Fresh Bakery",
+      "name": "คานาเล่ วานิลลารัม",
+      "nameEn": "Madagascar Vanilla Canelé",
+      "price": 85,
+      "description": "ผิวกรอบสีอำพัน หอมฝักวานิลลามาดากัสการ์ (รอบวันนี้หมดแล้ว เปิดอบพรุ่งนี้ 09:00)",
+      "descriptionEn": "Caramelized crust with warm Madagascar vanilla custard interior.",
+      "available": false,
+      "recommended": false
+    }
+  ]
+}

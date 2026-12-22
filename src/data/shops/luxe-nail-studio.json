@@ -1,0 +1,111 @@
+{
+  "slug": "luxe-nail-studio",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "ลักซ์ เนล & แลช สตูดิโอ",
+  "nameEn": "Luxe Nail & Lash Studio",
+  "tagline": "สตูดิโอทำเล็บเจล ต่อขนตา และสปามือเท้าสไตล์มินิมอล ใช้สีเจลออร์แกนิกนำเข้าจากญี่ปุ่น-เกาหลี",
+  "taglineEn": "Bespoke Japanese & Korean gel manicure, lash lifting, and calming hand spa.",
+  "categoryLabel": "Nail, Lash & Beauty Studio",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ทองหล่อ ซอย 13 (ชั้น 2 อาคารสีขาว มีที่จอดรถฟรี 3 ชม.)",
+  "district": "ทองหล่อ • กรุงเทพฯ",
+  "openHours": "อังคาร – อาทิตย์ 10:00 – 20:30 น. (หยุดวันจันทร์)",
+  "phone": "089-000-4455",
+  "lineOaId": "@luxenaildemo",
+  "lineUrl": "https://line.me/R/ti/p/@luxenaildemo",
+  "googleMapsUrl": "https://maps.google.com/?q=Thonglor+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "ลักซ์ เนล สตูดิโอ (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "12:30 – 14:00",
+    "14:30 – 16:00",
+    "16:30 – 18:00",
+    "18:30 – 20:00"
+  ],
+  "highlights": [
+    "รับประกันงานสีเจลหลุดร่อนฟรี 7 วัน",
+    "ฆ่าเชื้ออุปกรณ์ด้วยเครื่อง Autoclave ทุกเคส",
+    "จองคิวล่วงหน้าไม่ต้องรอนาน"
+  ],
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "items": [
+    {
+      "id": "ln-gel-solid",
+      "category": "ทำเล็บเจล",
+      "categoryEn": "Gel Manicure",
+      "name": "ทาสีเจลมือ (สีพื้น / สีไซรัปเกาหลี)",
+      "nameEn": "Korean Syrup / Solid Gel Manicure",
+      "price": 490,
+      "originalPrice": 590,
+      "durationMinutes": 45,
+      "description": "รวมตัดหนัง แต่งทรงเล็บ ทาเบสบำรุง และเลือกสีเจลญี่ปุ่น-เกาหลีได้มากกว่า 240 เฉด",
+      "descriptionEn": "Includes cuticle care, nail shaping, strengthening base, and 240+ JP/KR shades.",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ln-gel-cat",
+      "category": "ทำเล็บเจล",
+      "categoryEn": "Gel Manicure",
+      "name": "ทาสีเจลลูกแก้ว / ออมเบร + เสริมหน้าเล็บ",
+      "nameEn": "Cat-Eye / Ombré Gel + Builder Overlay",
+      "price": 790,
+      "durationMinutes": 75,
+      "description": "สีลูกแก้ววิ้งละเอียดสไตล์เกาหลี พร้อมเสริมหน้าเล็บ Builder Gel กันเล็บฉีก",
+      "descriptionEn": "Velvet cat-eye or soft ombré finished with strengthening builder overlay.",
+      "badge": "Best Seller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ln-pvc-ext",
+      "category": "ต่อเล็บ",
+      "categoryEn": "Nail Extensions",
+      "name": "ต่อเล็บ Soft Gel Tips + ทาสีเจล",
+      "nameEn": "Soft Gel Extensions + Gel Polish",
+      "price": 1190,
+      "originalPrice": 1390,
+      "durationMinutes": 90,
+      "description": "ต่อเล็บทรงเรียวสวยเป็นธรรมชาติ น้ำหนักเบา ไม่ทำร้ายหน้าเล็บจริง",
+      "descriptionEn": "Lightweight natural-curve soft gel extensions with your choice of gel color.",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "ln-lash-lift",
+      "category": "ลิฟติ้ง & ต่อขนตา",
+      "categoryEn": "Lash & Brow",
+      "name": "ลิฟติ้งขนตาเคราติน (Keratin Lash Lift)",
+      "nameEn": "Keratin Lash Lift & Tint",
+      "price": 890,
+      "durationMinutes": 60,
+      "description": "ยกโคนขนตาจริงให้งอนสวยเป็นธรรมชาติ อยู่ได้นาน 6–8 สัปดาห์ พร้อมบำรุงเคราติน",
+      "descriptionEn": "Gentle keratin lift & tint lasting 6–8 weeks with zero harsh curling.",
+      "badge": "โปรเดือนนี้",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ln-spa",
+      "category": "สปามือ & เท้า",
+      "categoryEn": "Hand & Foot Spa",
+      "name": "สปามือ + เท้า ออแกนิก 6 ขั้นตอน",
+      "nameEn": "6-Step Organic Hand & Foot Spa",
+      "price": 1090,
+      "durationMinutes": 75,
+      "description": "แช่น้ำอุ่นสมุนไพร สครับผลัดเซลล์ มาสก์โคลนขาว นวดอโรม่า และตัดหนังเก็บทรงครบชุด",
+      "descriptionEn": "Botanical soak, mineral scrub, white clay mask, aroma massage, and full cuticle care.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "kaminari-nails-ari",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Kaminari Nails Studio อารีย์",
+  "tagline": "หน้าเว็บตัวอย่างเฉพาะกิจสำหรับ Kaminari Nails Studio อารีย์ — เปิดดูง่ายบนมือถือ ไม่มีรายเดือน",
+  "categoryLabel": "Beauty & Wellness Studio",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "อารีย์ • กรุงเทพฯ (ปรับใส่ที่อยู่จริงของร้านได้ทันที)",
+  "district": "อารีย์ • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 20:00 น.",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Kaminari Nails Studio อารีย์ (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:00 – 14:30",
+    "15:00 – 16:30",
+    "17:00 – 18:30"
+  ],
+  "highlights": [
+    "ดูราคาชัดเจนก่อนนัด",
+    "จองคิวส่งตรงเข้า LINE ร้าน",
+    "โฮสต์ฟรี ไม่มีค่ารายเดือน"
+  ],
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "items": [
+    {
+      "id": "srv-1",
+      "category": "บริการยอดนิยม",
+      "name": "แพ็กเกจบริการหลัก (ปรับแก้ราคาได้)",
+      "price": 590,
+      "durationMinutes": 60,
+      "description": "สามารถปรับชื่อรายการ ราคา และระยะเวลาได้เองผ่าน Google Sheet",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "srv-2",
+      "category": "บริการยอดนิยม",
+      "name": "แพ็กเกจพรีเมียม + บำรุงพิเศษ",
+      "price": 990,
+      "durationMinutes": 90,
+      "description": "รองรับเพิ่มรายละเอียดโปรโมชันและปุ่มมัดจำผ่านพร้อมเพย์",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

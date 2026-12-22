@@ -1,0 +1,15 @@
+# Dependencies & Build
+node_modules/
+dist/
+*.local
+
+# Private sales, leads, outreach, and payout data (NEVER publish to public GitHub)
+outreach/
+.env
+.env.*
+src/config/private-payout.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
