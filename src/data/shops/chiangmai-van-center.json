@@ -1,0 +1,44 @@
+{
+  "slug": "chiangmai-van-center",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "ศูนย์รถตู้เชียงใหม่ VIP (Chiang Mai Van Center)",
+  "nameEn": "Chiang Mai VIP Van Rental with Driver",
+  "tagline": "ตัวอย่างหน้าเว็บจองรถตู้ VIP พร้อมคนขับ เชียงใหม่-ภาคเหนือ 2 ภาษา คำนวณค่าเหมารายวันและส่งสรุปเข้า LINE @vancm ทันที",
+  "taglineEn": "Bilingual Chiang Mai VIP van with driver estimator connected directly to @vancm.",
+  "categoryLabel": "VIP Van Rental & Private Tour • Chiang Mai",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "จังหวัดเชียงใหม่ (รับ-ส่งสนามบินเชียงใหม่ และทั่วภาคเหนือ)",
+  "district": "เชียงใหม่ • ภาคเหนือ",
+  "openHours": "บริการสอบถามและจองรถทุกวัน 07:00 – 22:00 น.",
+  "phone": "061-665-2208",
+  "lineOaId": "@vancm",
+  "lineUrl": "https://line.me/R/ti/p/@vancm",
+  "googleMapsUrl": "https://maps.google.com/?q=Chiang+Mai+International+Airport",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Chiang Mai Van Center (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "ลูกค้าเลือกจำนวนวันเดินทาง + จำนวนผู้โดยสาร -> เห็นราคารวมและมัดจำทันที",
+    "กดปุ่มเดียวส่งสรุปวันรับ-ส่งเข้า LINE @vancm ช่วยปิดจองช่วงหน้าหนาวไวขึ้น",
+    "รองรับสลับ 2 ภาษา ไทย/อังกฤษ สำหรับนักท่องเที่ยวต่างชาติที่ลงสนามบินเชียงใหม่",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "vancm-vip9",
+      "name": "รถตู้ VIP 9–10 ที่นั่ง พร้อมคนขับ (เหมาวัน • ตัวอย่าง)",
+      "nameEn": "VIP 9-10 Seater Van with Driver (Daily)",
+      "subtitle": "เบาะนวด/เบาะใหญ่ นั่งสบาย • ทริปดอยอินทนนท์ ม่อนแจ่ม เชียงราย น่าน",
+      "priceWeekday": 1800,
+      "priceWeekend": 2000,
+      "maxGuests": 10,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": ["ยังไม่รวมน้ำมันตามจริง (ปรับเงื่อนไขได้เอง)", "ส่งสรุปทริปเข้า LINE @vancm ใน 1 คลิก"],
+      "recommended": true
+    }
+  ]
+}

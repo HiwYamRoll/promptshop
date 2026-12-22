@@ -1,0 +1,50 @@
+{
+  "slug": "mm-wedding-studio",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "M&M Wedding Studio",
+  "nameEn": "M&M Wedding Studio Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บแพ็กเกจ Wedding / Pre-Wedding และเช่าชุดแต่งงาน พร้อมนัดคิวลองชุดส่งเข้า LINE @mm.studio.thai",
+  "taglineEn": "Bespoke wedding photography & bridal gown fitting page connected to @mm.studio.thai.",
+  "categoryLabel": "Wedding & Pre-Wedding Studio",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ถนนนครอินทร์ กรุงเทพฯ / นนทบุรี",
+  "district": "นครอินทร์ • กรุงเทพฯ-นนทบุรี",
+  "openHours": "เปิดบริการ 10:00 – 20:00 น.",
+  "lineOaId": "@mm.studio.thai",
+  "lineUrl": "https://line.me/R/ti/p/@mm.studio.thai",
+  "googleMapsUrl": "https://maps.google.com/?q=Nakhon+In+Road+Nonthaburi",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "M&M Wedding Studio (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 15:00", "15:30 – 17:30", "18:00 – 19:30"],
+  "highlights": [
+    "โหลดไว < 1 วินาที เหมาะยิงแอดจับกลุ่มคู่รักที่กำลังวางแผนแต่งงานปี 2027",
+    "คู่รักกดเลือกแพ็กเกจ + นัดวันลองชุดส่งเข้า LINE @mm.studio.thai ใน 30 วินาที",
+    "รองรับ 2 ภาษา ไทย/อังกฤษ และแก้ราคาโปรโมชันเองผ่าน Google Sheet ฟรี"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "mm-pre",
+      "category": "Pre-Wedding",
+      "name": "แพ็กเกจถ่าย Pre-Wedding ใน/ต่างประเทศ (ตัวอย่าง)",
+      "price": 19900,
+      "durationMinutes": 60,
+      "description": "ครบชุดทั้งช่างภาพมืออาชีพ ทีมแต่งหน้าทำผม และชุดบ่าวสาวพรีเมียม",
+      "badge": "Best Seller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mm-gown",
+      "category": "Bridal Gown",
+      "name": "เช่าชุดเจ้าสาว-เจ้าบ่าววันงานจริง + นัด Fitting",
+      "price": 12900,
+      "durationMinutes": 90,
+      "description": "จองคิวลองชุดส่วนตัวส่งเข้า LINE @mm.studio.thai ได้ทันที",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

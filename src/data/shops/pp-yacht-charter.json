@@ -1,0 +1,42 @@
+{
+  "slug": "pp-yacht-charter",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "PP Yacht Charter พัทยา-ภูเก็ต",
+  "nameEn": "PP Yacht Charter Pattaya & Phuket",
+  "tagline": "ตัวอย่างหน้า Sale Page 2 ภาษาสำหรับจองเรือยอชต์ เรือสปีดโบ๊ท และปาร์ตี้ล่องเรือ พร้อมตัวคำนวณราคาและมัดจำสดๆ",
+  "taglineEn": "High-conversion bilingual private yacht & boat party landing page with instant quote calculator.",
+  "categoryLabel": "Yacht & Speedboat Charter • Pattaya & Phuket",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "พัทยา • ภูเก็ต • กรุงเทพฯ",
+  "district": "พัทยา • ภูเก็ต",
+  "openHours": "บริการสอบถามและจองเรือทุกวัน 08:00 – 22:00 น.",
+  "phone": "084-387-0743",
+  "googleMapsUrl": "https://maps.google.com/?q=Ocean+Marina+Pattaya",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "PP Yacht Charter (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "โหลดเร็ว < 1 วินาที วางยิงแอดแยกแพ็กเกจเรือปาร์ตี้/เจ็ตสกีได้ทันที",
+    "ลูกค้าคำนวณราคารวมตามจำนวนคนและยอดมัดจำ 50% ได้เอง",
+    "สลับ 2 ภาษา ไทย/อังกฤษ ในหน้าเดียว ส่งสรุปจองเข้า LINE ร้านทันที",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ppy-half",
+      "name": "Private Yacht ครึ่งวัน + กิจกรรมทางน้ำ (ตัวอย่าง)",
+      "nameEn": "Half-Day Private Yacht & Water Toys",
+      "subtitle": "รองรับ 10 ท่าน • แพ็กเกจล่องเรือ + ถ่ายรูป + กิจกรรมทางน้ำ",
+      "priceWeekday": 16900,
+      "priceWeekend": 21900,
+      "maxGuests": 10,
+      "extraGuestFee": 1000,
+      "depositPercent": 50,
+      "highlights": ["ปรับราคาและรายละเอียดเรือแต่ละลำได้ตามจริง", "สร้าง QR พร้อมเพย์มัดจำ 50% อัตโนมัติ"],
+      "recommended": true
+    }
+  ]
+}

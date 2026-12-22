@@ -1,0 +1,62 @@
+{
+  "slug": "solove-wedding-studio",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "So Love Wedding Studio (โซเลิฟ เวดดิ้ง)",
+  "nameEn": "So Love Wedding Studio Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บแพ็กเกจถ่ายพรีเวดดิ้ง เช่าชุดแต่งงาน และนัดลองชุดส่งตรงเข้า LINE @solove ภายใน 30 วินาที",
+  "taglineEn": "Pre-wedding packages, bridal dress fitting menu & 30-second LINE booking connected to @solove.",
+  "categoryLabel": "Wedding Studio & Bridal • Bangkok",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ซอยจรัญสนิทวงศ์ 63 เขตบางพลัด กรุงเทพฯ",
+  "district": "บางพลัด • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "lineOaId": "@solove",
+  "lineUrl": "https://line.me/R/ti/p/@solove",
+  "googleMapsUrl": "https://maps.google.com/?q=Charansanitwong+63+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "So Love Wedding Studio (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 14:30", "15:00 – 16:30", "17:00 – 19:00"],
+  "highlights": [
+    "ว่าที่บ่าวสาวดูแพ็กเกจพรีเวดดิ้งและเช่าชุดชัดเจนบนมือถือหน้าเดียว",
+    "กดเลือกแพ็กเกจ + วัน-เวลานัดลองชุดส่งเข้า LINE @solove ทันที",
+    "ทีมร้านแก้ราคาโปรโมชันงานแต่งเองได้ผ่าน Google Sheets ไม่มีรายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "sl-prewed",
+      "category": "แพ็กเกจถ่ายพรีเวดดิ้ง",
+      "name": "Pre-Wedding Studio & Outdoor ครบชุด (ตัวอย่าง)",
+      "price": 15900,
+      "originalPrice": 19900,
+      "durationMinutes": 60,
+      "description": "รวมชุดบ่าวสาว แต่งหน้าทำผม ไฟล์ภาพแต่งแสงครบ พร้อมกรอบหลุยส์ (ปรับรายละเอียดจริงได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sl-dress",
+      "category": "เช่าชุดวันจริง & ชุดไทย",
+      "name": "นัดลองชุดไทย + ชุดเจ้าสาววันจริง (Fitting ฟรี)",
+      "price": 9900,
+      "durationMinutes": 90,
+      "description": "จองคิวลองชุดล่วงหน้าเพื่อให้สไตลิสต์เตรียมชุดรอไว้ส่งเข้า LINE @solove ทันที",
+      "badge": "โปรคู่รัก",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sl-family",
+      "category": "ถ่ายภาพครอบครัว",
+      "name": "แพ็กเกจถ่ายภาพครอบครัวในสตูดิโอ",
+      "price": 4900,
+      "durationMinutes": 60,
+      "description": "เหมาะสำหรับครอบครัว 3–6 ท่าน พร้อมไฟล์ภาพความละเอียดสูง",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

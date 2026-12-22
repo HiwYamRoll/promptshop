@@ -1,0 +1,61 @@
+{
+  "slug": "allclean-service-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "All Clean Service BKK — Big Cleaning ครบวงจร",
+  "nameEn": "All Clean Service BKK Professional Cleaning",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคา Big Cleaning บ้าน-คอนโด-ออฟฟิศ & ซักโซฟา พร้อมจองคิวเลือกวันส่งเข้า LINE @allclean ทันที",
+  "taglineEn": "Big Cleaning, condo deep clean & sofa wash booking page connected to @allclean.",
+  "categoryLabel": "Big Cleaning & Deep Clean • Bangkok",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ให้บริการทั่วกรุงเทพมหานคร และปริมณฑล",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "บริการทุกวัน 08:00 – 19:00 น.",
+  "lineOaId": "@allclean",
+  "lineUrl": "https://line.me/R/ti/p/@allclean",
+  "googleMapsUrl": "https://maps.google.com/?q=Bangkok+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "All Clean Service BKK (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["09:00 – 12:00", "13:00 – 16:00", "เต็มวัน (09:00 – 17:00)"],
+  "highlights": [
+    "รับออเดอร์ Big Cleaning ก่อนปีใหม่ได้ไวขึ้น ลูกค้าเห็นเรทราคาชัดเจนในหน้าเดียว",
+    "กดเลือกขนาดบ้าน/บริการ + วันเวลาส่งเข้า LINE @allclean ใน 30 วินาที",
+    "แก้ราคาโปรโมชันเองผ่าน Google Sheet ฟรี ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "ac-condo",
+      "category": "Big Cleaning บ้าน & คอนโด",
+      "name": "Big Cleaning คอนโด 1–2 ห้องนอน (ไม่เกิน 60 ตร.ม.)",
+      "price": 2900,
+      "durationMinutes": 240,
+      "description": "ทีมแม่บ้านพร้อมอุปกรณ์และน้ำยาครบชุด ทำความสะอาดทุกซอกมุม (ปรับราคาจริงได้)",
+      "badge": "ขายดีช่วงปีใหม่",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ac-house",
+      "category": "Big Cleaning บ้าน & คอนโด",
+      "name": "Big Cleaning บ้านเดี่ยว / ทาวน์โฮม (ไม่เกิน 180 ตร.ม.)",
+      "price": 5500,
+      "durationMinutes": 360,
+      "description": "ทำความสะอาดครบทั้งบ้านก่อนเข้าอยู่หรือต้อนรับปีใหม่ พร้อมทีมงานมืออาชีพ",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ac-sofa",
+      "category": "ซักโซฟา & ซักพรม",
+      "name": "ซักโซฟาผ้า / ขจัดไรฝุ่นที่นอน ด้วยเครื่องดูดลึก",
+      "price": 1500,
+      "durationMinutes": 90,
+      "description": "กำจัดคราบและกลิ่นอับ ปลอดภัยต่อเด็กและสัตว์เลี้ยง",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "high-solar-bkk",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "High Solar Bangkok — ติดตั้งโซล่าเซลล์ครบวงจร",
+  "nameEn": "High Solar Bangkok Solar Rooftop Solutions",
+  "tagline": "ตัวอย่างหน้า Sale Page แพ็กเกจติดตั้งโซล่าเซลล์บ้านและธุรกิจ โหลดไว < 1 วินาที สำหรับยิงแอดและส่งสรุปประเมินเข้า LINE ทันที",
+  "taglineEn": "High-converting Solar Rooftop package landing page built for Facebook/Google Ads.",
+  "categoryLabel": "Solar Rooftop • Bangkok & Vicinity",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "กรุงเทพมหานคร และปริมณฑล",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "ให้คำปรึกษาและนัดสำรวจหน้างานทุกวัน 08:30 – 20:00 น.",
+  "lineUrl": "https://line.me/ti/p/~HighSolarBKK",
+  "googleMapsUrl": "https://maps.google.com/?q=Bangkok+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "High Solar Bangkok (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "โหลดเร็ว < 1 วินาที ช่วยลดค่าแอด Facebook / Google Ads ได้อย่างชัดเจน",
+    "เปรียบเทียบแพ็กเกจ 5kW / 10kW ชัดเจนพร้อมปุ่มส่งข้อมูลขอสำรวจหน้างานเข้า LINE",
+    "ฝัง Facebook Pixel / Google Tag วัด Conversion ยอดทักได้แม่นยำ",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน โฮสต์ฟรีตลอดชีพ"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "hs-5kw",
+      "name": "แพ็กเกจ Solar Rooftop 5 kW 1-Phase (บ้านพักอาศัย)",
+      "subtitle": "เหมาะกับบ้านค่าไฟ 4,000–7,000฿/เดือน • ประหยัดไฟได้ ~2,500–3,500฿/เดือน",
+      "priceWeekday": 129000,
+      "priceWeekend": 129000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": ["รวมขออนุญาตการไฟฟ้า + รับประกันงานติดตั้ง (ปรับสเปกจริงได้)", "ปุ่มส่งข้อมูลบ้านนัดสำรวจเข้า LINE ทันที"],
+      "recommended": true
+    },
+    {
+      "id": "hs-10kw",
+      "name": "แพ็กเกจ Solar Rooftop 10 kW 3-Phase (บ้านใหญ่ / โฮมออฟฟิศ)",
+      "subtitle": "เหมาะกับบ้าน/ธุรกิจค่าไฟ 8,000–15,000฿/เดือน • คืนทุนไว 3–4 ปี",
+      "priceWeekday": 229000,
+      "priceWeekend": 229000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": ["อินเวอร์เตอร์มาตรฐานระดับโลก + แอปดูไฟผลิตเรียลไทม์", "พร้อมฝัง Pixel ยิงแอดเก็บลีดคุณภาพ"],
+      "recommended": false
+    }
+  ]
+}

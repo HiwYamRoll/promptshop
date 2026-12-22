@@ -1,0 +1,57 @@
+{
+  "slug": "boattrip-thailand",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Boat Trip Thailand — Private Yacht Charter",
+  "nameEn": "Boat Trip Thailand — Phuket & Pattaya Yacht Charter",
+  "tagline": "ตัวอย่างหน้า Sale Page 2 ภาษา (ไทย/อังกฤษ) เช่าเรือยอชต์และคาตามารันส่วนตัว ภูเก็ต-พัทยา พร้อมคำนวณราคาและมัดจำส่งเข้า LINE @boattripthailand",
+  "taglineEn": "Bilingual TH/EN private yacht & catamaran charter page with instant pricing & deposit calculator connected to @boattripthailand.",
+  "categoryLabel": "Private Yacht Charter • Phuket & Pattaya",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "ภูเก็ต & พัทยา (ท่าเรืออ่าวปอ / โอเชียนมารีน่า)",
+  "district": "ภูเก็ต • พัทยา",
+  "openHours": "บริการสอบถามและจองเรือทุกวัน 08:00 – 22:00 น.",
+  "phone": "061-172-5854",
+  "lineOaId": "@boattripthailand",
+  "lineUrl": "https://line.me/R/ti/p/@boattripthailand",
+  "googleMapsUrl": "https://maps.google.com/?q=Phuket+Yacht+Marina",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Boat Trip Thailand (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "รองรับสลับ 2 ภาษา ไทย/อังกฤษ สำหรับนักท่องเที่ยวต่างชาติและลูกค้าไทย",
+    "ลูกค้ากดเลือกแพ็กเกจเรือ + จำนวนผู้โดยสาร -> เห็นราคารวมและมัดจำ 50% ทันที",
+    "กดปุ่มเดียวส่งสรุปวันเดินทางเข้า LINE @boattripthailand",
+    "โหลดเร็ว < 1 วินาที เหมาะยิงแอดแยกเรือลำขายดี ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "bt-cata",
+      "name": "Private Catamaran ครึ่งวัน / เต็มวัน (ตัวอย่าง)",
+      "nameEn": "Private Sailing Catamaran Charter",
+      "subtitle": "รองรับ 10 ท่าน (เสริมได้ถึง 20 ท่าน) • กัปตัน+ลูกเรือ+อุปกรณ์ดำน้ำครบ",
+      "priceWeekday": 18900,
+      "priceWeekend": 22900,
+      "maxGuests": 10,
+      "extraGuestFee": 1200,
+      "depositPercent": 50,
+      "highlights": ["ปรับราคาแยกเรือแต่ละลำและเส้นทางเกาะได้อิสระ", "ส่งสรุปเข้า LINE @boattripthailand ทันที"],
+      "recommended": true
+    },
+    {
+      "id": "bt-luxury",
+      "name": "Luxury Motor Yacht ปาร์ตี้ชมพระอาทิตย์ตก",
+      "nameEn": "Luxury Motor Yacht Sunset Party",
+      "subtitle": "รองรับ 15 ท่าน • เครื่องเสียง + ผลไม้ + ซอฟต์ดริงก์",
+      "priceWeekday": 32000,
+      "priceWeekend": 38000,
+      "maxGuests": 15,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": ["รองรับ 2 ภาษา ไทย/อังกฤษ", "พร้อมติด Facebook/Google Pixel ยิงแอด"],
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "cat-spaces-cnx",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Cat Spaces Grooming & Hotel เชียงใหม่",
+  "nameEn": "Cat Spaces Cat Hotel & Ozone Grooming Chiang Mai",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาห้องพักโรงแรมแมว & อาบน้ำโอโซนเชียงใหม่ พร้อมปุ่มจองคิวส่งเข้า LINE ร้านใน 30 วินาที",
+  "taglineEn": "Chiang Mai cat hotel & ozone grooming transparent pricing & instant LINE booking preview.",
+  "categoryLabel": "Cat Hotel & Grooming • Chiang Mai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "จังหวัดเชียงใหม่ (ปรับใส่แผนที่ร้านจริงได้)",
+  "district": "เชียงใหม่",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 19:30 น.",
+  "phone": "090-091-9111",
+  "lineUrl": "https://line.me/ti/p/~Catspaces",
+  "googleMapsUrl": "https://maps.google.com/?q=Cat+Spaces+Chiang+Mai",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Cat Spaces Chiang Mai (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["09:30 – 11:00", "11:30 – 13:30", "14:00 – 16:00", "16:30 – 18:30"],
+  "highlights": [
+    "แสดงราคาห้องพักน้องแมวและอาบน้ำโอโซนชัดเจน รองรับ 2 ภาษา ไทย/อังกฤษ",
+    "เจ้าของแมวเลือกวันฝาก/คิวอาบน้ำส่งเข้า LINE ร้านได้ทันที + QR มัดจำ",
+    "กดเปลี่ยนสถานะห้องเต็ม/ว่างเองผ่าน Google Sheets ฟรีไม่มีรายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "cs-hotel",
+      "category": "โรงแรมแมว",
+      "name": "ห้องพักน้องแมวส่วนตัว (ต่อคืน • ตัวอย่างปรับราคาได้)",
+      "price": 390,
+      "description": "ห้องแอร์สะอาดแยกเป็นสัดส่วน ดูแลใกล้ชิด ส่งอัปเดตวิดีโอน้องแมวทุกวัน",
+      "badge": "ยอดนิยมช่วงหยุดยาว",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cs-ozone",
+      "category": "อาบน้ำ & สปาแมว",
+      "name": "อาบน้ำสปาโอโซน + ตัดเล็บเช็ดหู (น้องแมว)",
+      "price": 490,
+      "durationMinutes": 90,
+      "description": "ช่วยลดกลิ่นตัวและบำรุงขนให้นุ่มฟู ไม่เครียด",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

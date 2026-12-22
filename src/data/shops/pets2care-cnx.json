@@ -1,0 +1,61 @@
+{
+  "slug": "pets2care-cnx",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "โรงพยาบาลสัตว์เพ็ททูแคร์ (Pets2Care เชียงใหม่)",
+  "nameEn": "Pets2Care Animal Hospital & Pet Hotel Chiang Mai",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาตรวจรักษา โรงแรมสุนัข-แมว และอาบน้ำตัดขน พร้อมนัดคิวส่งเข้า LINE @petscare_cm ทันที",
+  "taglineEn": "Animal hospital, dog & cat boarding, and grooming booking preview connected to @petscare_cm.",
+  "categoryLabel": "Animal Hospital & Pet Hotel • Sansai, Chiang Mai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "อำเภอสันทราย จังหวัดเชียงใหม่",
+  "district": "สันทราย • เชียงใหม่",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 20:00 น.",
+  "phone": "089-191-9184",
+  "lineOaId": "@petscare_cm",
+  "lineUrl": "https://line.me/R/ti/p/@petscare_cm",
+  "googleMapsUrl": "https://maps.google.com/?q=Pets2Care+Chiang+Mai",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Pets2Care Chiang Mai (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["09:30 – 11:00", "11:30 – 13:30", "14:00 – 16:00", "16:30 – 18:30"],
+  "highlights": [
+    "แยกหมวดชัดทั้งตรวจรักษา/วัคซีน, โรงแรมหมาแมว และอาบน้ำตัดขน",
+    "กดเลือกวันเวลานัดส่งข้อมูลครบเข้า LINE @petscare_cm ใน 30 วินาที",
+    "แก้ราคาและโปรแกรมวัคซีนเองผ่าน Google Sheet ฟรี ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "p2c-vac",
+      "category": "ตรวจรักษา & วัคซีน",
+      "name": "ตรวจสุขภาพประจำปี + ฉีดวัคซีนสุนัข/แมว (ตัวอย่าง)",
+      "price": 550,
+      "durationMinutes": 30,
+      "description": "ดูแลโดยสัตวแพทย์ พร้อมสมุดวัคซีนครบ (ปรับราคาจริงได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "p2c-hotel",
+      "category": "โรงแรมสุนัข & แมว",
+      "name": "ฝากเลี้ยงห้องแอร์มีสัตวแพทย์ดูแลใกล้ชิด (ต่อคืน)",
+      "price": 450,
+      "description": "อุ่นใจตลอดทริปหยุดยาว มีทีมสัตวแพทย์ดูแลตลอดเวลา",
+      "badge": "ปลอดภัย 100%",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "p2c-groom",
+      "category": "อาบน้ำ & ตัดขน",
+      "name": "อาบน้ำ-เป่าขน-ตัดเล็บ (สุนัขพันธุ์เล็ก / แมว)",
+      "price": 390,
+      "durationMinutes": 60,
+      "description": "จองคิวล่วงหน้าผ่าน LINE @petscare_cm ไม่ต้องรอนาน",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

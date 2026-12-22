@@ -1,0 +1,54 @@
+{
+  "slug": "chiangmai-wellness-clinic",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Chiang Mai Wellness Clinic (เชียงใหม่เวลเนส สหคลินิก)",
+  "nameEn": "Chiang Mai Wellness Physiotherapy & Skin Clinic",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคากายภาพบำบัด Shockwave อัลตราซาวด์ และผิวพรรณ 2 ภาษา พร้อมจองคิวนัดนักกายภาพส่งเข้า LINE",
+  "taglineEn": "Bilingual TH/EN physiotherapy, shockwave therapy & wellness booking page preview.",
+  "categoryLabel": "Physiotherapy & Wellness Clinic • Chiang Mai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "429/1-3 ถนนวิชยานนท์ ตำบลช้างม่อย อำเภอเมือง เชียงใหม่ 50300",
+  "district": "ช้างม่อย • เชียงใหม่",
+  "openHours": "เปิดบริการ 09:00 – 19:00 น.",
+  "googleMapsUrl": "https://maps.google.com/?q=Chiang+Mai+Wellness+Clinic+Chang+Moi",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Chiang Mai Wellness Clinic (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["09:30 – 11:00", "11:30 – 13:00", "14:00 – 15:30", "16:00 – 17:30"],
+  "highlights": [
+    "รองรับ 2 ภาษา ไทย/อังกฤษ เหมาะมากสำหรับคนไทยและต่างชาติ/Expat ในเชียงใหม่",
+    "คนไข้เลือกโปรแกรมกายภาพ + วันเวลาส่งเข้า LINE คลินิกใน 30 วินาที",
+    "แก้ราคาคอร์ส/โปรโมชันเองผ่าน Google Sheet ฟรี ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "cmw-office",
+      "category": "กายภาพบำบัดลดปวด",
+      "categoryEn": "Physiotherapy & Pain Relief",
+      "name": "โปรแกรมรักษาออฟฟิศซินโดรม (Shockwave + อัลตราซาวด์ + ประคบร้อน)",
+      "nameEn": "Office Syndrome Relief (Shockwave + Ultrasound)",
+      "price": 1290,
+      "durationMinutes": 60,
+      "description": "ตรวจประเมินและรักษาโดยนักกายภาพบำบัดวิชาชีพ (ปรับราคาตามจริงได้)",
+      "descriptionEn": "Full assessment & targeted pain relief by licensed physiotherapists.",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cmw-sport",
+      "category": "ฟื้นฟูอาการบาดเจ็บ",
+      "categoryEn": "Sports Recovery",
+      "name": "กายภาพบำบัดเฉพาะจุด + คลายกล้ามเนื้อเชิงลึก",
+      "nameEn": "Targeted Deep Rehab & Manual Therapy",
+      "price": 1490,
+      "durationMinutes": 60,
+      "description": "เหมาะสำหรับอาการปวดหลัง ไหล่ติด และบาดเจ็บจากการออกกำลังกาย",
+      "descriptionEn": "Ideal for lower back pain, frozen shoulder, and athletic recovery.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}
