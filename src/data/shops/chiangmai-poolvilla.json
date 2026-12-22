@@ -1,0 +1,41 @@
+{
+  "slug": "chiangmai-poolvilla",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "ChiangMaiPoolvilla เชียงใหม่",
+  "nameEn": "ChiangMaiPoolvilla",
+  "tagline": "ตัวอย่างหน้า Sale Page พูลวิลล่าเชียงใหม่ 2 ภาษา พร้อมตัวคำนวณราคาหน้าหนาว-วันหยุดและปุ่มส่งสรุปจองเข้า LINE",
+  "taglineEn": "Bilingual Chiang Mai pool villa Sale Page with instant stay & deposit calculator.",
+  "categoryLabel": "Chiang Mai Pool Villa • TH / EN",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "จังหวัดเชียงใหม่",
+  "district": "เชียงใหม่",
+  "openHours": "บริการสอบถามและรับจองทุกวัน 08:00 – 22:00 น.",
+  "phone": "062-925-2896",
+  "googleMapsUrl": "https://maps.google.com/?q=Chiang+Mai+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "ChiangMaiPoolvilla (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "โหลดเร็ว < 1 วินาที วางลิงก์บน Google Maps / Facebook / ยิงแอดได้ทันที",
+    "รองรับ 2 ภาษา ไทย/อังกฤษ ตอบโจทย์นักท่องเที่ยวเชียงใหม่",
+    "ลูกค้ากดคำนวณราคา + มัดจำ 50% เองได้ก่อนทักแชท",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cmpv-4br",
+      "name": "Mountain View Pool Villa 3–4 ห้องนอน",
+      "subtitle": "รองรับ 8–10 ท่าน • สระส่วนตัว + อุปกรณ์ครัวครบ",
+      "priceWeekday": 4500,
+      "priceWeekend": 6500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["ปรับราคาตามซีซันได้ง่าย", "ส่งสรุปเข้า LINE ร้านใน 1 คลิก"],
+      "recommended": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "smile-seasons-dental",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Smile Seasons Dental Clinic",
+  "nameEn": "Smile Seasons Dental Clinic",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาทันตกรรมทุกสาขาแนว BTS/MRT + ตัวช่วยนัดคิวใน 30 วินาทีส่งเข้า LINE @smileseasons",
+  "taglineEn": "Fast mobile dental menu & 30-second LINE OA booking page for Smile Seasons.",
+  "categoryLabel": "Dental Clinic • BTS / MRT Bangkok",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "หลายสาขาใกล้ BTS / MRT กรุงเทพมหานคร",
+  "district": "กรุงเทพฯ (แนว BTS/MRT)",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "lineOaId": "@smileseasons",
+  "lineUrl": "https://line.me/R/ti/p/@smileseasons",
+  "googleMapsUrl": "https://maps.google.com/?q=Smile+Seasons+Dental+Clinic",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Smile Seasons Dental (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 14:30", "15:00 – 16:30", "17:00 – 19:00"],
+  "highlights": [
+    "โหลดเร็ว < 1 วินาที เหมาะยิงแอดโปรโมชันประจำเดือนและวางบน Bio โซเชียล",
+    "คนไข้เลือกหัตถการ + วัน + ช่วงเวลาส่งเข้า LINE @smileseasons ทันที",
+    "ทีมคลินิกแก้ราคาโปรโมชันเองผ่าน Google Sheet ฟรีไม่มีรายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "ss-check",
+      "category": "ทันตกรรมทั่วไป",
+      "name": "ขูดหินปูน + ตรวจสุขภาพช่องปาก",
+      "price": 900,
+      "durationMinutes": 45,
+      "description": "ดูแลโดยทันตแพทย์ทุกขั้นตอน (ปรับราคาและเงื่อนไขประกันสังคมผ่าน Google Sheet ได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ss-ortho",
+      "category": "ทันตกรรมเฉพาะทาง",
+      "name": "ปรึกษาจัดฟัน / ฟอกสีฟัน / วีเนียร์",
+      "price": 1500,
+      "durationMinutes": 60,
+      "description": "นัดคิวเลือกสาขาและเวลาที่สะดวกส่งเข้า LINE @smileseasons ได้ทันที",
+      "badge": "โปรโมชัน",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

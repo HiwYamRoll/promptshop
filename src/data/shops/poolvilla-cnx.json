@@ -1,0 +1,43 @@
+{
+  "slug": "poolvilla-cnx",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Poolvilla-cnx เชียงใหม่",
+  "nameEn": "Poolvilla-cnx Chiang Mai",
+  "tagline": "ตัวอย่างหน้า Sale Page พูลวิลล่า/ปาร์ตี้เฮาส์เชียงใหม่ พร้อมคำนวณราคาและส่งสรุปเช็กวันว่างเข้า LINE @poolvilla-cnx",
+  "taglineEn": "Chiang Mai pool villa & party house booking page connected directly to @poolvilla-cnx.",
+  "categoryLabel": "Chiang Mai Pool Villa • Demo",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "จังหวัดเชียงใหม่ (ปรับใส่พิกัดบ้านแต่ละหลังได้)",
+  "district": "เชียงใหม่",
+  "openHours": "บริการสอบถามและจองทุกวัน 08:00 – 22:00 น.",
+  "phone": "091-852-3916",
+  "lineOaId": "@poolvilla-cnx",
+  "lineUrl": "https://line.me/R/ti/p/@poolvilla-cnx",
+  "googleMapsUrl": "https://maps.google.com/?q=Chiang+Mai+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Poolvilla-cnx (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "รับยอดจองช่วงหน้าหนาว-ปีใหม่เชียงใหม่ได้ไวขึ้นด้วยตัวคำนวณราคาสด",
+    "กดปุ่มเดียวส่งสรุปวันเช็กอินและจำนวนคนเข้า LINE @poolvilla-cnx",
+    "รองรับ 2 ภาษา ไทย/อังกฤษ สำหรับนักท่องเที่ยวต่างชาติที่มาเชียงใหม่",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cnx-villa",
+      "name": "Chiang Mai Private Pool Villa 4 ห้องนอน",
+      "subtitle": "รองรับ 10–12 ท่าน • วิวภูเขา + คาราโอเกะ + ปิ้งย่าง",
+      "priceWeekday": 4900,
+      "priceWeekend": 6900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["ส่งข้อความเช็กวันว่างเข้า LINE @poolvilla-cnx อัตโนมัติ", "สร้าง QR มัดจำ 50% ได้ทันที"],
+      "recommended": true
+    }
+  ]
+}

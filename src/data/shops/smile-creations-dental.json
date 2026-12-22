@@ -1,0 +1,49 @@
+{
+  "slug": "smile-creations-dental",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Smile Creations Dental Clinic",
+  "nameEn": "Smile Creations Dental Clinic",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาทันตกรรมดิจิทัล จัดฟัน และวีเนียร์ พร้อมปุ่มนัดคิว 30 วินาทีส่งเข้า LINE คลินิก",
+  "taglineEn": "Digital dentistry, orthodontics & veneer booking page preview.",
+  "categoryLabel": "Digital Dental Clinic • Saphan Khwai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ย่านสะพานควาย กรุงเทพมหานคร",
+  "district": "สะพานควาย • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "phone": "097-297-4610",
+  "googleMapsUrl": "https://maps.google.com/?q=Smile+Creations+Dental+Clinic+Saphan+Khwai",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Smile Creations Dental (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 15:00", "15:30 – 17:30", "18:00 – 19:30"],
+  "highlights": [
+    "แสดงแพ็กเกจทันตกรรมดิจิทัล จัดฟัน และวีเนียร์ชัดเจนบนมือถือ",
+    "คนไข้นัดวันเวลาส่งเข้า LINE คลินิกได้ทันที ลดขั้นตอนถามซ้ำ",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน แถมป้าย QR ตั้งเคาน์เตอร์"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "scdc-veneer",
+      "category": "ทันตกรรมความงามดิจิทัล",
+      "name": "ออกแบบรอยยิ้มดิจิทัล & วีเนียร์",
+      "price": 12000,
+      "durationMinutes": 60,
+      "description": "สแกนและวางแผนรอยยิ้มด้วยระบบดิจิทัลโดยทันตแพทย์เฉพาะทาง",
+      "badge": "Signature",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "scdc-ortho",
+      "category": "จัดฟัน",
+      "name": "ปรึกษาจัดฟันโลหะ / จัดฟันใส",
+      "price": 1500,
+      "durationMinutes": 45,
+      "description": "นัดคิวปรึกษาล่วงหน้าไม่ต้องรอนาน พร้อมปรับราคาโปรโมชันเองผ่าน Google Sheet ได้",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

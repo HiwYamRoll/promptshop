@@ -1,0 +1,68 @@
+{
+  "slug": "cat-in-town-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Cat in Town Bangkok โรงแรมแมว & อาบน้ำตัดขน",
+  "nameEn": "Cat in Town Bangkok Cat Hotel & Grooming",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาห้องพักน้องแมว & อาบน้ำตัดขน พร้อมปุ่มเลือกวันฝากเลี้ยงส่งเข้า LINE @catintown ทันที",
+  "taglineEn": "Cat hotel rooms & pet grooming price menu with instant LINE booking to @catintown.",
+  "categoryLabel": "Cat Hotel & Pet Grooming • Bangkok",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "กรุงเทพมหานคร (ปรับใส่พิกัดสาขาและแผนที่จริงได้)",
+  "district": "กรุงเทพมหานคร",
+  "openHours": "เปิดบริการทุกวัน 09:00 – 20:00 น.",
+  "lineOaId": "@catintown",
+  "lineUrl": "https://line.me/R/ti/p/@catintown",
+  "googleMapsUrl": "https://maps.google.com/?q=Cat+in+Town+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Cat in Town Bangkok (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["09:30 – 11:00", "11:30 – 13:30", "14:00 – 16:00", "16:30 – 18:30"],
+  "highlights": [
+    "รับยอดจองห้องฝากเลี้ยงช่วงวันหยุดปีใหม่เร็วขึ้น ลูกค้าเห็นเรทราคาครบในหน้าเดียว",
+    "กดเลือกประเภทห้อง/บริการอาบน้ำ + วันเช็กอิน ส่งเข้า LINE @catintown ใน 30 วินาที",
+    "สร้าง QR พร้อมเพย์รับมัดจำล็อกห้องพักน้องแมวอัตโนมัติ แก้ราคาผ่าน Google Sheet ฟรี"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "cit-room-std",
+      "category": "โรงแรมแมว (Cat Hotel)",
+      "categoryEn": "Cat Hotel Boarding",
+      "name": "ห้องพัก Standard Suite (1–2 ตัว / คืน)",
+      "nameEn": "Standard Cat Suite (per night)",
+      "price": 450,
+      "description": "ห้องแอร์ส่วนตัว 24 ชม. มีกล้องดูน้องแมว ทรายแมวและน้ำพุครบ (ปรับราคาจริงได้)",
+      "descriptionEn": "Private air-conditioned suite with 24/7 CCTV and fresh water fountain.",
+      "badge": "ยอดนิยมช่วงปีใหม่",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cit-room-vip",
+      "category": "โรงแรมแมว (Cat Hotel)",
+      "categoryEn": "Cat Hotel Boarding",
+      "name": "ห้องพัก VIP Family Room (สูงสุด 4 ตัว / คืน)",
+      "nameEn": "VIP Family Cat Room (per night)",
+      "price": 850,
+      "description": "พื้นที่กว้างพร้อมคอนโดแมวและมุมชมวิว เหมาะสำหรับครอบครัวแมวหลายตัว",
+      "descriptionEn": "Spacious multi-cat suite with climbing condo and window view.",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "cit-groom",
+      "category": "อาบน้ำ & สปาตัดขน",
+      "categoryEn": "Pet Grooming & Spa",
+      "name": "อาบน้ำ-เป่าขน สปาโอโซน น้องแมว/น้องหมา",
+      "nameEn": "Gentle Bath & Ozone Spa Grooming",
+      "price": 550,
+      "durationMinutes": 90,
+      "description": "แชมพูออร์แกนิกอ่อนโยน ตัดเล็บ เช็ดหู และสางขนพันกันโดยช่างมืออาชีพ",
+      "descriptionEn": "Organic shampoo, nail trim, ear care, and stress-free blow dry.",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

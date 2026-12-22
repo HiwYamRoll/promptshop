@@ -1,0 +1,41 @@
+{
+  "slug": "pattaya-party-villa",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Pattaya Party Pool Villa",
+  "nameEn": "Pattaya Party Pool Villa",
+  "tagline": "ตัวอย่างหน้า Sale Page บ้านพักพูลวิลล่าปาร์ตี้พัทยา พร้อมตัวคำนวณราคาคืนวันธรรมดา-วันหยุดและมัดจำ 50% สดๆ บนมือถือ",
+  "taglineEn": "High-speed party pool villa landing page with instant group pricing & deposit calculator.",
+  "categoryLabel": "Pattaya Party Pool Villa • Demo",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "พัทยา จ.ชลบุรี (ปรับใส่พิกัดบ้านแต่ละหลังได้)",
+  "district": "พัทยา • ชลบุรี",
+  "openHours": "สอบถามและเช็กบ้านว่างได้ทุกวัน 08:00 – 23:00 น.",
+  "phone": "080-000-9050",
+  "googleMapsUrl": "https://maps.google.com/?q=Pattaya+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Pattaya Party Pool Villa (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "คำนวณราคาตามจำนวนคนและจำนวนคืนอัตโนมัติ ปิดจองกลุ่มเพื่อนเร็วขึ้น",
+    "กดปุ่มเดียวส่งสรุปวันเช็กอินเข้า LINE แอดมินพร้อมยอดมัดจำ",
+    "ฝัง Facebook / TikTok Pixel วัดผลแอดได้ครบ",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ppv-party",
+      "name": "Party Pool Villa 4 ห้องนอน (สระใหญ่+คาราโอเกะ)",
+      "subtitle": "รองรับ 12 ท่าน (เสริมได้ถึง 18 ท่าน)",
+      "priceWeekday": 4900,
+      "priceWeekend": 7900,
+      "maxGuests": 12,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["สระว่ายน้ำส่วนตัว + ไฟเธค + โต๊ะพูล + เตา BBQ", "คำนวณยอดมัดจำพร้อม QR พร้อมเพย์ทันที"],
+      "recommended": true
+    }
+  ]
+}

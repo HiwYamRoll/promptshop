@@ -1,0 +1,58 @@
+{
+  "slug": "chefjow-catering",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "เชฟโจว แคเทอริ่ง (Chefjow Catering)",
+  "nameEn": "Chefjow Catering Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บเลือกแพ็กเกจบุฟเฟ่ต์ ค็อกเทล ซุ้มอาหาร อาหารกล่อง และเค้กงานเลี้ยง ส่งสรุปยอดเข้า LINE ทันที",
+  "taglineEn": "Mobile catering & event cake catalog with instant cart-to-LINE quote summary.",
+  "categoryLabel": "Catering & Event Cake • Bangkok",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "นวมินทร์ บึงกุ่ม กรุงเทพฯ (บริการจัดเลี้ยงทั่ว กทม. และปริมณฑล)",
+  "district": "นวมินทร์ • บึงกุ่ม • กรุงเทพฯ",
+  "openHours": "เปิดบริการรับจัดงานทุกวัน 07:00 – 21:00 น.",
+  "phone": "082-220-8444",
+  "lineUrl": "https://line.me/ti/p/~chefjow",
+  "googleMapsUrl": "https://maps.google.com/?q=Nawamin+Bueng+Kum+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "เชฟโจว แคเทอริ่ง (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "ลูกค้ากดเลือกเซ็ตบุฟเฟ่ต์/ค็อกเทล/เค้กวันเกิด + จำนวนชุด เห็นยอดรวมทันที",
+    "กดปุ่มเดียวส่งสรุปรายการขอใบเสนอราคาเข้า LINE ร้าน",
+    "แก้ราคาและเพิ่มเมนูพิเศษช่วงปีใหม่เองผ่าน Google Sheet ฟรีตลอดชีพ"
+  ],
+  "theme": { "primary": "#231914", "accent": "#B45309", "surface": "#FAF6F0", "ink": "#231914" },
+  "items": [
+    {
+      "id": "cj-buffet",
+      "category": "จัดเลี้ยงบุฟเฟ่ต์ & ค็อกเทล",
+      "name": "เซ็ตบุฟเฟ่ต์ / ค็อกเทลงานเลี้ยง (สำหรับ 50 ท่าน)",
+      "price": 13500,
+      "description": "อาหารคัดสรรพิเศษโดยเชฟโจว พร้อมจัดไลน์สวยงามและพนักงานดูแล (ปรับราคาจริงได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cj-station",
+      "category": "ซุ้มอาหาร & อาหารกล่อง",
+      "name": "ซุ้มอาหารออกงาน / ข้าวกล่องงานประชุม (30 ชุด)",
+      "price": 2900,
+      "description": "เลือกเมนูยอดนิยมสำหรับงานอีเวนต์ งานบริษัท และงานทำบุญ",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "cj-cake",
+      "category": "เค้กงานเลี้ยง & วันเกิด",
+      "name": "เค้กพรีเมียมงานเลี้ยง / วันเกิด (สั่งทำตามธีม)",
+      "price": 1890,
+      "description": "อบสดใหม่ วัตถุดิบพรีเมียม เหมาะสั่งคู่กับเซ็ตจัดเลี้ยงงานปาร์ตี้",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}
