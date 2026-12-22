@@ -2,7 +2,9 @@ export interface AgencyConfig {
   brandName: string;
   brandNameTh: string;
   tagline: string;
-  /** Replace with your real LINE OA or LINE add-friend URL before sharing publicly */
+  /** Public LINE ID displayed for direct add-friend */
+  contactLineId: string;
+  /** Official LINE add-friend URL */
   contactLineUrl: string;
   /** Optional LINE OA ID (e.g. '@promptshop') for prefilled inquiry messages */
   contactLineOaId: string;
@@ -28,7 +30,8 @@ export const AGENCY_CONFIG: AgencyConfig = {
   brandName: 'PromptShop Studio',
   brandNameTh: 'พร้อมช็อป สตูดิโอ',
   tagline: 'เว็บหน้าร้าน เมนูดิจิทัล & ระบบจองคิวเข้า LINE — จ่ายครั้งเดียวจบ ไม่มีรายเดือน',
-  contactLineUrl: 'https://line.me/R/ti/p/~YOUR_LINE_ID',
+  contactLineId: 'nuwissanu251148',
+  contactLineUrl: 'https://line.me/ti/p/~nuwissanu251148',
   contactLineOaId: '',
   contactMessengerUrl: '',
   publicBaseUrl: 'https://hiwyamroll.github.io/promptshop',

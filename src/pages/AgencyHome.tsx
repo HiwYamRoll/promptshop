@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Check,
   ChevronDown,
+  Copy,
   Database,
   ExternalLink,
   FileText,
@@ -80,6 +81,17 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
   const [sandboxAmount, setSandboxAmount] = useState(1990);
   const [sandboxQr, setSandboxQr] = useState('');
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [copiedLine, setCopiedLine] = useState(false);
+
+  const handleCopyLineId = async () => {
+    try {
+      await navigator.clipboard.writeText(AGENCY_CONFIG.contactLineId);
+      setCopiedLine(true);
+      setTimeout(() => setCopiedLine(false), 1800);
+    } catch {
+      // ignore
+    }
+  };
 
   const activeTab = DEMO_TABS[activeTabIdx];
   const activeShop = FLAGSHIP_SHOPS.find((s) => s.slug === activeTab.slug) ?? FLAGSHIP_SHOPS[0];
@@ -186,11 +198,19 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                 href={AGENCY_CONFIG.contactLineUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-2xl border border-emerald-600/30 bg-emerald-50 px-5 py-3.5 text-sm font-bold text-emerald-950 transition hover:bg-emerald-100"
+                className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#05b34c]"
               >
-                ทักขอตัวอย่างร้านคุณ (ฟรี)
-                <ExternalLink className="h-4 w-4 text-emerald-700" />
+                แอด LINE ขอตัวอย่างฟรี
+                <ExternalLink className="h-4 w-4" />
               </a>
+              <button
+                type="button"
+                onClick={handleCopyLineId}
+                className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
+              >
+                {copiedLine ? <Check className="h-4 w-4 text-emerald-600" /> : <Copy className="h-4 w-4 text-slate-500" />}
+                {copiedLine ? 'คัดลอก LINE ID แล้ว!' : `LINE ID: ${AGENCY_CONFIG.contactLineId}`}
+              </button>
             </div>
 
             <div className="mt-7 grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
@@ -568,6 +588,17 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
           {AGENCY_CONFIG.brandName} ({AGENCY_CONFIG.brandNameTh})
         </p>
         <p className="mt-1">เว็บหน้าร้าน เมนู QR และระบบจองคิวเข้า LINE สำหรับธุรกิจไทย • จ่ายครั้งเดียว ไม่มีรายเดือน</p>
+        <p className="mt-2 font-semibold text-emerald-800">
+          ติดต่อสอบถาม / ขอตัวอย่างเว็บฟรี — LINE ID:{' '}
+          <a
+            href={AGENCY_CONFIG.contactLineUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="underline hover:text-emerald-600"
+          >
+            {AGENCY_CONFIG.contactLineId}
+          </a>
+        </p>
       </footer>
     </div>
   );
