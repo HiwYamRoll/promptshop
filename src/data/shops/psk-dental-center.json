@@ -1,0 +1,50 @@
+{
+  "slug": "psk-dental-center",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "PSK Dental Center สะพานควาย",
+  "nameEn": "PSK Dental Center Saphan Khwai",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาทันตกรรมและปุ่มจองคิวเลือกวันเวลาส่งเข้า LINE @pskdentalcenter ลดเวลาแอดมินตอบแชท",
+  "taglineEn": "Clean service price menu & instant LINE booking preview for PSK Dental Center.",
+  "categoryLabel": "Dental Center • Saphan Khwai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ย่านสะพานควาย / ประดิพัทธ์ พญาไท กรุงเทพฯ",
+  "district": "สะพานควาย • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "lineOaId": "@pskdentalcenter",
+  "lineUrl": "https://line.me/R/ti/p/@pskdentalcenter",
+  "googleMapsUrl": "https://maps.google.com/?q=PSK+Dental+Center+Saphan+Khwai",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "PSK Dental Center (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 14:30", "15:00 – 17:00", "17:30 – 19:30"],
+  "highlights": [
+    "แสดงรายการทันตกรรมและสิทธิ์รักษาชัดเจนบนหน้ามือถือหน้าเดียว",
+    "คนไข้เลือกวัน-เวลาส่งเข้า LINE @pskdentalcenter ทันที",
+    "แถมป้าย QR ตั้งเคาน์เตอร์ + แก้ราคาเองผ่าน Google Sheet ไม่มีรายเดือน"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "psk-scale",
+      "category": "ทันตกรรมทั่วไป",
+      "name": "ขูดหินปูน / อุดฟัน / ถอนฟัน (รองรับสิทธิ์)",
+      "price": 900,
+      "durationMinutes": 45,
+      "description": "ตรวจสุขภาพฟันและวางแผนการรักษาโดยทันตแพทย์ พร้อมแจ้งสิทธิ์ที่ใช้ได้ชัดเจน",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "psk-check",
+      "category": "ทันตกรรมเฉพาะทาง",
+      "name": "ปรึกษาจัดฟัน / ครอบฟัน / ผ่าฟันคุด",
+      "price": 1200,
+      "durationMinutes": 60,
+      "description": "นัดคิวล่วงหน้าเพื่อลดเวลารอที่คลินิก ส่งวัน-เวลาเข้า LINE @pskdentalcenter ได้ทันที",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

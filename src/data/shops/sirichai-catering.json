@@ -1,0 +1,69 @@
+{
+  "slug": "sirichai-catering",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "ศิริชัย เคเทอริ่ง (Sirichai Catering)",
+  "nameEn": "Sirichai Catering Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บเลือกเซ็ตบุฟเฟ่ต์ อาหารกล่อง และจัดเลี้ยงพระ พร้อมคำนวณยอดและส่งสรุปเข้า LINE @sirichai-catering ทันที",
+  "taglineEn": "Interactive catering package & lunchbox catalog with instant LINE OA order summary.",
+  "categoryLabel": "Catering & Event Food • Bangkok",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "เขตลาดพร้าว กรุงเทพมหานคร (บริการจัดส่งทั่วกรุงเทพฯ และปริมณฑล)",
+  "district": "ลาดพร้าว • กรุงเทพฯ",
+  "openHours": "รับจัดงานและสอบถามทุกวัน 07:00 – 21:00 น.",
+  "phone": "092-561-5251",
+  "lineOaId": "@sirichai-catering",
+  "lineUrl": "https://line.me/R/ti/p/@sirichai-catering",
+  "googleMapsUrl": "https://maps.google.com/?q=Lat+Phrao+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "ศิริชัย เคเทอริ่ง (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "ลูกค้ากดเลือกเซ็ตอาหาร + จำนวนชุด ระบบคำนวณยอดรวมให้ทันที",
+    "กดปุ่มเดียวส่งรายการขอใบเสนอราคาเข้า LINE @sirichai-catering",
+    "แก้ราคาหรือเพิ่มเมนูพิเศษช่วงเทศกาลเองได้ผ่าน Google Sheet"
+  ],
+  "theme": { "primary": "#231914", "accent": "#B45309", "surface": "#FAF6F0", "ink": "#231914" },
+  "items": [
+    {
+      "id": "sc-buffet-50",
+      "category": "จัดเลี้ยงบุฟเฟ่ต์",
+      "name": "เซ็ตบุฟเฟ่ต์ไทย 5 อย่าง (สำหรับ 50 ท่าน)",
+      "price": 12500,
+      "description": "รวมอุปกรณ์จัดไลน์ จานช้อน และพนักงานดูแลตลอดงาน (ตัวอย่างราคาปรับแก้ผ่าน Google Sheet ได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "เพิ่มเติม",
+          "required": true,
+          "choices": [
+            { "label": "เซ็ตมาตรฐาน (อาหาร 5 + ของหวาน 1)", "priceDelta": 0 },
+            { "label": "เพิ่มซุ้มก๋วยเตี๋ยว/เครื่องดื่มสมุนไพร", "priceDelta": 2500 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-monk",
+      "category": "จัดเลี้ยงพระ / ทำบุญบ้าน",
+      "name": "แพ็กเกจทำบุญบ้านครบชุด (พระ 9 รูป + แขก 30 ท่าน)",
+      "price": 14900,
+      "description": "ชุดโตกถวายพระพุทธ พระสงฆ์ และอาหารบุฟเฟ่ต์แขกพร้อมอุปกรณ์ครบชุด",
+      "badge": "ครบจบ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sc-box",
+      "category": "ข้าวกล่อง & Snack Box",
+      "name": "ข้าวกล่องพรีเมียมงานประชุม (ชุดละ 30 กล่อง)",
+      "price": 2550,
+      "description": "เลือกกับข้าว 2 อย่าง + ผลไม้ตามฤดูกาล ส่งตรงเวลาทั่วกรุงเทพฯ",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

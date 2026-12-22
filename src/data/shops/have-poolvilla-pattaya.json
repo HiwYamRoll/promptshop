@@ -1,0 +1,43 @@
+{
+  "slug": "have-poolvilla-pattaya",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Have Poolvilla พัทยา",
+  "nameEn": "Have Poolvilla Pattaya",
+  "tagline": "ตัวอย่างหน้า Sale Page คำนวณราคาพูลวิลล่าพัทยา-บางเสร่-สัตหีบ ส่งสรุปเช็กบ้านว่างเข้า LINE @havepoolvilla ตลอด 24 ชม.",
+  "taglineEn": "Instant price & deposit Sale Page for Pattaya pool villas connected to @havepoolvilla.",
+  "categoryLabel": "Pattaya • Bang Saray • Sattahip",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "พัทยา – บางเสร่ – สัตหีบ จ.ชลบุรี",
+  "district": "พัทยา • ชลบุรี",
+  "openHours": "บริการรับจอง 24 ชม.",
+  "phone": "094-663-4655",
+  "lineOaId": "@havepoolvilla",
+  "lineUrl": "https://line.me/R/ti/p/@havepoolvilla",
+  "googleMapsUrl": "https://maps.google.com/?q=Pattaya+Thailand",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Have Poolvilla Pattaya (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "ลูกค้ากดคำนวณราคาคืนวันธรรมดา-วันหยุดและจำนวนคนเองได้ทันที",
+    "ส่งสรุปวันเช็กอินเข้า LINE @havepoolvilla ช่วยแอดมินปิดจองเร็วขึ้น 2 เท่า",
+    "เหมาะยิงแอด TikTok / Facebook แยกบ้านขายดีแต่ละหลัง",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "hpv-party",
+      "name": "Pattaya Party Pool Villa 4 ห้องนอน",
+      "subtitle": "รองรับ 12 ท่าน • สไลเดอร์ + โต๊ะพูล + คาราโอเกะ",
+      "priceWeekday": 4900,
+      "priceWeekend": 7900,
+      "maxGuests": 12,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["ส่งสรุปเช็กวันว่างเข้า LINE @havepoolvilla ทันที", "สร้าง QR มัดจำ 50% อัตโนมัติ"],
+      "recommended": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "finest-pool-villa",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Finest Pool Villa หัวหิน-ชะอำ",
+  "nameEn": "Finest Pool Villa Hua Hin - Cha-Am",
+  "tagline": "ตัวอย่างหน้า Sale Page ยิงแอด & คำนวณราคาพูลวิลล่าอัตโนมัติ สำหรับโซนหัวหิน-ชะอำ-ปราณบุรี",
+  "taglineEn": "High-speed conversion Sale Page with instant price & deposit calculator.",
+  "categoryLabel": "Hua Hin • Cha-Am • Pranburi Villa",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "หัวหิน – ชะอำ – ปราณบุรี",
+  "district": "หัวหิน • ชะอำ • ปราณบุรี",
+  "openHours": "ติดต่อสอบถามได้ทุกวัน 08:00 – 22:00 น.",
+  "phone": "080-640-9563",
+  "googleMapsUrl": "https://maps.google.com/?q=Hua+Hin+Cha+Am",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Finest Pool Villa (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "โหลดไว < 1 วินาที ไม่เสียค่าแอดฟรีจากหน้าเว็บอืด",
+    "ลูกค้ากดคำนวณราคา + มัดจำ 50% เองได้ก่อนทักแชท",
+    "ส่งสรุปข้อมูลจองครบถ้วนเข้า LINE ใน 1 แตะ",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือนตลอดชีพ"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "fpv-beach",
+      "name": "แพ็กเกจวิลล่าใกล้ทะเล 3–4 ห้องนอน",
+      "subtitle": "รองรับ 10 ท่าน • สระเกลือ + ปิ้งย่าง + คาราโอเกะ",
+      "priceWeekday": 5500,
+      "priceWeekend": 7900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["ปรับราคาวันธรรมดา-วันหยุดตามจริงของแต่ละหลังได้", "รองรับ 2 ภาษา ไทย/อังกฤษ"],
+      "recommended": true
+    }
+  ]
+}

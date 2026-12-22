@@ -1,0 +1,48 @@
+{
+  "slug": "hong-catering",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "หงส์เคเทอริ่ง (Hong Catering)",
+  "nameEn": "Hong Catering Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บแพ็กเกจจัดเลี้ยงบุฟเฟ่ต์ งานแต่ง งานบุญ และจัดเลี้ยงบริษัท ส่งสรุปเช็กคิวเข้า LINE @hongcatering",
+  "taglineEn": "Interactive catering catalog with instant quote dispatch to @hongcatering.",
+  "categoryLabel": "Event Catering • Bangkok",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "คู้บอน คลองสามวา กรุงเทพฯ (บริการทั่ว กทม.-ปริมณฑล)",
+  "district": "คลองสามวา • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 07:30 – 20:30 น.",
+  "phone": "097-051-2333",
+  "lineOaId": "@hongcatering",
+  "lineUrl": "https://line.me/R/ti/p/@hongcatering",
+  "googleMapsUrl": "https://maps.google.com/?q=Khlong+Sam+Wa+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "หงส์เคเทอริ่ง (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "ลูกค้าเลือกแพ็กเกจจัดเลี้ยงและจำนวนแขกส่งเข้า LINE @hongcatering ทันที",
+    "รองรับสร้าง QR มัดจำคิวงานผ่านพร้อมเพย์อัตโนมัติ",
+    "แก้ราคาและเมนูเองผ่าน Google Sheet ฟรี ไม่มีรายเดือน"
+  ],
+  "theme": { "primary": "#231914", "accent": "#B45309", "surface": "#FAF6F0", "ink": "#231914" },
+  "items": [
+    {
+      "id": "hong-corp",
+      "category": "จัดเลี้ยงบริษัท & ปาร์ตี้",
+      "name": "บุฟเฟ่ต์จัดเลี้ยงบริษัท (สำหรับ 50 ท่าน)",
+      "price": 13500,
+      "description": "ครบไลน์อาหารไทย-นานาชาติ พร้อมอุปกรณ์และพนักงานบริการ (ปรับราคาจริงได้)",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hong-wed",
+      "category": "งานแต่งงาน & งานบุญ",
+      "name": "แพ็กเกจจัดเลี้ยงงานเช้า-ทำบุญครบวงจร",
+      "price": 18900,
+      "description": "ชุดอาหารพระสงฆ์ + บุฟเฟ่ต์แขก + ซุ้มเครื่องดื่มและของว่าง",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

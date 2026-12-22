@@ -1,0 +1,55 @@
+{
+  "slug": "poolvillas-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "name": "Poolvillas Huahin",
+  "nameEn": "Poolvillas Huahin",
+  "tagline": "หน้า Sale Page ตัวอย่างเฉพาะบ้านพักพร้อมตัวคำนวณราคาวันธรรมดา-วันหยุดและส่งสรุปเข้า LINE @poolvillashuahin ทันที",
+  "taglineEn": "Fast mobile Sale Page with instant weekday/weekend & deposit calculator connected to @poolvillashuahin.",
+  "categoryLabel": "Hua Hin Pool Villa • Sale Page Demo",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "หัวหิน • ประจวบคีรีขันธ์ (ปรับใส่พิกัดบ้านแต่ละหลังได้ทันที)",
+  "district": "หัวหิน • ประจวบคีรีขันธ์",
+  "openHours": "เช็กอิน 14:00 น. • เช็กเอาต์ 11:00 น.",
+  "phone": "083-824-2955",
+  "lineOaId": "@poolvillashuahin",
+  "lineUrl": "https://line.me/R/ti/p/@poolvillashuahin",
+  "googleMapsUrl": "https://maps.google.com/?q=Hua+Hin",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Poolvillas Huahin (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "highlights": [
+    "โหลดเร็ว < 1 วินาที เหมาะยิงแอด Facebook / TikTok แยกบ้านแต่ละหลัง",
+    "ลูกค้ากดคำนวณราคาวันธรรมดา-วันหยุด + ค่าเสริมคนได้เอง ลดแอดมินตอบซ้ำ",
+    "กดปุ่มเดียวส่งสรุปวันเข้าพักและยอดมัดจำ 50% เข้า LINE @poolvillashuahin",
+    "จ่ายครั้งเดียวจบ ไม่มีค่ารายเดือน โฮสต์ฟรีตลอดชีพ"
+  ],
+  "theme": { "primary": "#0D2C34", "accent": "#D95D39", "surface": "#F6F4EE", "ink": "#0D2C34" },
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pvh-3br",
+      "name": "บ้านพูลวิลล่า 3 ห้องนอน (ตัวอย่างปรับราคาได้)",
+      "subtitle": "รองรับ 8–10 ท่าน • สระว่ายน้ำส่วนตัว + คาราโอเกะ + โต๊ะพูล",
+      "priceWeekday": 4900,
+      "priceWeekend": 6900,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["ปรับราคาและรูปบ้านจริงได้ทุกหลัง", "ส่งสรุปเข้า LINE @poolvillashuahin อัตโนมัติ"],
+      "recommended": true
+    },
+    {
+      "id": "pvh-5br",
+      "name": "บ้านพูลวิลล่าใหญ่ 5 ห้องนอน (กรุ๊ปใหญ่)",
+      "subtitle": "รองรับ 15–20 ท่าน • สระใหญ่ + สไลเดอร์ + เตา BBQ",
+      "priceWeekday": 7900,
+      "priceWeekend": 11900,
+      "maxGuests": 15,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": ["รองรับ 2 ภาษา ไทย/อังกฤษ สำหรับลูกค้าต่างชาติ", "ฝัง Facebook/TikTok Pixel วัดผลแอดได้"],
+      "recommended": false
+    }
+  ]
+}

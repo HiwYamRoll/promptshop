@@ -1,0 +1,56 @@
+{
+  "slug": "smileandco-dental",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Smile & Co. Dental Clinic",
+  "nameEn": "Smile & Co. Dental Clinic",
+  "tagline": "ตัวอย่างหน้าเว็บแสดงแพ็กเกจ Invisalign วีเนียร์ รากฟันเทียม และระบบนัดปรึกษาส่งเข้า LINE @smileandco (รองรับ 2 ภาษา TH/EN)",
+  "taglineEn": "Bilingual TH/EN Invisalign, veneer & implant booking landing page connected to @smileandco.",
+  "categoryLabel": "Aesthetic Dental Clinic • TH / EN",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "กรุงเทพมหานคร",
+  "district": "กรุงเทพมหานคร",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "lineOaId": "@smileandco",
+  "lineUrl": "https://line.me/R/ti/p/@smileandco",
+  "googleMapsUrl": "https://maps.google.com/?q=Smile+and+Co+Dental+Clinic+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Smile & Co. Dental (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 15:00", "15:30 – 17:30", "18:00 – 19:30"],
+  "highlights": [
+    "รองรับสลับ 2 ภาษา ไทย/อังกฤษ สำหรับรับคนไข้ต่างชาติและ Expat",
+    "นัดคิวปรึกษาส่งข้อมูลครบเข้า LINE @smileandco ใน 30 วินาที",
+    "จ่ายครั้งเดียวจบ ไม่มีรายเดือน แก้ราคาโปรโมชันเองผ่าน Google Sheet ได้"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "sc-invis",
+      "category": "จัดฟันใส Invisalign",
+      "categoryEn": "Invisalign Clear Aligners",
+      "name": "ปรึกษาและสแกนฟัน 3 มิติ Invisalign",
+      "nameEn": "Invisalign 3D iTero Scan & Consultation",
+      "price": 1500,
+      "durationMinutes": 45,
+      "description": "เห็นภาพจำลองรอยยิ้มก่อนเริ่มจัดฟัน พร้อมวางแผนโดยทันตแพทย์เฉพาะทาง",
+      "descriptionEn": "Preview your future smile with 3D digital scan and specialist consultation.",
+      "badge": "Best Seller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sc-veneer",
+      "category": "วีเนียร์ & รากฟันเทียม",
+      "categoryEn": "Veneers & Implants",
+      "name": "ออกแบบรอยยิ้ม พอร์ซเลนวีเนียร์ (ต่อซี่)",
+      "nameEn": "Custom Porcelain Veneer (per tooth)",
+      "price": 12000,
+      "durationMinutes": 60,
+      "description": "ออกแบบเฉดสีและรูปฟันธรรมชาติเฉพาะบุคคล (ปรับราคาจริงได้)",
+      "descriptionEn": "Bespoke shade and natural contour smile design.",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

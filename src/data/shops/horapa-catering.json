@@ -1,0 +1,58 @@
+{
+  "slug": "horapa-catering",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "name": "โหระพา แคทเทอริ่ง (Horapa Catering)",
+  "nameEn": "Horapa Catering Bangkok",
+  "tagline": "ตัวอย่างหน้าเว็บเลือกแพ็กเกจบุฟเฟ่ต์ โต๊ะไทย/จีน ปิ่นโตถวายพระ และสแน็คบ็อกซ์ ส่งสรุปเข้า LINE @horapabuffet",
+  "taglineEn": "Mobile-first catering menu & instant order builder connected to @horapabuffet.",
+  "categoryLabel": "Thai Catering & Snack Box • Bangkok",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "บางพลัด กรุงเทพฯ และปริมณฑล",
+  "district": "บางพลัด • กรุงเทพฯ",
+  "openHours": "เปิดบริการรับจัดงานทุกวัน 07:00 – 20:00 น.",
+  "phone": "081-554-5662",
+  "lineOaId": "@horapabuffet",
+  "lineUrl": "https://line.me/R/ti/p/@horapabuffet",
+  "googleMapsUrl": "https://maps.google.com/?q=Bang+Phlat+Bangkok",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "โหระพา แคทเทอริ่ง (ตัวอย่างเดโม)",
+  "bilingual": false,
+  "highlights": [
+    "ลดเวลาแอดมินส่งรูปเมนูหลายสิบใบ ลูกค้ากดเลือกเซ็ตบนมือถือได้เอง",
+    "ส่งสรุปออเดอร์และยอดรวมเข้า LINE @horapabuffet ใน 1 คลิก",
+    "อัปเดตเมนู/ราคาโปรปีใหม่เองได้ผ่าน Google Sheet ไม่มีค่ารายเดือน"
+  ],
+  "theme": { "primary": "#231914", "accent": "#B45309", "surface": "#FAF6F0", "ink": "#231914" },
+  "items": [
+    {
+      "id": "hc-buffet",
+      "category": "บุฟเฟ่ต์ & โต๊ะไทย",
+      "name": "เซ็ตบุฟเฟ่ต์งานเลี้ยงบริษัท (30 ท่าน)",
+      "price": 8900,
+      "description": "อาหารคาว 5 อย่าง + ข้าวหอมมะลิ + ของหวาน + น้ำสมุนไพร (ปรับราคาจริงได้เอง)",
+      "badge": "ขายดีช่วงปีใหม่",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hc-pinto",
+      "category": "ปิ่นโตถวายพระ",
+      "name": "ชุดปิ่นโตถวายพระ 9 รูป + อาหารถวายพระพุทธ",
+      "price": 4500,
+      "description": "จัดชุดปิ่นโตสวยงามพร้อมดอกไม้ธูปเทียนและน้ำปานะ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hc-snack",
+      "category": "Snack Box งานประชุม",
+      "name": "Snack Box เบเกอรี่ 2 ชิ้น + น้ำผลไม้ (ชุด 50 กล่อง)",
+      "price": 2950,
+      "description": "ขนมอบสดใหม่พร้อมกล่องสวยงาม เหมาะสำหรับงานสัมมนาและงานพิธี",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

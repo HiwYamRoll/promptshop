@@ -1,0 +1,62 @@
+{
+  "slug": "teethtalk-dental",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "name": "Teeth Talk Dental Clinic",
+  "nameEn": "Teeth Talk Dental Clinic",
+  "tagline": "ตัวอย่างหน้าเว็บเรทราคาโปรโมชันทันตกรรม + ระบบเลือกวันเวลานัดหมอส่งเข้า LINE @teethtalk ภายใน 30 วินาที",
+  "taglineEn": "Fast mobile dental price menu & 30-second LINE OA appointment booking preview.",
+  "categoryLabel": "Dental Clinic • Booking Demo",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "กรุงเทพมหานคร (รองรับหลายสาขาและปรับเพิ่มตัวเลือกสาขาได้)",
+  "district": "กรุงเทพมหานคร",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "lineOaId": "@teethtalk",
+  "lineUrl": "https://line.me/R/ti/p/@teethtalk",
+  "googleMapsUrl": "https://maps.google.com/?q=Teeth+Talk+Dental+Clinic",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Teeth Talk Dental (ตัวอย่างเดโม)",
+  "bilingual": true,
+  "bookingTimeSlots": ["10:30 – 12:00", "13:00 – 14:30", "15:00 – 16:30", "17:00 – 19:00"],
+  "highlights": [
+    "โหลดไว < 1 วินาที เหมาะวางบนลิงก์ Bio TikTok / IG / Google Maps และยิงแอด",
+    "คนไข้เลือกหัตถการ + วัน + ช่วงเวลา แล้วส่งข้อความนัดเข้า LINE @teethtalk",
+    "แก้ราคาโปรโมชันประจำเดือนเองผ่าน Google Sheet ฟรีตลอดชีพ"
+  ],
+  "theme": { "primary": "#271C24", "accent": "#A8586B", "surface": "#FCF9F7", "ink": "#271C24" },
+  "items": [
+    {
+      "id": "tt-scale",
+      "category": "ทันตกรรมทั่วไป",
+      "name": "ขูดหินปูน + ขัดฟัน (ใช้สิทธิ์ประกันสังคมได้)",
+      "price": 900,
+      "durationMinutes": 45,
+      "description": "ตรวจสุขภาพช่องปากและขูดหินปูนโดยทันตแพทย์ (ปรับราคาตามโปรจริงของคลินิกได้)",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "tt-ortho",
+      "category": "จัดฟัน",
+      "name": "ปรึกษาจัดฟันโลหะ / จัดฟันใส (เคลียร์ช่องปากราคาพิเศษ)",
+      "price": 1500,
+      "durationMinutes": 60,
+      "description": "วางแผนการรักษาร่วมกับทันตแพทย์จัดฟันเฉพาะทาง พร้อมแบ่งชำระสบายๆ",
+      "badge": "โปรโมชัน",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "tt-whiten",
+      "category": "ทันตกรรมความงาม",
+      "name": "ฟอกสีฟัน Cool Light / Zoom",
+      "price": 3900,
+      "originalPrice": 5500,
+      "durationMinutes": 60,
+      "description": "ปรับสีฟันขาวใสขึ้นอย่างปลอดภัย ดูแลโดยทีมทันตแพทย์ตลอดขั้นตอน",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}
