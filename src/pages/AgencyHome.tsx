@@ -1130,6 +1130,31 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             : 'เว็บหน้าร้าน เมนู QR และระบบจองคิวเข้า LINE สำหรับธุรกิจไทย • จ่ายครั้งเดียว ไม่มีรายเดือน'}
         </p>
         <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">
+          <button
+            type="button"
+            onClick={() => onNavigate('#/tourism')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'Tourism & Expat Direct Booking' : 'โซลูชันธุรกิจท่องเที่ยว / พูลวิลล่า'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/restaurant')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'Restaurant & Café QR Menus' : 'โซลูชันร้านอาหาร / คาเฟ่'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/deck')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? '1-Page PDF Brochure' : 'โบรชัวร์ราคา PDF 1 หน้า'}
+          </button>
+        </p>
+        <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">
           <span>
             Email:{' '}
             <a

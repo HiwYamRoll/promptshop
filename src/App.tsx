@@ -2,6 +2,8 @@ import { useCallback, useEffect, useState } from 'react';
 import { getShopBySlugSync, loadShopBySlug } from './data/shops';
 import type { ShopConfig } from './lib/site-schema';
 import { AgencyHome } from './pages/AgencyHome';
+import { VerticalLanding } from './pages/VerticalLanding';
+import { SalesDeckPage } from './pages/SalesDeckPage';
 import { CafeMenuTemplate } from './templates/CafeMenuTemplate';
 import { ClinicSalonTemplate } from './templates/ClinicSalonTemplate';
 import { SalePageTemplate } from './templates/SalePageTemplate';
@@ -9,12 +11,15 @@ import { QrPosterPage } from './tools/QrPosterPage';
 import { InvoiceGenerator } from './tools/InvoiceGenerator';
 
 function parseHashRoute(hash: string): {
-  route: 'home' | 'home-en' | 'shop' | 'poster' | 'invoice';
+  route: 'home' | 'home-en' | 'tourism' | 'restaurant' | 'deck' | 'shop' | 'poster' | 'invoice';
   slug?: string;
 } {
   const clean = hash.replace(/^#\/?/, '').split('?')[0].replace(/\/$/, '');
   if (!clean) return { route: 'home' };
   if (clean === 'en' || clean === 'global') return { route: 'home-en' };
+  if (clean === 'tourism' || clean === 'expat') return { route: 'tourism' };
+  if (clean === 'restaurant' || clean === 'cafe') return { route: 'restaurant' };
+  if (clean === 'deck' || clean === 'brochure') return { route: 'deck' };
   if (clean === 'invoice') return { route: 'invoice' };
   if (clean.startsWith('s/')) {
     return { route: 'shop', slug: clean.slice(2) };
@@ -87,6 +92,14 @@ export function App() {
 
   if (parsed.route === 'invoice') {
     return <InvoiceGenerator onNavigate={navigate} />;
+  }
+
+  if (parsed.route === 'tourism' || parsed.route === 'restaurant') {
+    return <VerticalLanding vertical={parsed.route} onNavigate={navigate} />;
+  }
+
+  if (parsed.route === 'deck') {
+    return <SalesDeckPage onNavigate={navigate} />;
   }
 
   if ((parsed.route === 'poster' || parsed.route === 'shop') && slug) {
