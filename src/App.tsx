@@ -95,7 +95,7 @@ export function App() {
   }
 
   if (parsed.route === 'tourism' || parsed.route === 'restaurant') {
-    return <VerticalLanding vertical={parsed.route} onNavigate={navigate} />;
+    return <VerticalLanding key={parsed.route} vertical={parsed.route} onNavigate={navigate} />;
   }
 
   if (parsed.route === 'deck') {
