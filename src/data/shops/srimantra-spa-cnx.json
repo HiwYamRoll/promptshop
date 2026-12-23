@@ -1,0 +1,83 @@
+{
+  "slug": "srimantra-spa-cnx",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Srimantra Spa Chiang Mai",
+  "nameEn": "Srimantra Spa Chiang Mai",
+  "tagline": "Online Spa Menu & Instant Slot Booking — Zero Monthly Platform Fee",
+  "taglineEn": "Online Spa Menu & Instant Slot Booking — Zero Monthly Platform Fee",
+  "categoryLabel": "Boutique Thai Wellness Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Night Bazaar, Chiang Mai",
+  "district": "Night Bazaar, Chiang Mai",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "srimantraspa@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Srimantra Spa Chiang Mai (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "srimantra-spa-cnx-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Lanna Foot & Shoulder Massage (60m)",
+      "nameEn": "Lanna Foot & Shoulder Massage (60m)",
+      "description": "Relaxing recovery after city tours",
+      "descriptionEn": "Relaxing recovery after city tours",
+      "price": 750,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "srimantra-spa-cnx-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Warm Oil Signature Massage (90m)",
+      "nameEn": "Warm Oil Signature Massage (90m)",
+      "description": "Private serene treatment suite",
+      "descriptionEn": "Private serene treatment suite",
+      "price": 1450,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "srimantra-spa-cnx-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Couples Retreat Package (2 hrs)",
+      "nameEn": "Couples Retreat Package (2 hrs)",
+      "description": "Jacuzzi soak + aroma therapy",
+      "descriptionEn": "Jacuzzi soak + aroma therapy",
+      "price": 3200,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2D1B2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

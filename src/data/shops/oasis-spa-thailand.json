@@ -1,0 +1,70 @@
+{
+  "slug": "oasis-spa-thailand",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Oasis Spa Thailand",
+  "nameEn": "Oasis Spa Thailand",
+  "tagline": "Fast Mobile Treatment Menu & Direct Multi-Branch Booking Preview",
+  "taglineEn": "Fast Mobile Treatment Menu & Direct Multi-Branch Booking Preview",
+  "categoryLabel": "Luxury Spa Sanctuary",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "BKK, CNX, Phuket & Pattaya",
+  "district": "BKK, CNX, Phuket & Pattaya",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "res@oasisspa.net",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Oasis Spa Thailand (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "oasis-spa-thailand-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "King of Oasis Massage (2 hrs)",
+      "nameEn": "King of Oasis Massage (2 hrs)",
+      "description": "Hot herbal compress + warm oil blend",
+      "descriptionEn": "Hot herbal compress + warm oil blend",
+      "price": 3900,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "oasis-spa-thailand-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Aromatherapy Hot Oil (60m)",
+      "nameEn": "Aromatherapy Hot Oil (60m)",
+      "description": "Signature essential oil sanctuary",
+      "descriptionEn": "Signature essential oil sanctuary",
+      "price": 1900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2D1B2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

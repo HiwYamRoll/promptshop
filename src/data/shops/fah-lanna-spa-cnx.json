@@ -1,0 +1,84 @@
+{
+  "slug": "fah-lanna-spa-cnx",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Fah Lanna Spa & Massage",
+  "nameEn": "Fah Lanna Spa & Massage",
+  "tagline": "Direct Spa Reservations — Skip Agency Markup & Lock Your Time Slot",
+  "taglineEn": "Direct Spa Reservations — Skip Agency Markup & Lock Your Time Slot",
+  "categoryLabel": "Award-Winning Chiang Mai Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Old City, Nimman & Night Bazaar, CNX",
+  "district": "Old City, Nimman & Night Bazaar, CNX",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66888049984",
+  "contactEmail": "fahlannaspa@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Fah Lanna Spa & Massage (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "fah-lanna-spa-cnx-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Traditional Thai Massage (60m)",
+      "nameEn": "Traditional Thai Massage (60m)",
+      "description": "Classic Lanna heritage room",
+      "descriptionEn": "Classic Lanna heritage room",
+      "price": 900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "fah-lanna-spa-cnx-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Aromatherapy Oil Massage (90m)",
+      "nameEn": "Aromatherapy Oil Massage (90m)",
+      "description": "Choice of botanical organic oils",
+      "descriptionEn": "Choice of botanical organic oils",
+      "price": 1500,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "fah-lanna-spa-cnx-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Signature Spa Package (2.5 hrs)",
+      "nameEn": "Signature Spa Package (2.5 hrs)",
+      "description": "Body scrub + massage + herbal compress",
+      "descriptionEn": "Body scrub + massage + herbal compress",
+      "price": 2800,
+      "durationMinutes": 150,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2D1B2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

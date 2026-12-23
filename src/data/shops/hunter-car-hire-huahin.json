@@ -1,0 +1,70 @@
+{
+  "slug": "hunter-car-hire-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Hunter Car Hire Hua Hin",
+  "nameEn": "Hunter Car Hire Hua Hin",
+  "tagline": "Reliable Hua Hin Car Rentals with 1st-Class Insurance — Instant Quote",
+  "taglineEn": "Reliable Hua Hin Car Rentals with 1st-Class Insurance — Instant Quote",
+  "categoryLabel": "Hua Hin 1st-Class Insured Cars",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Hua Hin, Thailand",
+  "district": "Hua Hin, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66871671886",
+  "contactEmail": "ying.huntercarhire@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Hunter Car Hire Hua Hin (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "hunter-car-hire-huahin-p-1",
+      "name": "Compact Automatic Car (Daily)",
+      "nameEn": "Compact Automatic Car (Daily)",
+      "subtitle": "1st-class insurance + free Hua Hin delivery",
+      "priceWeekday": 950,
+      "priceWeekend": 1200,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "1st-class insurance + free Hua Hin delivery",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "hunter-car-hire-huahin-p-2",
+      "name": "SUV Family Cruiser (Daily)",
+      "nameEn": "SUV Family Cruiser (Daily)",
+      "subtitle": "Perfect for golf bags & Sam Roi Yot trips",
+      "priceWeekday": 1550,
+      "priceWeekend": 1850,
+      "maxGuests": 7,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Perfect for golf bags & Sam Roi Yot trips",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

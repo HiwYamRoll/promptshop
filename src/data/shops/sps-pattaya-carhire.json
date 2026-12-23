@@ -1,0 +1,70 @@
+{
+  "slug": "sps-pattaya-carhire",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "SPS Car Hire Pattaya",
+  "nameEn": "SPS Car Hire Pattaya",
+  "tagline": "Short & Long-Term Insured Car Rentals in Pattaya — Instant WhatsApp Booking",
+  "taglineEn": "Short & Long-Term Insured Car Rentals in Pattaya — Instant WhatsApp Booking",
+  "categoryLabel": "Insured Car Hire Pattaya",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Pattaya, Chonburi",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66843512599",
+  "contactEmail": "pattayacarhire@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "SPS Car Hire Pattaya (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sps-pattaya-carhire-p-1",
+      "name": "Standard Sedan / Hatchback",
+      "nameEn": "Standard Sedan / Hatchback",
+      "subtitle": "Full comprehensive insurance included",
+      "priceWeekday": 850,
+      "priceWeekend": 1050,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Full comprehensive insurance included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sps-pattaya-carhire-p-2",
+      "name": "Monthly Expat Car Lease (30 Days)",
+      "nameEn": "Monthly Expat Car Lease (30 Days)",
+      "subtitle": "All servicing & roadside support included",
+      "priceWeekday": 14900,
+      "priceWeekend": 16500,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "All servicing & roadside support included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

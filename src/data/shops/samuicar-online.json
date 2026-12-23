@@ -1,0 +1,70 @@
+{
+  "slug": "samuicar-online",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Samuicar.online Rentals",
+  "nameEn": "Samuicar.online Rentals",
+  "tagline": "Free Samui Airport Pickup & Hotel Delivery — Book Direct & Save",
+  "taglineEn": "Free Samui Airport Pickup & Hotel Delivery — Book Direct & Save",
+  "categoryLabel": "Samui Car Rental",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui, Surat Thani",
+  "district": "Koh Samui, Surat Thani",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66928035270",
+  "contactEmail": "info@samuicar.online",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Samuicar.online Rentals (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "samuicar-online-p-1",
+      "name": "Compact Sedan / Hatchback (Daily)",
+      "nameEn": "Compact Sedan / Hatchback (Daily)",
+      "subtitle": "A/C, insurance & free airport meet-and-greet",
+      "priceWeekday": 950,
+      "priceWeekend": 1200,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "A/C, insurance & free airport meet-and-greet",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "samuicar-online-p-2",
+      "name": "7-Seater Family SUV (Daily)",
+      "nameEn": "7-Seater Family SUV (Daily)",
+      "subtitle": "Ideal for island trips & extra luggage",
+      "priceWeekday": 1750,
+      "priceWeekend": 2100,
+      "maxGuests": 7,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for island trips & extra luggage",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

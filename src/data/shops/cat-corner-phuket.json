@@ -1,0 +1,70 @@
+{
+  "slug": "cat-corner-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "night",
+  "name": "Cat Corner Cat Hotel Phuket",
+  "nameEn": "Cat Corner Cat Hotel Phuket",
+  "tagline": "Private A/C Cat Rooms, 24h CCTV & Daily Updates — Book Holiday Slots",
+  "taglineEn": "Private A/C Cat Rooms, 24h CCTV & Daily Updates — Book Holiday Slots",
+  "categoryLabel": "Luxury Cat Hotel Phuket",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Ratsada, Phuket",
+  "district": "Ratsada, Phuket",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66622935742",
+  "contactEmail": "catcornercathotel@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Cat Corner Cat Hotel Phuket (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cat-corner-phuket-p-1",
+      "name": "Cozy Private Cat Room (1–2 Cats)",
+      "nameEn": "Cozy Private Cat Room (1–2 Cats)",
+      "subtitle": "Climate-controlled + CCTV mobile link",
+      "priceWeekday": 450,
+      "priceWeekend": 590,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Climate-controlled + CCTV mobile link",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "cat-corner-phuket-p-2",
+      "name": "Deluxe Family Cat Suite (Up to 4)",
+      "nameEn": "Deluxe Family Cat Suite (Up to 4)",
+      "subtitle": "Multi-level climbing trees & play sessions",
+      "priceWeekday": 790,
+      "priceWeekend": 990,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Multi-level climbing trees & play sessions",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1F2937",
+    "accent": "#F59E0B",
+    "surface": "#FFFBEB",
+    "ink": "#1F2937"
+  }
+}

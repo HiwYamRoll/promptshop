@@ -1,0 +1,84 @@
+{
+  "slug": "ama-padel-pilates-cnx",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "AMA Padel & Pilates Chiang Mai",
+  "nameEn": "AMA Padel & Pilates Chiang Mai",
+  "tagline": "Mountain-Edge Padel Courts & Pilates Studio — Instant Booking",
+  "taglineEn": "Mountain-Edge Padel Courts & Pilates Studio — Instant Booking",
+  "categoryLabel": "Padel & Reformer Pilates",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Chiang Mai, Thailand",
+  "district": "Chiang Mai, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66821852203",
+  "contactEmail": "lannahorizoncoltd@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "AMA Padel & Pilates Chiang Mai (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "ama-padel-pilates-cnx-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Padel Court Session (60 min)",
+      "nameEn": "Padel Court Session (60 min)",
+      "description": "Scenic Chiang Mai mountain backdrop",
+      "descriptionEn": "Scenic Chiang Mai mountain backdrop",
+      "price": 1200,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ama-padel-pilates-cnx-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Reformer Pilates Small Group Class",
+      "nameEn": "Reformer Pilates Small Group Class",
+      "description": "Core strength & mobility focus",
+      "descriptionEn": "Core strength & mobility focus",
+      "price": 650,
+      "durationMinutes": 55,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "ama-padel-pilates-cnx-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Private Pilates Assessment (1-on-1)",
+      "nameEn": "Private Pilates Assessment (1-on-1)",
+      "description": "Tailored posture & recovery program",
+      "descriptionEn": "Tailored posture & recovery program",
+      "price": 1500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

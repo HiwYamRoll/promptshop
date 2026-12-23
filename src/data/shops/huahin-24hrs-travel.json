@@ -1,0 +1,70 @@
+{
+  "slug": "huahin-24hrs-travel",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "trip",
+  "name": "Hua Hin 24Hrs Travel & Rent",
+  "nameEn": "Hua Hin 24Hrs Travel & Rent",
+  "tagline": "24/7 Hua Hin Car Rentals & Private Airport Transfers — WhatsApp Direct",
+  "taglineEn": "24/7 Hua Hin Car Rentals & Private Airport Transfers — WhatsApp Direct",
+  "categoryLabel": "Car Rentals & Transfers",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Hua Hin, Thailand",
+  "district": "Hua Hin, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66644688982",
+  "contactEmail": "huahin24hrstravel@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Hua Hin 24Hrs Travel & Rent (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "huahin-24hrs-travel-p-1",
+      "name": "Daily Rental Car (Self-Drive)",
+      "nameEn": "Daily Rental Car (Self-Drive)",
+      "subtitle": "Clean fleet + transparent terms",
+      "priceWeekday": 950,
+      "priceWeekend": 1200,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Clean fleet + transparent terms",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "huahin-24hrs-travel-p-2",
+      "name": "Private BKK Airport ⇄ Hua Hin Transfer",
+      "nameEn": "Private BKK Airport ⇄ Hua Hin Transfer",
+      "subtitle": "Door-to-door VIP sedan or minivan",
+      "priceWeekday": 2200,
+      "priceWeekend": 2500,
+      "maxGuests": 6,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Door-to-door VIP sedan or minivan",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "expat-car-rent-pattaya",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Expat Car Rent Pattaya",
+  "nameEn": "Expat Car Rent Pattaya",
+  "tagline": "Modern SUVs, Pickups & Electric Cars in Pattaya — Book Direct",
+  "taglineEn": "Modern SUVs, Pickups & Electric Cars in Pattaya — Book Direct",
+  "categoryLabel": "SUVs, Pickups & EV Rentals",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Thappraya Rd, Pattaya",
+  "district": "Thappraya Rd, Pattaya",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "info@expatcarrent.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Expat Car Rent Pattaya (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "expat-car-rent-pattaya-p-1",
+      "name": "Electric EV / Hybrid City Car",
+      "nameEn": "Electric EV / Hybrid City Car",
+      "subtitle": "Low running cost & modern safety suite",
+      "priceWeekday": 1200,
+      "priceWeekend": 1450,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Low running cost & modern safety suite",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "expat-car-rent-pattaya-p-2",
+      "name": "Family SUV / 4x4 Pickup",
+      "nameEn": "Family SUV / 4x4 Pickup",
+      "subtitle": "Flexible weekly & monthly expat pricing",
+      "priceWeekday": 1650,
+      "priceWeekend": 1950,
+      "maxGuests": 7,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Flexible weekly & monthly expat pricing",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

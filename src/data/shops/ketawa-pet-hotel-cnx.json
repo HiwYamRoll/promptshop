@@ -1,0 +1,69 @@
+{
+  "slug": "ketawa-pet-hotel-cnx",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "night",
+  "name": "Ketawa Pet Friendly Hotel & Cafe",
+  "nameEn": "Ketawa Pet Friendly Hotel & Cafe",
+  "tagline": "Dog Boarding, Daycare, Pool & Grooming — Instant Holiday Deposit Booking",
+  "taglineEn": "Dog Boarding, Daycare, Pool & Grooming — Instant Holiday Deposit Booking",
+  "categoryLabel": "Chiang Mai Dog Hotel & Pool",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Muang Chiang Mai",
+  "district": "Muang Chiang Mai",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "ketawacnx@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Ketawa Pet Friendly Hotel & Cafe (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ketawa-pet-hotel-cnx-p-1",
+      "name": "Dog Hotel Overnight Suite",
+      "nameEn": "Dog Hotel Overnight Suite",
+      "subtitle": "Supervised sleepovers + photo updates",
+      "priceWeekday": 550,
+      "priceWeekend": 750,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Supervised sleepovers + photo updates",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "ketawa-pet-hotel-cnx-p-2",
+      "name": "Daycare + Pool Swim & Bath Pack",
+      "nameEn": "Daycare + Pool Swim & Bath Pack",
+      "subtitle": "Fun full day + fresh blow-dry pickup",
+      "priceWeekday": 690,
+      "priceWeekend": 850,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Fun full day + fresh blow-dry pickup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1F2937",
+    "accent": "#F59E0B",
+    "surface": "#FFFBEB",
+    "ink": "#1F2937"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "krabi-moto-rentals",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Krabi Moto Rentals",
+  "nameEn": "Krabi Moto Rentals",
+  "tagline": "Maintained Scooters with Hotel Delivery Across Krabi — Book Direct",
+  "taglineEn": "Maintained Scooters with Hotel Delivery Across Krabi — Book Direct",
+  "categoryLabel": "Ao Nang Scooter Fleet",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ao Nang, Krabi",
+  "district": "Ao Nang, Krabi",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66824274094",
+  "contactEmail": "info@krabimotorentals.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Krabi Moto Rentals (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "krabi-moto-rentals-p-1",
+      "name": "Honda Click 160 / Yamaha Aerox",
+      "nameEn": "Honda Click 160 / Yamaha Aerox",
+      "subtitle": "Includes 2 helmets + Ao Nang delivery",
+      "priceWeekday": 300,
+      "priceWeekend": 380,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Includes 2 helmets + Ao Nang delivery",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "krabi-moto-rentals-p-2",
+      "name": "7-Day Explorer Scooter Deal",
+      "nameEn": "7-Day Explorer Scooter Deal",
+      "subtitle": "Save 20% vs single-day walk-in rates",
+      "priceWeekday": 1750,
+      "priceWeekend": 1990,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Save 20% vs single-day walk-in rates",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

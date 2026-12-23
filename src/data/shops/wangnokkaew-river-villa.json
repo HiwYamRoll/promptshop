@@ -1,0 +1,69 @@
+{
+  "slug": "wangnokkaew-river-villa",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "คืน",
+  "name": "Wang Nok Kaew Park View Resort",
+  "nameEn": "Wang Nok Kaew Park View Resort",
+  "tagline": "แพริมน้ำและพูลวิลล่าไทรโยค กาญจนบุรี — จองตรงไม่เสียค่าคอมฯ Agoda",
+  "taglineEn": "แพริมน้ำและพูลวิลล่าไทรโยค กาญจนบุรี — จองตรงไม่เสียค่าคอมฯ Agoda",
+  "categoryLabel": "River Kwai Pool Villas & Rafts",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Sai Yok, Kanchanaburi",
+  "district": "Sai Yok, Kanchanaburi",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "wangnokkaewresort@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Wang Nok Kaew Park View Resort (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "wangnokkaew-river-villa-p-1",
+      "name": "Riverfront Floating Raft Suite",
+      "nameEn": "Riverfront Floating Raft Suite",
+      "subtitle": "กระโดดน้ำหน้าห้อง + อาหารเช้า-เย็นครบ",
+      "priceWeekday": 3200,
+      "priceWeekend": 4200,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "กระโดดน้ำหน้าห้อง + อาหารเช้า-เย็นครบ",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "wangnokkaew-river-villa-p-2",
+      "name": "Private River Pool Villa (4–6 Pax)",
+      "nameEn": "Private River Pool Villa (4–6 Pax)",
+      "subtitle": "สระส่วนตัววิวแม่น้ำแควน้อย จองตรงสุดคุ้ม",
+      "priceWeekday": 5900,
+      "priceWeekend": 7500,
+      "maxGuests": 6,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "สระส่วนตัววิวแม่น้ำแควน้อย จองตรงสุดคุ้ม",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

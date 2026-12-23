@@ -1,0 +1,70 @@
+{
+  "slug": "andrei-motorbike-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Andrei Motorbike Rent Phuket",
+  "nameEn": "Andrei Motorbike Rent Phuket",
+  "tagline": "Daily & Monthly Scooters in Kata, Karon & Bangtao — Book Direct via WhatsApp",
+  "taglineEn": "Daily & Monthly Scooters in Kata, Karon & Bangtao — Book Direct via WhatsApp",
+  "categoryLabel": "Scooter & Motorbike Rental",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Kata, Karon & Bangtao, Phuket",
+  "district": "Kata, Karon & Bangtao, Phuket",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66622843198",
+  "contactEmail": "phuketrentmotorbike@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Andrei Motorbike Rent Phuket (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "andrei-motorbike-phuket-p-1",
+      "name": "125cc–160cc Automatic Scooter (PCX/NMAX)",
+      "nameEn": "125cc–160cc Automatic Scooter (PCX/NMAX)",
+      "subtitle": "Helmets, phone holder & free delivery nearby",
+      "priceWeekday": 350,
+      "priceWeekend": 450,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Helmets, phone holder & free delivery nearby",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "andrei-motorbike-phuket-p-2",
+      "name": "Monthly Long-Stay Scooter Rate (30 Days)",
+      "nameEn": "Monthly Long-Stay Scooter Rate (30 Days)",
+      "subtitle": "Full maintenance & replacement included",
+      "priceWeekday": 4500,
+      "priceWeekend": 5200,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Full maintenance & replacement included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "lash-studio-patong",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Lash Studio Patong",
+  "nameEn": "Lash Studio Patong",
+  "tagline": "Classic, Hybrid, Wet Look & Volume Lashes — Book via WhatsApp in 30 Sec",
+  "taglineEn": "Classic, Hybrid, Wet Look & Volume Lashes — Book via WhatsApp in 30 Sec",
+  "categoryLabel": "Eyelash Extensions & Lifts",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Patong Beach, Phuket",
+  "district": "Patong Beach, Phuket",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66917192924",
+  "contactEmail": "lashstudiopatong@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Lash Studio Patong (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "lash-studio-patong-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Classic / Natural Lash Set",
+      "nameEn": "Classic / Natural Lash Set",
+      "description": "Lightweight retention • 90 min",
+      "descriptionEn": "Lightweight retention • 90 min",
+      "price": 1200,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "lash-studio-patong-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Hybrid / Wispy Volume Set",
+      "nameEn": "Hybrid / Wispy Volume Set",
+      "description": "Custom eye-shape mapping",
+      "descriptionEn": "Custom eye-shape mapping",
+      "price": 1650,
+      "durationMinutes": 105,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "lash-studio-patong-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Keratin Lash Lift & Tint",
+      "nameEn": "Keratin Lash Lift & Tint",
+      "description": "Effortless beach-ready curl",
+      "descriptionEn": "Effortless beach-ready curl",
+      "price": 990,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2D1B2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

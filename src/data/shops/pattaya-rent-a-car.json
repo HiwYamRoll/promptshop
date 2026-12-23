@@ -1,0 +1,70 @@
+{
+  "slug": "pattaya-rent-a-car",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Pattaya Rent a Car",
+  "nameEn": "Pattaya Rent a Car",
+  "tagline": "Free Delivery Across Pattaya — Transparent Direct Rates & PromptPay",
+  "taglineEn": "Free Delivery Across Pattaya — Transparent Direct Rates & PromptPay",
+  "categoryLabel": "Car & Motorbike Hire",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Pattaya, Chonburi",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66830776928",
+  "contactEmail": "info@pattayarentacar.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Pattaya Rent a Car (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pattaya-rent-a-car-p-1",
+      "name": "City Sedan (Automatic, Insured)",
+      "nameEn": "City Sedan (Automatic, Insured)",
+      "subtitle": "Free delivery anywhere in Pattaya",
+      "priceWeekday": 890,
+      "priceWeekend": 1100,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Free delivery anywhere in Pattaya",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pattaya-rent-a-car-p-2",
+      "name": "Motorbike / Maxi Scooter (Daily)",
+      "nameEn": "Motorbike / Maxi Scooter (Daily)",
+      "subtitle": "PCX / NMAX / Click — clean & inspected",
+      "priceWeekday": 300,
+      "priceWeekend": 400,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "PCX / NMAX / Click — clean & inspected",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

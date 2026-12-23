@@ -1,0 +1,72 @@
+{
+  "slug": "coffee-culture-phuket",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Coffee Culture Thailand",
+  "nameEn": "Coffee Culture Thailand",
+  "tagline": "Direct Coffee Subscriptions & Wholesale Orders — Zero App Fees",
+  "taglineEn": "Direct Coffee Subscriptions & Wholesale Orders — Zero App Fees",
+  "categoryLabel": "Specialty Roaster Platform",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "Phuket & Nationwide",
+  "district": "Phuket & Nationwide",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "order@coffeeculture.asia",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Coffee Culture Thailand (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "coffee-culture-phuket-m-1",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Thai Micro-Roaster Discovery (250g)",
+      "nameEn": "Thai Micro-Roaster Discovery (250g)",
+      "description": "Rotating single-origin seasonal roast",
+      "descriptionEn": "Rotating single-origin seasonal roast",
+      "price": 350,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "coffee-culture-phuket-m-2",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Cold Brew Concentrate Bottle (500ml)",
+      "nameEn": "Cold Brew Concentrate Bottle (500ml)",
+      "description": "Ready to pour over ice or oat milk",
+      "descriptionEn": "Ready to pour over ice or oat milk",
+      "price": 290,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "coffee-culture-phuket-m-3",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Island Café Wholesale Pack (1kg)",
+      "nameEn": "Island Café Wholesale Pack (1kg)",
+      "description": "Fast southern Thailand fulfillment",
+      "descriptionEn": "Fast southern Thailand fulfillment",
+      "price": 790,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#B45309",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

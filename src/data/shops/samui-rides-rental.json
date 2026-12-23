@@ -1,0 +1,69 @@
+{
+  "slug": "samui-rides-rental",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Samui Rides Vehicle Rental",
+  "nameEn": "Samui Rides Vehicle Rental",
+  "tagline": "Island-Wide Car & Scooter Delivery in Koh Samui — Fast Online Booking",
+  "taglineEn": "Island-Wide Car & Scooter Delivery in Koh Samui — Fast Online Booking",
+  "categoryLabel": "Samui Car & Bike Delivery",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui, Thailand",
+  "district": "Koh Samui, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "info@samuirides.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Samui Rides Vehicle Rental (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "samui-rides-rental-p-1",
+      "name": "Automatic Scooter (Daily)",
+      "nameEn": "Automatic Scooter (Daily)",
+      "subtitle": "Hotel delivery + 2 clean helmets",
+      "priceWeekday": 300,
+      "priceWeekend": 380,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Hotel delivery + 2 clean helmets",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "samui-rides-rental-p-2",
+      "name": "Compact SUV Rental (Daily)",
+      "nameEn": "Compact SUV Rental (Daily)",
+      "subtitle": "Easy booking with transparent deposit",
+      "priceWeekday": 1490,
+      "priceWeekend": 1790,
+      "maxGuests": 5,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Easy booking with transparent deposit",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

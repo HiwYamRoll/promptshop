@@ -1,0 +1,84 @@
+{
+  "slug": "padel-samui-club",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Padel Samui",
+  "nameEn": "Padel Samui",
+  "tagline": "Book Padel Courts, Tournaments & Clinics via WhatsApp in 30 Sec",
+  "taglineEn": "Book Padel Courts, Tournaments & Clinics via WhatsApp in 30 Sec",
+  "categoryLabel": "Koh Samui Padel Club",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Plai Laem, Koh Samui",
+  "district": "Plai Laem, Koh Samui",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66804870878",
+  "contactEmail": "info@padelsamui.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Padel Samui (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "padel-samui-club-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Standard Court Rental (90 min)",
+      "nameEn": "Standard Court Rental (90 min)",
+      "description": "Includes racket rental option",
+      "descriptionEn": "Includes racket rental option",
+      "price": 1400,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "padel-samui-club-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Private Lesson (1–2 Players)",
+      "nameEn": "Private Lesson (1–2 Players)",
+      "description": "Fast technique & match strategy",
+      "descriptionEn": "Fast technique & match strategy",
+      "price": 1600,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "padel-samui-club-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Weekly Social Tournament Spot",
+      "nameEn": "Weekly Social Tournament Spot",
+      "description": "Fun competitive island vibe",
+      "descriptionEn": "Fun competitive island vibe",
+      "price": 500,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

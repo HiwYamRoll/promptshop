@@ -1,0 +1,83 @@
+{
+  "slug": "thonglor-crossfit-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Thonglor CrossFit",
+  "nameEn": "Thonglor CrossFit",
+  "tagline": "Transparent Drop-In & Monthly Rates — Book Your WOD in 30 Seconds",
+  "taglineEn": "Transparent Drop-In & Monthly Rates — Book Your WOD in 30 Seconds",
+  "categoryLabel": "CrossFit Box Thonglor",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sukhumvit 51, Thonglor",
+  "district": "Sukhumvit 51, Thonglor",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "thonglorcrossfit@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Thonglor CrossFit (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "thonglor-crossfit-bkk-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Single Class Drop-In",
+      "nameEn": "Single Class Drop-In",
+      "description": "Certified coaching in central Thonglor",
+      "descriptionEn": "Certified coaching in central Thonglor",
+      "price": 650,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "thonglor-crossfit-bkk-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "5-Class Flex Pack",
+      "nameEn": "5-Class Flex Pack",
+      "description": "Valid 60 days • shareable options",
+      "descriptionEn": "Valid 60 days • shareable options",
+      "price": 2900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "thonglor-crossfit-bkk-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Personal Training (1-on-1)",
+      "nameEn": "Personal Training (1-on-1)",
+      "description": "Dedicated coach & nutrition guidance",
+      "descriptionEn": "Dedicated coach & nutrition guidance",
+      "price": 1800,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

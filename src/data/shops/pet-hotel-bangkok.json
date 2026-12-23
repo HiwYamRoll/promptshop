@@ -1,0 +1,70 @@
+{
+  "slug": "pet-hotel-bangkok",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "night",
+  "name": "Pet Hotel Bangkok",
+  "nameEn": "Pet Hotel Bangkok",
+  "tagline": "Holiday Dog, Cat & Exotic Pet Boarding — Reserve Direct + PromptPay Deposit",
+  "taglineEn": "Holiday Dog, Cat & Exotic Pet Boarding — Reserve Direct + PromptPay Deposit",
+  "categoryLabel": "5-Star Pet Boarding & Spa",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Sukhumvit / Udomsuk, Bangkok",
+  "district": "Sukhumvit / Udomsuk, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66614540808",
+  "contactEmail": "pethotelbangkok@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Pet Hotel Bangkok (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pet-hotel-bangkok-p-1",
+      "name": "Standard Luxury Dog/Cat Suite",
+      "nameEn": "Standard Luxury Dog/Cat Suite",
+      "subtitle": "A/C room, daily updates & playtime",
+      "priceWeekday": 650,
+      "priceWeekend": 850,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "A/C room, daily updates & playtime",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pet-hotel-bangkok-p-2",
+      "name": "VIP Presidential Suite + CCTV",
+      "nameEn": "VIP Presidential Suite + CCTV",
+      "subtitle": "Live camera access + spa bath option",
+      "priceWeekday": 1200,
+      "priceWeekend": 1450,
+      "maxGuests": 3,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Live camera access + spa bath option",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1F2937",
+    "accent": "#F59E0B",
+    "surface": "#FFFBEB",
+    "ink": "#1F2937"
+  }
+}

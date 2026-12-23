@@ -1,0 +1,70 @@
+{
+  "slug": "skoot-now-phangan",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Skoot Now Koh Phangan",
+  "nameEn": "Skoot Now Koh Phangan",
+  "tagline": "Island-Wide Scooter Rentals on Koh Phangan — 0% Middleman Fee",
+  "taglineEn": "Island-Wide Scooter Rentals on Koh Phangan — 0% Middleman Fee",
+  "categoryLabel": "Phangan Scooter Delivery",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Phangan, Surat Thani",
+  "district": "Koh Phangan, Surat Thani",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66975311993",
+  "contactEmail": "info@skootnow.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Skoot Now Koh Phangan (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "skoot-now-phangan-p-1",
+      "name": "Daily 125cc–160cc Scooter",
+      "nameEn": "Daily 125cc–160cc Scooter",
+      "subtitle": "Pier pickup or villa drop-off included",
+      "priceWeekday": 300,
+      "priceWeekend": 400,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Pier pickup or villa drop-off included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "skoot-now-phangan-p-2",
+      "name": "Full Moon Week / 7-Day Deal",
+      "nameEn": "Full Moon Week / 7-Day Deal",
+      "subtitle": "Pre-book early before sold out",
+      "priceWeekday": 1900,
+      "priceWeekend": 2400,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Pre-book early before sold out",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

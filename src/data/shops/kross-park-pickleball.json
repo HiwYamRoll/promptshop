@@ -1,0 +1,84 @@
+{
+  "slug": "kross-park-pickleball",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Kross Park Pickleball BKK",
+  "nameEn": "Kross Park Pickleball BKK",
+  "tagline": "Book Pickleball Courts & Open Play in Phrom Phong Instantly",
+  "taglineEn": "Book Pickleball Courts & Open Play in Phrom Phong Instantly",
+  "categoryLabel": "Pickleball & Multi-Sport",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phrom Phong, Bangkok",
+  "district": "Phrom Phong, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66925726448",
+  "contactEmail": "krosspark2026@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Kross Park Pickleball BKK (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "kross-park-pickleball-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Court Reservation (60 min)",
+      "nameEn": "Court Reservation (60 min)",
+      "description": "Outdoor/covered pro surface courts",
+      "descriptionEn": "Outdoor/covered pro surface courts",
+      "price": 900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "kross-park-pickleball-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Open Play Social Session",
+      "nameEn": "Open Play Social Session",
+      "description": "Meet expat & local players daily",
+      "descriptionEn": "Meet expat & local players daily",
+      "price": 350,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "kross-park-pickleball-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Beginner Intro Clinic (90 min)",
+      "nameEn": "Beginner Intro Clinic (90 min)",
+      "description": "Learn rules, scoring & rallies fast",
+      "descriptionEn": "Learn rules, scoring & rallies fast",
+      "price": 600,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

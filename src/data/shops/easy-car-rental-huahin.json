@@ -1,0 +1,69 @@
+{
+  "slug": "easy-car-rental-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Easy Car Rental Hua Hin",
+  "nameEn": "Easy Car Rental Hua Hin",
+  "tagline": "Well-Maintained Hua Hin Cars with Commercial 1st-Class Insurance",
+  "taglineEn": "Well-Maintained Hua Hin Cars with Commercial 1st-Class Insurance",
+  "categoryLabel": "Commercial-Insured Car Hire",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Hua Hin, Thailand",
+  "district": "Hua Hin, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "info@easycarrentalhuahin.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Easy Car Rental Hua Hin (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "easy-car-rental-huahin-p-1",
+      "name": "Toyota Yaris / City Sedan",
+      "nameEn": "Toyota Yaris / City Sedan",
+      "subtitle": "Airport drop-off option & clear rates",
+      "priceWeekday": 900,
+      "priceWeekend": 1150,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Airport drop-off option & clear rates",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "easy-car-rental-huahin-p-2",
+      "name": "Monthly Snowbird Car Deal",
+      "nameEn": "Monthly Snowbird Car Deal",
+      "subtitle": "Discounted 30-day winter stay rate",
+      "priceWeekday": 15500,
+      "priceWeekend": 17500,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Discounted 30-day winter stay rate",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

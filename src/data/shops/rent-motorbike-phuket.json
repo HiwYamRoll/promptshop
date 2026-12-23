@@ -1,0 +1,70 @@
+{
+  "slug": "rent-motorbike-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "Rent Motorbike Phuket",
+  "nameEn": "Rent Motorbike Phuket",
+  "tagline": "Scooter & Big Bike Delivery Anywhere in Phuket — Instant Direct Quote",
+  "taglineEn": "Scooter & Big Bike Delivery Anywhere in Phuket — Instant Direct Quote",
+  "categoryLabel": "Island-Wide Bike Delivery",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Phuket Island-Wide",
+  "district": "Phuket Island-Wide",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66803228986",
+  "contactEmail": "info@rentmotorbikephuket.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Rent Motorbike Phuket (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "rent-motorbike-phuket-p-1",
+      "name": "Standard Honda Click / Scoopy (Daily)",
+      "nameEn": "Standard Honda Click / Scoopy (Daily)",
+      "subtitle": "2 helmets + island-wide hotel drop-off",
+      "priceWeekday": 300,
+      "priceWeekend": 380,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "2 helmets + island-wide hotel drop-off",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "rent-motorbike-phuket-p-2",
+      "name": "Premium ADV / Forza 350 Touring",
+      "nameEn": "Premium ADV / Forza 350 Touring",
+      "subtitle": "Ideal for full-island coastal rides",
+      "priceWeekday": 950,
+      "priceWeekend": 1200,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for full-island coastal rides",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

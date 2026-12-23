@@ -1,0 +1,84 @@
+{
+  "slug": "gym-club-phuket-spa",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Gym Club Phuket & Spa",
+  "nameEn": "Gym Club Phuket & Spa",
+  "tagline": "Day Passes, Recovery Spa & Ice Bath in Bang Tao — Book Direct",
+  "taglineEn": "Day Passes, Recovery Spa & Ice Bath in Bang Tao — Book Direct",
+  "categoryLabel": "Gym, Recovery & Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Cherngtalay / Bang Tao, Phuket",
+  "district": "Cherngtalay / Bang Tao, Phuket",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66826188894",
+  "contactEmail": "gymclubphuket@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Gym Club Phuket & Spa (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "gym-club-phuket-spa-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Full Day Gym & Recovery Pass",
+      "nameEn": "Full Day Gym & Recovery Pass",
+      "description": "Sauna, steam & ice bath access",
+      "descriptionEn": "Sauna, steam & ice bath access",
+      "price": 650,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "gym-club-phuket-spa-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Sports Recovery Massage (60m)",
+      "nameEn": "Sports Recovery Massage (60m)",
+      "description": "Post-training deep tissue release",
+      "descriptionEn": "Post-training deep tissue release",
+      "price": 950,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "gym-club-phuket-spa-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Weekly Training + Spa Bundle",
+      "nameEn": "Weekly Training + Spa Bundle",
+      "description": "Ideal for Phuket fitness holidays",
+      "descriptionEn": "Ideal for Phuket fitness holidays",
+      "price": 2900,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2D1B2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

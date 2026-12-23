@@ -1,0 +1,84 @@
+{
+  "slug": "bangkok-padel-club",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Bangkok Padel Club",
+  "nameEn": "Bangkok Padel Club",
+  "tagline": "Instant Padel Court & Coach Booking in Sukhumvit 11",
+  "taglineEn": "Instant Padel Court & Coach Booking in Sukhumvit 11",
+  "categoryLabel": "Padel Courts & Coaching",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Sukhumvit Soi 11, Bangkok",
+  "district": "Sukhumvit Soi 11, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66615509990",
+  "contactEmail": "info@bangkokpadel.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Bangkok Padel Club (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "bangkok-padel-club-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Peak Hour Court Booking (60 min)",
+      "nameEn": "Peak Hour Court Booking (60 min)",
+      "description": "4 players • panoramic glass court",
+      "descriptionEn": "4 players • panoramic glass court",
+      "price": 1600,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bangkok-padel-club-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Private Padel Coaching Session",
+      "nameEn": "Private Padel Coaching Session",
+      "description": "Certified pro + balls & racket rental",
+      "descriptionEn": "Certified pro + balls & racket rental",
+      "price": 1900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "bangkok-padel-club-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Social Open Match Entry",
+      "nameEn": "Social Open Match Entry",
+      "description": "Join balanced players via WhatsApp",
+      "descriptionEn": "Join balanced players via WhatsApp",
+      "price": 450,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

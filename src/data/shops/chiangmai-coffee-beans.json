@@ -1,0 +1,73 @@
+{
+  "slug": "chiangmai-coffee-beans",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "Chiang Mai Coffee Beans Co.",
+  "nameEn": "Chiang Mai Coffee Beans Co.",
+  "tagline": "Order Fresh Highland Arabica Beans Direct — Zero Marketplace GP",
+  "taglineEn": "Order Fresh Highland Arabica Beans Direct — Zero Marketplace GP",
+  "categoryLabel": "Single-Origin Coffee Roaster",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Chiang Mai Highlands",
+  "district": "Chiang Mai Highlands",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66861665551",
+  "contactEmail": "chiangmaiarabica@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Chiang Mai Coffee Beans Co. (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "chiangmai-coffee-beans-m-1",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Doi Pangkhon Washed (250g)",
+      "nameEn": "Doi Pangkhon Washed (250g)",
+      "description": "Citrus, floral & brown sugar notes",
+      "descriptionEn": "Citrus, floral & brown sugar notes",
+      "price": 290,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "chiangmai-coffee-beans-m-2",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Chiang Dao Honey Process (250g)",
+      "nameEn": "Chiang Dao Honey Process (250g)",
+      "description": "Caramel sweetness & stone fruit",
+      "descriptionEn": "Caramel sweetness & stone fruit",
+      "price": 340,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "chiangmai-coffee-beans-m-3",
+      "category": "Roaster Picks",
+      "categoryEn": "Roaster Picks",
+      "name": "Café Wholesale Espresso Blend (1kg)",
+      "nameEn": "Café Wholesale Espresso Blend (1kg)",
+      "description": "Direct farm-to-roaster B2B pricing",
+      "descriptionEn": "Direct farm-to-roaster B2B pricing",
+      "price": 650,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#B45309",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "crossfit-ten500-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "booking",
+  "name": "CrossFit Ten500 Bangkok",
+  "nameEn": "CrossFit Ten500 Bangkok",
+  "tagline": "Drop-Ins, Free Trials & Unlimited Memberships in Sathorn",
+  "taglineEn": "Drop-Ins, Free Trials & Unlimited Memberships in Sathorn",
+  "categoryLabel": "CrossFit & Hyrox Gym",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sathorn, Bangkok",
+  "district": "Sathorn, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66968827923",
+  "contactEmail": "crossfitten500@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "CrossFit Ten500 Bangkok (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "crossfit-ten500-bkk-s-1",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Drop-In Class Pass (1 Session)",
+      "nameEn": "Drop-In Class Pass (1 Session)",
+      "description": "Travelers welcome • full WOD coaching",
+      "descriptionEn": "Travelers welcome • full WOD coaching",
+      "price": 650,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "crossfit-ten500-bkk-s-2",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "1-Week Visitor Pass",
+      "nameEn": "1-Week Visitor Pass",
+      "description": "Unlimited classes + open gym",
+      "descriptionEn": "Unlimited classes + open gym",
+      "price": 1900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "crossfit-ten500-bkk-s-3",
+      "category": "Popular Services",
+      "categoryEn": "Popular Services",
+      "name": "Monthly Unlimited Membership",
+      "nameEn": "Monthly Unlimited Membership",
+      "description": "Strength, Metcon & community events",
+      "descriptionEn": "Strength, Metcon & community events",
+      "price": 4500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#18181B",
+    "accent": "#10B981",
+    "surface": "#F4F7F5",
+    "ink": "#0F172A"
+  }
+}

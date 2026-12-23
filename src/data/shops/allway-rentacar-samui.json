@@ -1,0 +1,70 @@
+{
+  "slug": "allway-rentacar-samui",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "All Way Rent a Car Samui",
+  "nameEn": "All Way Rent a Car Samui",
+  "tagline": "Sedans & SUVs in Koh Samui — Instant WhatsApp Quote & PromptPay",
+  "taglineEn": "Sedans & SUVs in Koh Samui — Instant WhatsApp Quote & PromptPay",
+  "categoryLabel": "Short & Long-Term Car Hire",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui, Thailand",
+  "district": "Koh Samui, Thailand",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66953861367",
+  "contactEmail": "Samui.allway@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "All Way Rent a Car Samui (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "allway-rentacar-samui-p-1",
+      "name": "Economy City Car (Full Insurance)",
+      "nameEn": "Economy City Car (Full Insurance)",
+      "subtitle": "Unlimited island mileage & clean A/C",
+      "priceWeekday": 890,
+      "priceWeekend": 1150,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Unlimited island mileage & clean A/C",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "allway-rentacar-samui-p-2",
+      "name": "Weekly SUV Escape Package (7 Days)",
+      "nameEn": "Weekly SUV Escape Package (7 Days)",
+      "subtitle": "Best direct value for holiday families",
+      "priceWeekday": 10900,
+      "priceWeekend": 12500,
+      "maxGuests": 7,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Best direct value for holiday families",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

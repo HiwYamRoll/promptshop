@@ -1,0 +1,69 @@
+{
+  "slug": "may-motorbike-krabi",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "รายการ",
+  "unitLabelEn": "day",
+  "name": "May Motorbike Rentals Krabi",
+  "nameEn": "May Motorbike Rentals Krabi",
+  "tagline": "Direct Scooter & Local Car Hire in Ao Nang — Quick LINE/WhatsApp Quote",
+  "taglineEn": "Direct Scooter & Local Car Hire in Ao Nang — Quick LINE/WhatsApp Quote",
+  "categoryLabel": "Krabi Scooter & Car Hire",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ao Nang, Krabi",
+  "district": "Ao Nang, Krabi",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "chalalai5269@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "May Motorbike Rentals Krabi (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "may-motorbike-krabi-p-1",
+      "name": "Automatic Scooter Rental (Daily)",
+      "nameEn": "Automatic Scooter Rental (Daily)",
+      "subtitle": "Easy pickup or Ao Nang resort drop-off",
+      "priceWeekday": 250,
+      "priceWeekend": 320,
+      "maxGuests": 2,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Easy pickup or Ao Nang resort drop-off",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "may-motorbike-krabi-p-2",
+      "name": "Small City Car Hire (Daily)",
+      "nameEn": "Small City Car Hire (Daily)",
+      "subtitle": "Air-conditioned comfort for Krabi day trips",
+      "priceWeekday": 1000,
+      "priceWeekend": 1250,
+      "maxGuests": 4,
+      "extraGuestFee": 300,
+      "depositPercent": 50,
+      "highlights": [
+        "Air-conditioned comfort for Krabi day trips",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#0EA5E9",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}
