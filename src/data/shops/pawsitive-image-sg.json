@@ -1,0 +1,58 @@
+{
+  "slug": "pawsitive-image-sg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Pawsitive Image Pet Grooming",
+  "nameEn": "Pawsitive Image — Singapore Pet Salon",
+  "tagline": "Award-winning gentle pet grooming & creative styling in Geylang, Singapore — transparent pricing & 30-second WhatsApp booking.",
+  "categoryLabel": "Pet Salon • Singapore",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Geylang, Singapore",
+  "district": "Geylang • Singapore",
+  "openHours": "Tue–Sun 10:00 – 18:30",
+  "phone": "+65 9385 1366",
+  "whatsappNumber": "+6593851366",
+  "contactEmail": "pawsitiveimage.sg@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:00 – 12:00",
+    "12:30 – 14:30",
+    "15:00 – 17:00"
+  ],
+  "highlights": [
+    "Certified Master Pet Stylists",
+    "Direct WhatsApp Booking & Notes",
+    "Zero Monthly Website Fees"
+  ],
+  "items": [
+    {
+      "id": "pi-1",
+      "category": "Basic Grooming",
+      "name": "Basic Bath, Brush & Hygiene Trim (Small)",
+      "price": 48,
+      "durationMinutes": 75,
+      "description": "Hypoallergenic shampoo, blow dry, paw pad shave, ear cleaning & nail clipping.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pi-2",
+      "category": "Full Grooming",
+      "name": "Teddy Bear / Asian Fusion Full Cut (Small)",
+      "price": 85,
+      "durationMinutes": 135,
+      "description": "Signature rounded Asian-fusion scissor cut tailored to Poodles, Maltipoos & Bichons.",
+      "badge": "Signature",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

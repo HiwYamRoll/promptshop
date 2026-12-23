@@ -1,0 +1,81 @@
+{
+  "slug": "round-boy-roasters-sg",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Round Boy Roasters",
+  "nameEn": "Round Boy Roasters — Jalan Bukit Merah SG",
+  "tagline": "Small-batch specialty coffee roaster & café in Bukit Merah — order fresh roasted beans & drinks direct via WhatsApp.",
+  "categoryLabel": "Specialty Roastery • Singapore",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Jalan Bukit Merah, Singapore",
+  "district": "Bukit Merah • Singapore",
+  "openHours": "Tue–Sun 08:30 – 17:30",
+  "phone": "+65 8874 1998",
+  "whatsappNumber": "+6588741998",
+  "contactEmail": "Roundboyroasters@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Direct Bean & Drink Orders on WhatsApp",
+    "0% Platform Fees",
+    "Live Roast Stock via Google Sheets"
+  ],
+  "items": [
+    {
+      "id": "rbr-1",
+      "category": "Roasted Beans (250g)",
+      "name": "House Espresso Blend (250g Whole/Ground)",
+      "price": 20,
+      "description": "Dark chocolate, roasted hazelnut & sweet caramel finish — roasted weekly.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "Grind Size",
+          "required": true,
+          "choices": [
+            {
+              "label": "Whole Beans",
+              "priceDelta": 0
+            },
+            {
+              "label": "Espresso Grind",
+              "priceDelta": 0
+            },
+            {
+              "label": "Filter / Pour Over",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbr-2",
+      "category": "Roasted Beans (250g)",
+      "name": "Single Origin Ethiopia Filter Roast (250g)",
+      "price": 24,
+      "description": "Floral jasmine, white peach & bright citrus notes.",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "rbr-3",
+      "category": "Café Bar",
+      "name": "Cold Brew Bottle (300ml)",
+      "price": 7,
+      "description": "Steeped 18 hours for ultra-smooth low-acidity refreshment.",
+      "image": "./images/cafe-signature.jpg",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

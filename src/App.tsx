@@ -7,9 +7,13 @@ import { SalePageTemplate } from './templates/SalePageTemplate';
 import { QrPosterPage } from './tools/QrPosterPage';
 import { InvoiceGenerator } from './tools/InvoiceGenerator';
 
-function parseHashRoute(hash: string): { route: 'home' | 'shop' | 'poster' | 'invoice'; slug?: string } {
+function parseHashRoute(hash: string): {
+  route: 'home' | 'home-en' | 'shop' | 'poster' | 'invoice';
+  slug?: string;
+} {
   const clean = hash.replace(/^#\/?/, '').split('?')[0].replace(/\/$/, '');
   if (!clean) return { route: 'home' };
+  if (clean === 'en' || clean === 'global') return { route: 'home-en' };
   if (clean === 'invoice') return { route: 'invoice' };
   if (clean.startsWith('s/')) {
     return { route: 'shop', slug: clean.slice(2) };
@@ -62,7 +66,12 @@ export function App() {
     }
   }
 
-  return <AgencyHome onNavigate={navigate} />;
+  return (
+    <AgencyHome
+      initialLang={parsed.route === 'home-en' ? 'en' : 'th'}
+      onNavigate={navigate}
+    />
+  );
 }
 
 export default App;

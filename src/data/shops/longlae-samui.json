@@ -1,0 +1,69 @@
+{
+  "slug": "longlae-samui",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "trip",
+  "unitLabelTh": "ทริป",
+  "name": "Longlae Samui Boat Charters",
+  "nameEn": "Longlae Samui — Private Boat Charters",
+  "tagline": "Private longtail & speedboat island charters around Koh Samui, Pig Island & Ang Thong Marine Park — instant WhatsApp quotes.",
+  "categoryLabel": "Private Boat Charter • Koh Samui",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui, Surat Thani, Thailand",
+  "district": "Koh Samui • Surat Thani",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+66 99 161 8215",
+  "whatsappNumber": "+66991618215",
+  "contactEmail": "longlaesamui@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Longlae Samui (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "100% Private Boat Experience",
+    "Live Group Quote & Deposit Estimator",
+    "Direct WhatsApp Booking with Crew",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ls-madsum",
+      "name": "Private Longtail — Koh Tan & Pig Island (Half Day)",
+      "subtitle": "Up to 4 guests (+500 THB per additional guest)",
+      "priceWeekday": 4500,
+      "priceWeekend": 4900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 30,
+      "highlights": [
+        "4-hour private island hopping & snorkeling",
+        "Fresh coconuts, seasonal fruits & chilled water",
+        "Friendly English-speaking local captain"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "ls-angthong",
+      "name": "Private Speedboat — Ang Thong National Marine Park",
+      "subtitle": "Up to 6 guests (+1,000 THB per additional guest)",
+      "priceWeekday": 18900,
+      "priceWeekend": 20900,
+      "maxGuests": 6,
+      "extraGuestFee": 1000,
+      "depositPercent": 30,
+      "highlights": [
+        "Emerald Lagoon viewpoint, kayaking & secluded beaches",
+        "Full-day private boat + hotel round-trip transfers",
+        "Lunch & snorkeling equipment arranged"
+      ],
+      "recommended": false
+    }
+  ]
+}

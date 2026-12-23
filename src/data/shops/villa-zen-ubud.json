@@ -1,0 +1,64 @@
+{
+  "slug": "villa-zen-ubud",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "night",
+  "name": "Villa Zen Ubud",
+  "nameEn": "Villa Zen Ubud — Private Pool Sanctuary",
+  "tagline": "Serene tropical pool villa surrounded by lush Ubud jungle — book direct to save 18% vs Airbnb/Booking.com fees.",
+  "categoryLabel": "Private Pool Villa • Ubud Bali",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Ubud, Bali, Indonesia",
+  "district": "Ubud • Bali",
+  "openHours": "Check-in 14:00 • Check-out 11:00",
+  "contactEmail": "zenubudbali@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 18% Booking Direct (No OTA Fee)",
+    "Private Infinity Pool & Tropical Garden",
+    "High-Speed Fiber Wi-Fi for Remote Work",
+    "Instant Night/Guest Estimator"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "vzu-1",
+      "name": "2-Bedroom Private Pool Villa (Per Night)",
+      "subtitle": "Up to 4 guests (+$25/night extra bed)",
+      "priceWeekday": 165,
+      "priceWeekend": 185,
+      "maxGuests": 4,
+      "extraGuestFee": 25,
+      "depositPercent": 30,
+      "highlights": [
+        "Daily freshly cooked floating or poolside breakfast",
+        "Daily housekeeping & private airport pickup available",
+        "10 minutes from Ubud Center"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "vzu-week",
+      "name": "7-Night Digital Nomad Retreat Rate (Per Night)",
+      "subtitle": "Special weekly direct rate with airport transfer included",
+      "priceWeekday": 145,
+      "priceWeekend": 145,
+      "maxGuests": 4,
+      "extraGuestFee": 25,
+      "depositPercent": 30,
+      "highlights": [
+        "100 Mbps dedicated fiber Wi-Fi + workspace desk",
+        "Complimentary Bali airport pickup",
+        "Direct WhatsApp concierge support"
+      ],
+      "recommended": false
+    }
+  ]
+}

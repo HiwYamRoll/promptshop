@@ -1,0 +1,67 @@
+{
+  "slug": "gampok-surf-canggu",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Gampok Surf Coach Canggu",
+  "nameEn": "Gampok Surf Coach — Canggu Bali",
+  "tagline": "Personal beginner & intermediate surf coaching at Batu Bolong & Old Man break in Canggu — book your tide slot on WhatsApp.",
+  "categoryLabel": "Surf Coaching • Canggu Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Batu Bolong Beach, Canggu, Bali, Indonesia",
+  "district": "Canggu • Bali",
+  "openHours": "Daily 06:30 – 17:30",
+  "contactEmail": "gampoksurfing@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "bookingTimeSlots": [
+    "07:00 Sunrise Tide",
+    "09:30 Mid-Morning",
+    "14:30 Afternoon",
+    "16:00 Sunset Glass"
+  ],
+  "highlights": [
+    "ISA Certified Local Balinese Coach",
+    "Tailored Tide & Break Selection",
+    "Book Directly via WhatsApp"
+  ],
+  "items": [
+    {
+      "id": "gsc-1",
+      "category": "Surf Coaching",
+      "name": "Private 1-on-1 Canggu Surf Lesson (2 Hours)",
+      "price": 45,
+      "durationMinutes": 120,
+      "description": "Full undivided attention from Coach Gampok, surfboard rental & rash guard included.",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "gsc-2",
+      "category": "Surf Coaching",
+      "name": "Semi-Private Couple / 2 Friends Session",
+      "price": 75,
+      "durationMinutes": 120,
+      "description": "Fun 2-person surf coaching with safety briefing, board selection, and wave pushing.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "gsc-3",
+      "category": "Surf Guiding",
+      "name": "Intermediate Video Analysis & Surf Guiding",
+      "price": 65,
+      "durationMinutes": 150,
+      "description": "Chase the cleanest break of the day with filmed waves and post-surf coaching review.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

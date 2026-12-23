@@ -1,0 +1,67 @@
+{
+  "slug": "rent-a-bike-samui",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "day",
+  "unitLabelTh": "วัน",
+  "name": "Rent A Bike Samui",
+  "nameEn": "Rent A Bike Samui — Chaweng & Bophut",
+  "tagline": "Well-maintained Honda Click, PCX, ADV 160 & NMAX scooters delivered to your Koh Samui hotel or villa — transparent daily/weekly rates.",
+  "categoryLabel": "Scooter & Motorbike Rental • Koh Samui",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Chaweng, Bophut (Fisherman Village) & Plai Laem, Koh Samui",
+  "district": "Chaweng • Bophut • Koh Samui",
+  "openHours": "Daily 08:30 – 20:00 (Island-wide delivery available)",
+  "contactEmail": "rentabikesamui@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Rent A Bike Samui (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "No Passport Kept (Cash Deposit OK)",
+    "Free 2 Clean Helmets + Phone Holder",
+    "Free Delivery to Chaweng & Bophut",
+    "Instant Day-Count Price Calculator"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "rbs-click",
+      "name": "Honda Click 125i / 160i (Daily Rate)",
+      "subtitle": "Nimble, fuel-efficient & easy to park around Chaweng & Lamai",
+      "priceWeekday": 300,
+      "priceWeekend": 300,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "2 sanitized helmets + phone mount included",
+        "Regularly serviced brakes & tires",
+        "Weekly & monthly expat discounts available"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "rbs-adv",
+      "name": "Honda PCX 160 / ADV 160 / Yamaha NMAX (Daily Rate)",
+      "subtitle": "Extra comfort & power for Koh Samui hills and 2-up touring",
+      "priceWeekday": 450,
+      "priceWeekend": 450,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "Spacious under-seat storage for 2 helmets",
+        "ABS brakes & plush suspension for island roads",
+        "Fast hotel or pier delivery available"
+      ],
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "krabi-travel-sea",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "trip",
+  "unitLabelTh": "ทริป",
+  "name": "Krabi Travel The Sea",
+  "nameEn": "Krabi Travel The Sea — Island Charters",
+  "tagline": "Authentic private longtail & sunset boat tours from Ao Nang to 4 Islands, Railay & Hong Island — zero commission WhatsApp booking.",
+  "categoryLabel": "Island Boat Tours • Krabi",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ao Nang Beach, Krabi, Thailand",
+  "district": "Ao Nang • Krabi",
+  "openHours": "Daily 07:30 – 20:30",
+  "phone": "+66 95 710 2251",
+  "whatsappNumber": "+66957102251",
+  "contactEmail": "krabitravelthesea@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Krabi Travel The Sea (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Direct Local Boat Pricing (No Broker)",
+    "Live Price Calculator by Group Size",
+    "Instant WhatsApp Availability Check",
+    "Optional PromptPay Deposit QR"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "kts-4isl",
+      "name": "Private 4 Islands Longtail Tour (Poda, Chicken, Tub)",
+      "subtitle": "Base rate for up to 4 guests (+400 THB per extra guest)",
+      "priceWeekday": 3500,
+      "priceWeekend": 3900,
+      "maxGuests": 4,
+      "extraGuestFee": 400,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat — set your own pace at every island",
+        "Snorkel gear, life jackets, water & fruit included",
+        "Sunset BBQ upgrade available"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "kts-sunset",
+      "name": "Private Sunset & Bioluminescent Plankton Tour",
+      "subtitle": "Base rate for up to 4 guests (+500 THB per extra guest)",
+      "priceWeekday": 4800,
+      "priceWeekend": 5200,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 30,
+      "highlights": [
+        "Golden hour cruising past Railay limestone cliffs",
+        "Night swim with glowing bioluminescent plankton",
+        "Includes beach dinner picnic option"
+      ],
+      "recommended": false
+    }
+  ]
+}

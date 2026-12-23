@@ -6,7 +6,9 @@ import {
   Database,
   ExternalLink,
   Globe,
+  Mail,
   MapPin,
+  MessageCircle,
   Minus,
   Phone,
   Plus,
@@ -18,7 +20,13 @@ import {
 } from 'lucide-react';
 import type { CatalogItem, ShopConfig } from '../lib/site-schema';
 import { fetchLiveCatalog } from '../lib/sheets-cms';
-import { buildLineDeepLink, formatCafeOrderMessage, formatThb } from '../lib/line-order';
+import {
+  buildEmailInquiryLink,
+  buildLineDeepLink,
+  buildWhatsAppDeepLink,
+  formatCafeOrderMessage,
+  formatMoney,
+} from '../lib/line-order';
 import { PromptPayModal } from '../components/PromptPayModal';
 import { PreviewBanner } from '../components/PreviewBanner';
 
@@ -36,7 +44,13 @@ interface CafeMenuTemplateProps {
 }
 
 export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
-  const [lang, setLang] = useState<'th' | 'en'>('th');
+  const [lang, setLang] = useState<'th' | 'en'>(shop.defaultLang ?? 'th');
+  const currency = shop.currency ?? 'THB';
+  const isEn = lang === 'en';
+  const showPromptPay = Boolean(shop.promptPayTarget) && currency === 'THB';
+  const showWhatsApp = Boolean(shop.whatsappNumber) || isEn;
+  const showLine = Boolean(shop.lineOaId || shop.lineUrl) || !isEn;
+
   const [items, setItems] = useState<CatalogItem[]>(shop.items);
   const [cmsSource, setCmsSource] = useState<'live' | 'cache' | 'static'>('static');
   const [activeCategory, setActiveCategory] = useState<string>('ALL');
@@ -52,6 +66,10 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
   const [orderNote, setOrderNote] = useState('');
   const [copiedOrder, setCopiedOrder] = useState(false);
   const [qrModalOpen, setQrModalOpen] = useState(false);
+
+  useEffect(() => {
+    setLang(shop.defaultLang ?? 'th');
+  }, [shop.slug, shop.defaultLang]);
 
   useEffect(() => {
     let mounted = true;
@@ -84,7 +102,8 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
       return (
         item.name.toLowerCase().includes(q) ||
         (item.nameEn?.toLowerCase().includes(q) ?? false) ||
-        item.description.toLowerCase().includes(q)
+        item.description.toLowerCase().includes(q) ||
+        (item.descriptionEn?.toLowerCase().includes(q) ?? false)
       );
     });
   }, [items, activeCategory, searchQuery]);
@@ -128,7 +147,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
       const choiceIdx = selectedChoices[gIdx] ?? 0;
       const choice = group.choices[choiceIdx] ?? group.choices[0];
       if (choice) {
-        labels.push(lang === 'en' && choice.labelEn ? choice.labelEn : choice.label);
+        labels.push(isEn && choice.labelEn ? choice.labelEn : choice.label);
         extra += choice.priceDelta;
       }
     });
@@ -144,27 +163,48 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
     );
   };
 
+  const displayName = isEn && shop.nameEn ? shop.nameEn : shop.name;
+
   const orderMessage = useMemo(
     () =>
       formatCafeOrderMessage({
-        shopName: shop.name,
+        shopName: displayName,
+        lang,
+        currency,
         orderType,
         tableOrAddress: tableOrAddress.trim() || undefined,
         customerName: customerName.trim() || undefined,
         note: orderNote.trim() || undefined,
         lines: cart.map((entry) => ({
-          name: entry.item.name,
+          name: isEn && entry.item.nameEn ? entry.item.nameEn : entry.item.name,
           quantity: entry.quantity,
           unitPrice: entry.unitPrice,
           selectedOptions: entry.selectedOptions,
         })),
       }),
-    [shop.name, orderType, tableOrAddress, customerName, orderNote, cart],
+    [displayName, lang, currency, isEn, orderType, tableOrAddress, customerName, orderNote, cart],
   );
 
   const lineOrderUrl = useMemo(
     () => buildLineDeepLink({ lineOaId: shop.lineOaId, lineUrl: shop.lineUrl, message: orderMessage }),
     [shop.lineOaId, shop.lineUrl, orderMessage],
+  );
+
+  const whatsAppOrderUrl = useMemo(
+    () => buildWhatsAppDeepLink({ whatsappNumber: shop.whatsappNumber, message: orderMessage }),
+    [shop.whatsappNumber, orderMessage],
+  );
+
+  const emailOrderUrl = useMemo(
+    () =>
+      shop.contactEmail
+        ? buildEmailInquiryLink({
+            email: shop.contactEmail,
+            subject: `New Order — ${displayName}`,
+            message: orderMessage,
+          })
+        : '',
+    [shop.contactEmail, displayName, orderMessage],
   );
 
   const handleCopyOrder = async () => {
@@ -182,14 +222,14 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
       className="min-h-screen pb-28"
       style={{ backgroundColor: shop.theme.surface, color: shop.theme.ink }}
     >
-      <PreviewBanner shop={shop} onNavigate={onNavigate} />
+      <PreviewBanner shop={shop} lang={lang} onNavigate={onNavigate} />
 
       {/* Hero Editorial Section */}
       <header className="relative overflow-hidden">
         <div className="relative h-72 w-full sm:h-96">
           <img
             src={shop.heroImage}
-            alt={shop.name}
+            alt={displayName}
             className="h-full w-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#231914] via-[#231914]/45 to-black/20" />
@@ -199,9 +239,11 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-black/45 px-3 py-1 text-xs font-medium text-amber-100 backdrop-blur-md">
               <Database className="h-3.5 w-3.5 text-amber-300" />
               {cmsSource === 'live'
-                ? 'ซิงก์เมนูสดจาก Google Sheet'
-                : lang === 'en'
-                  ? shop.categoryLabel
+                ? isEn
+                  ? 'Live Google Sheets Menu'
+                  : 'ซิงก์เมนูสดจาก Google Sheet'
+                : isEn
+                  ? shop.district
                   : shop.district}
             </span>
 
@@ -222,10 +264,10 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
               {shop.categoryLabel}
             </p>
             <h1 className="font-serif-th mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
-              {lang === 'en' && shop.nameEn ? shop.nameEn : shop.name}
+              {displayName}
             </h1>
             <p className="mt-1.5 max-w-xl text-sm text-stone-200/95">
-              {lang === 'en' && shop.taglineEn ? shop.taglineEn : shop.tagline}
+              {isEn && shop.taglineEn ? shop.taglineEn : shop.tagline}
             </p>
           </div>
         </div>
@@ -253,7 +295,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     className="inline-flex items-center gap-1.5 rounded-xl border border-stone-200 bg-stone-50 px-3 py-2 text-xs font-semibold text-stone-800 transition hover:bg-stone-100"
                   >
                     <MapPin className="h-3.5 w-3.5 text-amber-700" />
-                    {lang === 'en' ? 'Directions' : 'นำทาง'}
+                    {isEn ? 'Directions' : 'นำทาง'}
                   </a>
                 )}
                 {shop.phone && (
@@ -265,6 +307,20 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     {shop.phone}
                   </a>
                 )}
+                {shop.whatsappNumber && (
+                  <a
+                    href={buildWhatsAppDeepLink({
+                      whatsappNumber: shop.whatsappNumber,
+                      message: `Hi ${displayName}, I'd like to ask about your menu.`,
+                    })}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl bg-[#25D366] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#1ebe5d]"
+                  >
+                    <MessageCircle className="h-3.5 w-3.5" />
+                    WhatsApp
+                  </a>
+                )}
                 {shop.lineUrl && (
                   <a
                     href={shop.lineUrl}
@@ -272,7 +328,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     rel="noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-xl bg-[#06C755] px-3 py-2 text-xs font-semibold text-white transition hover:bg-[#05b34c]"
                   >
-                    LINE ร้าน
+                    {isEn ? 'LINE Chat' : 'LINE ร้าน'}
                     <ExternalLink className="h-3.5 w-3.5" />
                   </a>
                 )}
@@ -316,7 +372,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     : 'bg-white text-stone-700 hover:bg-stone-100'
                 }`}
               >
-                {lang === 'en' ? 'All Menu' : 'เมนูทั้งหมด'} ({items.length})
+                {isEn ? 'All Menu' : 'เมนูทั้งหมด'} ({items.length})
               </button>
               {categories.map((cat) => (
                 <button
@@ -329,7 +385,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                       : 'bg-white text-stone-700 hover:bg-stone-100'
                   }`}
                 >
-                  {lang === 'en' && cat.en ? cat.en : cat.th}
+                  {isEn && cat.en ? cat.en : cat.th}
                 </button>
               ))}
             </div>
@@ -340,7 +396,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={lang === 'en' ? 'Search drinks, pastry...' : 'ค้นหาเมนู...'}
+                placeholder={isEn ? 'Search menu...' : 'ค้นหาเมนู...'}
                 className="w-full rounded-full border border-stone-200 bg-white py-1.5 pr-3 pl-8 text-xs text-stone-800 placeholder:text-stone-400 focus:border-amber-700 focus:outline-none"
               />
             </div>
@@ -376,7 +432,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     />
                     {!item.available && (
                       <div className="absolute inset-0 flex items-center justify-center bg-black/55 text-[11px] font-bold text-white">
-                        หมดชั่วคราว
+                        {isEn ? 'Sold Out' : 'หมดชั่วคราว'}
                       </div>
                     )}
                   </div>
@@ -386,7 +442,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                   <div>
                     <div className="flex items-start justify-between gap-2">
                       <h3 className="font-serif-th text-[15px] leading-snug font-bold text-stone-900">
-                        {lang === 'en' && item.nameEn ? item.nameEn : item.name}
+                        {isEn && item.nameEn ? item.nameEn : item.name}
                       </h3>
                       {item.badge && item.available && (
                         <span className="shrink-0 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-semibold text-amber-900">
@@ -395,23 +451,23 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                       )}
                       {!item.available && !item.image && (
                         <span className="shrink-0 rounded-full bg-stone-300 px-2 py-0.5 text-[10px] font-semibold text-stone-700">
-                          หมดชั่วคราว
+                          {isEn ? 'Sold Out' : 'หมดชั่วคราว'}
                         </span>
                       )}
                     </div>
                     <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-stone-500">
-                      {lang === 'en' && item.descriptionEn ? item.descriptionEn : item.description}
+                      {isEn && item.descriptionEn ? item.descriptionEn : item.description}
                     </p>
                   </div>
 
                   <div className="mt-3 flex items-center justify-between">
                     <div className="flex items-baseline gap-1.5">
                       <span className="font-display text-base font-bold text-[#B45309]">
-                        {formatThb(item.price)}
+                        {formatMoney(item.price, currency)}
                       </span>
                       {item.optionGroups && item.optionGroups.length > 0 && (
                         <span className="text-[11px] text-stone-400">
-                          • {lang === 'en' ? 'Customizable' : 'เลือกตัวเลือกได้'}
+                          • {isEn ? 'Customizable' : 'เลือกตัวเลือกได้'}
                         </span>
                       )}
                     </div>
@@ -426,7 +482,13 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                         className="inline-flex items-center gap-1 rounded-full bg-[#231914] px-3 py-1.5 text-xs font-semibold text-amber-50 transition hover:bg-[#B45309]"
                       >
                         <Plus className="h-3.5 w-3.5" />
-                        {qtyInCart > 0 ? `เพิ่ม (${qtyInCart})` : lang === 'en' ? 'Add' : 'เพิ่ม'}
+                        {qtyInCart > 0
+                          ? isEn
+                            ? `Add (${qtyInCart})`
+                            : `เพิ่ม (${qtyInCart})`
+                          : isEn
+                            ? 'Add'
+                            : 'เพิ่ม'}
                       </button>
                     )}
                   </div>
@@ -443,9 +505,13 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
           <div className="w-full max-w-md rounded-t-3xl bg-white p-5 shadow-2xl sm:rounded-3xl">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs font-medium text-amber-700">{configuringItem.category}</p>
+                <p className="text-xs font-medium text-amber-700">
+                  {isEn && configuringItem.categoryEn
+                    ? configuringItem.categoryEn
+                    : configuringItem.category}
+                </p>
                 <h3 className="font-serif-th text-lg font-bold text-stone-900">
-                  {lang === 'en' && configuringItem.nameEn ? configuringItem.nameEn : configuringItem.name}
+                  {isEn && configuringItem.nameEn ? configuringItem.nameEn : configuringItem.name}
                 </h3>
               </div>
               <button
@@ -461,7 +527,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
               {(configuringItem.optionGroups ?? []).map((group, gIdx) => (
                 <div key={group.name}>
                   <p className="text-xs font-semibold text-stone-800">
-                    {lang === 'en' && group.nameEn ? group.nameEn : group.name}
+                    {isEn && group.nameEn ? group.nameEn : group.name}
                   </p>
                   <div className="mt-2 space-y-1.5">
                     {group.choices.map((choice, cIdx) => {
@@ -479,9 +545,13 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                               : 'border-stone-200 bg-white text-stone-700 hover:bg-stone-50'
                           }`}
                         >
-                          <span>{lang === 'en' && choice.labelEn ? choice.labelEn : choice.label}</span>
+                          <span>{isEn && choice.labelEn ? choice.labelEn : choice.label}</span>
                           <span className="font-display font-semibold">
-                            {choice.priceDelta > 0 ? `+฿${choice.priceDelta}` : 'ฟรี'}
+                            {choice.priceDelta > 0
+                              ? `+${formatMoney(choice.priceDelta, currency)}`
+                              : isEn
+                                ? 'Free'
+                                : 'ฟรี'}
                           </span>
                         </button>
                       );
@@ -497,13 +567,14 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
               className="mt-5 flex w-full items-center justify-center gap-2 rounded-2xl bg-[#231914] py-3.5 text-sm font-semibold text-amber-50 transition hover:bg-[#B45309]"
             >
               <ShoppingBag className="h-4 w-4" />
-              เพิ่มลงตะกร้า •{' '}
-              {formatThb(
+              {isEn ? 'Add to Order' : 'เพิ่มลงตะกร้า'} •{' '}
+              {formatMoney(
                 configuringItem.price +
                   (configuringItem.optionGroups ?? []).reduce((sum, group, gIdx) => {
                     const c = group.choices[selectedChoices[gIdx] ?? 0];
                     return sum + (c?.priceDelta ?? 0);
                   }, 0),
+                currency,
               )}
             </button>
           </div>
@@ -524,13 +595,23 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
               </span>
               <div className="text-left">
                 <p className="text-sm font-semibold">
-                  {lang === 'en' ? 'Review Order & Send via LINE' : 'ดูตะกร้าและส่งออเดอร์เข้า LINE'}
+                  {isEn
+                    ? showWhatsApp
+                      ? 'Review Order & Send via WhatsApp'
+                      : 'Review Order & Send'
+                    : 'ดูตะกร้าและส่งออเดอร์เข้า LINE'}
                 </p>
-                <p className="text-[11px] text-amber-200/80">รองรับสแกน QR พร้อมเพย์ทันที</p>
+                <p className="text-[11px] text-amber-200/80">
+                  {isEn
+                    ? showPromptPay
+                      ? 'Instant PromptPay QR & direct chat supported'
+                      : '0% commission direct order to the shop'
+                    : 'รองรับสแกน QR พร้อมเพย์ทันที'}
+                </p>
               </div>
             </div>
             <span className="font-display text-lg font-bold text-amber-300">
-              {formatThb(totalPrice)}
+              {formatMoney(totalPrice, currency)}
             </span>
           </button>
         </div>
@@ -542,8 +623,10 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
           <div className="flex max-h-[90vh] w-full max-w-lg flex-col overflow-hidden rounded-t-3xl bg-white text-stone-900 shadow-2xl sm:rounded-3xl">
             <div className="flex items-center justify-between border-b border-stone-100 px-5 py-4">
               <div>
-                <h3 className="font-serif-th text-lg font-bold">สรุปออเดอร์ของคุณ</h3>
-                <p className="text-xs text-stone-500">{shop.name}</p>
+                <h3 className="font-serif-th text-lg font-bold">
+                  {isEn ? 'Your Order Summary' : 'สรุปออเดอร์ของคุณ'}
+                </h3>
+                <p className="text-xs text-stone-500">{displayName}</p>
               </div>
               <button
                 type="button"
@@ -559,9 +642,9 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
               <div className="grid grid-cols-3 gap-2 rounded-2xl bg-stone-100 p-1">
                 {(
                   [
-                    ['dine-in', 'ทานที่ร้าน'],
-                    ['pickup', 'รับเอง'],
-                    ['delivery', 'จัดส่ง'],
+                    ['dine-in', isEn ? 'Dine-In' : 'ทานที่ร้าน'],
+                    ['pickup', isEn ? 'Pickup' : 'รับเอง'],
+                    ['delivery', isEn ? 'Delivery' : 'จัดส่ง'],
                   ] as const
                 ).map(([val, label]) => (
                   <button
@@ -587,12 +670,14 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                     className="flex items-center justify-between gap-3 rounded-2xl border border-stone-100 bg-stone-50/70 p-3"
                   >
                     <div className="min-w-0">
-                      <p className="text-sm font-semibold text-stone-900">{entry.item.name}</p>
+                      <p className="text-sm font-semibold text-stone-900">
+                        {isEn && entry.item.nameEn ? entry.item.nameEn : entry.item.name}
+                      </p>
                       {entry.selectedOptions.length > 0 && (
                         <p className="text-xs text-stone-500">{entry.selectedOptions.join(', ')}</p>
                       )}
                       <p className="font-display mt-0.5 text-xs font-bold text-amber-800">
-                        {formatThb(entry.unitPrice * entry.quantity)}
+                        {formatMoney(entry.unitPrice * entry.quantity, currency)}
                       </p>
                     </div>
                     <div className="flex items-center gap-2">
@@ -625,11 +710,17 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                   value={tableOrAddress}
                   onChange={(e) => setTableOrAddress(e.target.value)}
                   placeholder={
-                    orderType === 'dine-in'
-                      ? 'เลขโต๊ะ (เช่น โต๊ะ 4)'
-                      : orderType === 'pickup'
-                        ? 'เวลาที่จะมารับ (เช่น 12:30)'
-                        : 'ที่อยู่จัดส่ง / หมุด'
+                    isEn
+                      ? orderType === 'dine-in'
+                        ? 'Table No. (e.g. Table 4)'
+                        : orderType === 'pickup'
+                          ? 'Pickup Time (e.g. 12:30)'
+                          : 'Delivery Address / Hotel'
+                      : orderType === 'dine-in'
+                        ? 'เลขโต๊ะ (เช่น โต๊ะ 4)'
+                        : orderType === 'pickup'
+                          ? 'เวลาที่จะมารับ (เช่น 12:30)'
+                          : 'ที่อยู่จัดส่ง / หมุด'
                   }
                   className="rounded-xl border border-stone-200 px-3.5 py-2.5 text-xs focus:border-amber-700 focus:outline-none"
                 />
@@ -637,7 +728,7 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                   type="text"
                   value={customerName}
                   onChange={(e) => setCustomerName(e.target.value)}
-                  placeholder="ชื่อเล่น / เบอร์โทร (ไม่บังคับ)"
+                  placeholder={isEn ? 'Your Name (optional)' : 'ชื่อเล่น / เบอร์โทร (ไม่บังคับ)'}
                   className="rounded-xl border border-stone-200 px-3.5 py-2.5 text-xs focus:border-amber-700 focus:outline-none"
                 />
               </div>
@@ -645,39 +736,69 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                 type="text"
                 value={orderNote}
                 onChange={(e) => setOrderNote(e.target.value)}
-                placeholder="หมายเหตุถึงร้าน (เช่น แยกน้ำแข็ง, ไม่ใส่หลอด)"
+                placeholder={
+                  isEn
+                    ? 'Special note (e.g. less ice, allergies)'
+                    : 'หมายเหตุถึงร้าน (เช่น แยกน้ำแข็ง, ไม่ใส่หลอด)'
+                }
                 className="w-full rounded-xl border border-stone-200 px-3.5 py-2.5 text-xs focus:border-amber-700 focus:outline-none"
               />
             </div>
 
             <div className="border-t border-stone-100 bg-stone-50/70 p-5">
               <div className="mb-3 flex items-center justify-between">
-                <span className="text-sm font-medium text-stone-600">ยอดรวมทั้งหมด</span>
+                <span className="text-sm font-medium text-stone-600">
+                  {isEn ? 'Order Total' : 'ยอดรวมทั้งหมด'}
+                </span>
                 <span className="font-display text-2xl font-bold text-stone-950">
-                  {formatThb(totalPrice)}
+                  {formatMoney(totalPrice, currency)}
                 </span>
               </div>
 
               <div className="grid gap-2 sm:grid-cols-2">
-                <a
-                  href={lineOrderUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
-                >
-                  ส่งออเดอร์เข้า LINE
-                  <ExternalLink className="h-4 w-4" />
-                </a>
+                {showWhatsApp && (
+                  <a
+                    href={whatsAppOrderUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#1ebe5d]"
+                  >
+                    <MessageCircle className="h-4 w-4" />
+                    {isEn ? 'Order via WhatsApp' : 'ส่งออเดอร์ทาง WhatsApp'}
+                  </a>
+                )}
 
-                {shop.promptPayTarget && (
+                {showLine && (
+                  <a
+                    href={lineOrderUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
+                  >
+                    {isEn ? 'Send via LINE' : 'ส่งออเดอร์เข้า LINE'}
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                )}
+
+                {showPromptPay && (
                   <button
                     type="button"
                     onClick={() => setQrModalOpen(true)}
                     className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#113566] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#0d284d]"
                   >
                     <QrCode className="h-4 w-4" />
-                    สร้าง QR พร้อมเพย์
+                    {isEn ? 'PromptPay QR' : 'สร้าง QR พร้อมเพย์'}
                   </button>
+                )}
+
+                {emailOrderUrl && !showPromptPay && (
+                  <a
+                    href={emailOrderUrl}
+                    className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#231914] px-4 py-3 text-sm font-semibold text-white transition hover:bg-stone-800"
+                  >
+                    <Mail className="h-4 w-4" />
+                    {isEn ? 'Send by Email' : 'ส่งทางอีเมล'}
+                  </a>
                 )}
               </div>
 
@@ -686,22 +807,32 @@ export function CafeMenuTemplate({ shop, onNavigate }: CafeMenuTemplateProps) {
                 onClick={handleCopyOrder}
                 className="mt-2 inline-flex w-full items-center justify-center gap-1.5 rounded-xl py-2 text-xs font-medium text-stone-600 transition hover:bg-stone-200/70"
               >
-                {copiedOrder ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
-                {copiedOrder ? 'คัดลอกข้อความออเดอร์เรียบร้อย' : 'คัดลอกข้อความออเดอร์ไว้ส่งแชทอื่น'}
+                {copiedOrder ? (
+                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                ) : (
+                  <Copy className="h-3.5 w-3.5" />
+                )}
+                {copiedOrder
+                  ? isEn
+                    ? 'Order text copied!'
+                    : 'คัดลอกข้อความออเดอร์เรียบร้อย'
+                  : isEn
+                    ? 'Copy order text for any chat app'
+                    : 'คัดลอกข้อความออเดอร์ไว้ส่งแชทอื่น'}
               </button>
             </div>
           </div>
         </div>
       )}
 
-      {shop.promptPayTarget && (
+      {showPromptPay && shop.promptPayTarget && (
         <PromptPayModal
           open={qrModalOpen}
           onClose={() => setQrModalOpen(false)}
           target={shop.promptPayTarget}
           accountName={shop.promptPayAccountName}
           amount={totalPrice}
-          lineOrderUrl={lineOrderUrl}
+          lineOrderUrl={showWhatsApp ? whatsAppOrderUrl : lineOrderUrl}
           onCopyOrderText={handleCopyOrder}
           copiedOrder={copiedOrder}
           isPreviewDemo={shop.isPreviewDemo}

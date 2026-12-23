@@ -1,0 +1,80 @@
+{
+  "slug": "surin-phuket-muaythai",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Surin Phuket Muay Thai",
+  "nameEn": "Surin Phuket Muay Thai & BJJ Camp",
+  "tagline": "Authentic Muay Thai, Private 1-on-1 Padwork & BJJ between Surin & Bang Tao Beach — book your drop-in or weekly camp in 30 seconds.",
+  "categoryLabel": "Muay Thai & Fitness • Phuket",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Choeng Thale (between Surin & Bang Tao Beach), Phuket, Thailand",
+  "district": "Surin • Bang Tao • Phuket",
+  "openHours": "Mon–Sat 08:00 – 19:30",
+  "contactEmail": "surinphuketinfo@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Surin Phuket Muay Thai (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1F1412",
+    "accent": "#C2410C",
+    "surface": "#FAF6F2",
+    "ink": "#1F1412"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Group",
+    "10:30 Private 1-on-1",
+    "14:00 Private 1-on-1",
+    "16:30 Afternoon Group"
+  ],
+  "highlights": [
+    "Champion Thai Kru Trainers",
+    "Book Drop-In or Weekly Passes Fast",
+    "Supports WhatsApp & PromptPay QR"
+  ],
+  "items": [
+    {
+      "id": "spmt-1",
+      "category": "Muay Thai Classes",
+      "name": "Group Muay Thai Session (Drop-In)",
+      "price": 500,
+      "durationMinutes": 90,
+      "description": "Warm-up, shadow boxing, 5 rounds Thai padwork with trainers, bag work & conditioning. All levels welcome!",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "spmt-2",
+      "category": "Private Coaching",
+      "name": "Private 1-on-1 Muay Thai Session (with Thai Kru)",
+      "price": 1200,
+      "durationMinutes": 60,
+      "description": "Personalized technique refinement, fight strategy, and intense padwork tailored to your pace.",
+      "badge": "Best Results",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "spmt-3",
+      "category": "Training Passes",
+      "name": "1-Week Unlimited Muay Thai & BJJ Pass",
+      "price": 3500,
+      "durationMinutes": 90,
+      "description": "Full access to twice-daily Muay Thai classes, BJJ sessions, and open gym facilities.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "spmt-4",
+      "category": "Training Passes",
+      "name": "1-Month Unlimited Camp Pass",
+      "price": 11500,
+      "durationMinutes": 90,
+      "description": "Ideal for expats & long-stay fighters training near Bang Tao & Surin Beach.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

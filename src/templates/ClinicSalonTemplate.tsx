@@ -6,7 +6,9 @@ import {
   Copy,
   ExternalLink,
   Globe,
+  Mail,
   MapPin,
+  MessageCircle,
   Phone,
   QrCode,
   ShieldCheck,
@@ -14,7 +16,13 @@ import {
 } from 'lucide-react';
 import type { CatalogItem, ShopConfig } from '../lib/site-schema';
 import { fetchLiveCatalog } from '../lib/sheets-cms';
-import { buildLineDeepLink, formatBookingMessage, formatThb } from '../lib/line-order';
+import {
+  buildEmailInquiryLink,
+  buildLineDeepLink,
+  buildWhatsAppDeepLink,
+  formatBookingMessage,
+  formatMoney,
+} from '../lib/line-order';
 import { PreviewBanner } from '../components/PreviewBanner';
 import { PromptPayModal } from '../components/PromptPayModal';
 
@@ -24,12 +32,22 @@ interface ClinicSalonTemplateProps {
 }
 
 export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplateProps) {
-  const [lang, setLang] = useState<'th' | 'en'>('th');
+  const [lang, setLang] = useState<'th' | 'en'>(shop.defaultLang ?? 'th');
+  const currency = shop.currency ?? 'THB';
+  const isEn = lang === 'en';
+  const showPromptPay = Boolean(shop.promptPayTarget) && currency === 'THB';
+  const showWhatsApp = Boolean(shop.whatsappNumber) || isEn;
+  const showLine = Boolean(shop.lineOaId || shop.lineUrl) || !isEn;
+
   const [items, setItems] = useState<CatalogItem[]>(shop.items);
   const [activeCategory, setActiveCategory] = useState<string>('ALL');
   const [selectedService, setSelectedService] = useState<CatalogItem | null>(
     shop.items[0] ?? null,
   );
+
+  useEffect(() => {
+    setLang(shop.defaultLang ?? 'th');
+  }, [shop.slug, shop.defaultLang]);
 
   const defaultTomorrow = useMemo(() => {
     const d = new Date();
@@ -80,11 +98,16 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
     [items, activeCategory],
   );
 
+  const displayName = isEn && shop.nameEn ? shop.nameEn : shop.name;
+
   const bookingMessage = useMemo(() => {
     if (!selectedService) return '';
     return formatBookingMessage({
-      shopName: shop.name,
-      serviceName: selectedService.name,
+      shopName: displayName,
+      lang,
+      currency,
+      serviceName:
+        isEn && selectedService.nameEn ? selectedService.nameEn : selectedService.name,
       price: selectedService.price,
       durationMinutes: selectedService.durationMinutes,
       date: bookingDate,
@@ -93,11 +116,28 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
       customerPhone: customerPhone.trim(),
       note: note.trim() || undefined,
     });
-  }, [shop.name, selectedService, bookingDate, timeSlot, customerName, customerPhone, note]);
+  }, [displayName, lang, currency, isEn, selectedService, bookingDate, timeSlot, customerName, customerPhone, note]);
 
   const lineBookingUrl = useMemo(
     () => buildLineDeepLink({ lineOaId: shop.lineOaId, lineUrl: shop.lineUrl, message: bookingMessage }),
     [shop.lineOaId, shop.lineUrl, bookingMessage],
+  );
+
+  const whatsAppBookingUrl = useMemo(
+    () => buildWhatsAppDeepLink({ whatsappNumber: shop.whatsappNumber, message: bookingMessage }),
+    [shop.whatsappNumber, bookingMessage],
+  );
+
+  const emailBookingUrl = useMemo(
+    () =>
+      shop.contactEmail
+        ? buildEmailInquiryLink({
+            email: shop.contactEmail,
+            subject: `Booking Request — ${displayName}`,
+            message: bookingMessage,
+          })
+        : '',
+    [shop.contactEmail, displayName, bookingMessage],
   );
 
   const handleCopyBooking = async () => {
@@ -121,7 +161,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
       className="min-h-screen pb-20"
       style={{ backgroundColor: shop.theme.surface, color: shop.theme.ink }}
     >
-      <PreviewBanner shop={shop} onNavigate={onNavigate} />
+      <PreviewBanner shop={shop} lang={lang} onNavigate={onNavigate} />
 
       {/* Editorial Asymmetric Hero */}
       <header className="mx-auto max-w-5xl px-4 pt-6 sm:pt-10">
@@ -144,10 +184,10 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
             </div>
 
             <h1 className="font-editorial mt-3 text-3xl leading-tight font-semibold text-[#271C24] [word-break:keep-all] sm:text-4xl">
-              {lang === 'en' && shop.nameEn ? shop.nameEn : shop.name}
+              {displayName}
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-[#735C66]">
-              {lang === 'en' && shop.taglineEn ? shop.taglineEn : shop.tagline}
+              {isEn && shop.taglineEn ? shop.taglineEn : shop.tagline}
             </p>
 
             <div className="mt-5 space-y-2 border-y border-[#F2E9E4] py-4 text-xs text-[#57424B]">
@@ -167,7 +207,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                 className="inline-flex items-center gap-2 rounded-full bg-[#271C24] px-5 py-2.5 text-xs font-semibold text-white transition hover:bg-[#A8586B]"
               >
                 <Calendar className="h-4 w-4" />
-                {lang === 'en' ? 'Book Appointment' : 'เลือกบริการ & จองคิว'}
+                {isEn ? 'Book Appointment' : 'เลือกบริการ & จองคิว'}
               </a>
               {shop.googleMapsUrl && (
                 <a
@@ -196,7 +236,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
             <div className="overflow-hidden rounded-3xl bg-[#EFE6E0]">
               <img
                 src={shop.heroImage}
-                alt={shop.name}
+                alt={displayName}
                 className="aspect-[16/11] w-full object-cover"
               />
             </div>
@@ -224,10 +264,10 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
               <p className="text-xs font-semibold tracking-[0.18em] text-[#A8586B] uppercase">
-                Treatment Menu
+                {isEn ? 'Service Menu' : 'Treatment Menu'}
               </p>
               <h2 className="font-serif-th mt-1 text-2xl font-bold text-[#271C24]">
-                {lang === 'en' ? 'Services & Transparent Pricing' : 'รายการบริการ & อัตราค่าบริการ'}
+                {isEn ? 'Services & Transparent Pricing' : 'รายการบริการ & อัตราค่าบริการ'}
               </h2>
             </div>
           </div>
@@ -242,7 +282,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                   : 'border border-[#E7DCD5] bg-white text-[#57424B] hover:bg-[#EFE6E0]'
               }`}
             >
-              {lang === 'en' ? 'All Services' : 'ทั้งหมด'}
+              {isEn ? 'All Services' : 'ทั้งหมด'}
             </button>
             {categories.map((cat) => (
               <button
@@ -255,7 +295,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                     : 'border border-[#E7DCD5] bg-white text-[#57424B] hover:bg-[#EFE6E0]'
                 }`}
               >
-                {lang === 'en' && cat.en ? cat.en : cat.th}
+                {isEn && cat.en ? cat.en : cat.th}
               </button>
             ))}
           </div>
@@ -277,7 +317,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                     <div className="min-w-0">
                       <div className="flex flex-wrap items-center gap-2">
                         <h3 className="font-serif-th text-base font-bold text-[#271C24]">
-                          {lang === 'en' && item.nameEn ? item.nameEn : item.name}
+                          {isEn && item.nameEn ? item.nameEn : item.name}
                         </h3>
                         {item.badge && (
                           <span className="inline-flex items-center gap-1 rounded-full bg-[#F8E9EC] px-2.5 py-0.5 text-[10px] font-semibold text-[#A8586B]">
@@ -287,12 +327,14 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                         )}
                       </div>
                       <p className="mt-1 text-xs leading-relaxed text-[#735C66]">
-                        {lang === 'en' && item.descriptionEn ? item.descriptionEn : item.description}
+                        {isEn && item.descriptionEn ? item.descriptionEn : item.description}
                       </p>
                       {item.durationMinutes && (
                         <p className="mt-2 inline-flex items-center gap-1 text-[11px] font-medium text-[#735C66]">
                           <Clock className="h-3 w-3 text-[#A8586B]" />
-                          ใช้เวลาประมาณ {item.durationMinutes} นาที
+                          {isEn
+                            ? `Approx. ${item.durationMinutes} min`
+                            : `ใช้เวลาประมาณ ${item.durationMinutes} นาที`}
                         </p>
                       )}
                     </div>
@@ -300,11 +342,11 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                     <div className="shrink-0 text-right">
                       {item.originalPrice && (
                         <p className="font-display text-xs text-stone-400 line-through">
-                          {formatThb(item.originalPrice)}
+                          {formatMoney(item.originalPrice, currency)}
                         </p>
                       )}
                       <p className="font-display text-lg font-bold text-[#A8586B]">
-                        {formatThb(item.price)}
+                        {formatMoney(item.price, currency)}
                       </p>
                       <span
                         className={`mt-2 inline-block rounded-full px-3 py-1 text-[11px] font-semibold ${
@@ -313,7 +355,13 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                             : 'bg-[#FCF9F7] text-[#271C24]'
                         }`}
                       >
-                        {isSelected ? 'เลือกอยู่ ✓' : 'เลือกจอง'}
+                        {isSelected
+                          ? isEn
+                            ? 'Selected ✓'
+                            : 'เลือกอยู่ ✓'
+                          : isEn
+                            ? 'Select'
+                            : 'เลือกจอง'}
                       </span>
                     </div>
                   </div>
@@ -327,25 +375,39 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
         <aside id="booking-composer" className="lg:col-span-5">
           <div className="sticky top-14 rounded-3xl border border-[#E7DCD5] bg-white p-5 shadow-sm">
             <p className="text-xs font-semibold tracking-[0.16em] text-[#A8586B] uppercase">
-              Quick LINE Booking
+              {isEn ? 'Direct Instant Booking' : 'Quick LINE Booking'}
             </p>
             <h3 className="font-serif-th mt-1 text-xl font-bold text-[#271C24]">
-              จองคิวใน 30 วินาที
+              {isEn ? 'Book in 30 Seconds' : 'จองคิวใน 30 วินาที'}
             </h3>
             <p className="mt-1 text-xs text-[#735C66]">
-              เลือกบริการและวันเวลาที่สะดวก ระบบจะจัดข้อความจองคิวส่งเข้า LINE ร้านให้ทันที
+              {isEn
+                ? 'Pick your service, preferred date & time slot to send a ready-made booking message directly.'
+                : 'เลือกบริการและวันเวลาที่สะดวก ระบบจะจัดข้อความจองคิวส่งเข้า LINE ร้านให้ทันที'}
             </p>
 
             {/* Selected Treatment */}
             <div className="mt-4 rounded-2xl bg-[#FCF9F7] p-3.5">
-              <p className="text-[11px] font-semibold text-[#A8586B]">บริการที่เลือก</p>
+              <p className="text-[11px] font-semibold text-[#A8586B]">
+                {isEn ? 'Selected Service' : 'บริการที่เลือก'}
+              </p>
               <p className="mt-0.5 text-sm font-bold text-[#271C24]">
-                {selectedService ? selectedService.name : 'กรุณาเลือกรายการบริการ'}
+                {selectedService
+                  ? isEn && selectedService.nameEn
+                    ? selectedService.nameEn
+                    : selectedService.name
+                  : isEn
+                    ? 'Please choose a service'
+                    : 'กรุณาเลือกรายการบริการ'}
               </p>
               {selectedService && (
                 <p className="font-display mt-1 text-xs font-semibold text-[#735C66]">
-                  ราคา {formatThb(selectedService.price)}
-                  {selectedService.durationMinutes ? ` • ${selectedService.durationMinutes} นาที` : ''}
+                  {isEn ? 'Price' : 'ราคา'} {formatMoney(selectedService.price, currency)}
+                  {selectedService.durationMinutes
+                    ? isEn
+                      ? ` • ${selectedService.durationMinutes} min`
+                      : ` • ${selectedService.durationMinutes} นาที`
+                    : ''}
                 </p>
               )}
             </div>
@@ -354,7 +416,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
             <div className="mt-4 space-y-3">
               <div>
                 <label className="mb-1.5 block text-xs font-semibold text-[#271C24]">
-                  เลือกวันที่ต้องการเข้ารับบริการ
+                  {isEn ? 'Preferred Date' : 'เลือกวันที่ต้องการเข้ารับบริการ'}
                 </label>
                 <input
                   type="date"
@@ -366,7 +428,7 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
 
               <div>
                 <label className="mb-1.5 block text-xs font-semibold text-[#271C24]">
-                  เลือกช่วงเวลาที่สะดวก
+                  {isEn ? 'Preferred Time Slot' : 'เลือกช่วงเวลาที่สะดวก'}
                 </label>
                 <div className="grid grid-cols-2 gap-2">
                   {slots.map((slot) => (
@@ -391,14 +453,14 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                   type="text"
                   value={customerName}
                   onChange={(e) => setCustomerName(e.target.value)}
-                  placeholder="ชื่อเล่นของคุณ"
+                  placeholder={isEn ? 'Your Name' : 'ชื่อเล่นของคุณ'}
                   className="rounded-xl border border-[#E0D2CA] px-3.5 py-2.5 text-xs focus:border-[#A8586B] focus:outline-none"
                 />
                 <input
                   type="tel"
                   value={customerPhone}
                   onChange={(e) => setCustomerPhone(e.target.value)}
-                  placeholder="เบอร์โทรติดต่อ"
+                  placeholder={isEn ? 'Phone / WhatsApp' : 'เบอร์โทรติดต่อ'}
                   className="rounded-xl border border-[#E0D2CA] px-3.5 py-2.5 text-xs focus:border-[#A8586B] focus:outline-none"
                 />
               </div>
@@ -407,22 +469,40 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                 type="text"
                 value={note}
                 onChange={(e) => setNote(e.target.value)}
-                placeholder="หมายเหตุ เช่น มีถอดสีเจลเดิม / รีเควสช่าง"
+                placeholder={
+                  isEn
+                    ? 'Notes (e.g. guests count, therapist preference)'
+                    : 'หมายเหตุ เช่น มีถอดสีเจลเดิม / รีเควสช่าง'
+                }
                 className="w-full rounded-xl border border-[#E0D2CA] px-3.5 py-2.5 text-xs focus:border-[#A8586B] focus:outline-none"
               />
             </div>
 
             {/* CTAs */}
             <div className="mt-5 space-y-2">
-              <a
-                href={lineBookingUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3.5 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
-              >
-                ส่งข้อความจองคิวเข้า LINE ร้าน
-                <ExternalLink className="h-4 w-4" />
-              </a>
+              {showWhatsApp && (
+                <a
+                  href={whatsAppBookingUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-4 py-3.5 text-sm font-semibold text-white transition hover:bg-[#1ebe5d]"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  {isEn ? 'Book Directly via WhatsApp' : 'ส่งข้อความจองคิวทาง WhatsApp'}
+                </a>
+              )}
+
+              {showLine && (
+                <a
+                  href={lineBookingUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3.5 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
+                >
+                  {isEn ? 'Book via LINE' : 'ส่งข้อความจองคิวเข้า LINE ร้าน'}
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              )}
 
               <div className="grid grid-cols-2 gap-2">
                 <button
@@ -430,34 +510,52 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
                   onClick={handleCopyBooking}
                   className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#E0D2CA] bg-white px-3 py-2.5 text-xs font-semibold text-[#271C24] hover:bg-[#FCF9F7]"
                 >
-                  {copied ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
-                  {copied ? 'คัดลอกแล้ว' : 'คัดลอกข้อความ'}
+                  {copied ? (
+                    <Check className="h-3.5 w-3.5 text-emerald-600" />
+                  ) : (
+                    <Copy className="h-3.5 w-3.5" />
+                  )}
+                  {copied
+                    ? isEn
+                      ? 'Copied'
+                      : 'คัดลอกแล้ว'
+                    : isEn
+                      ? 'Copy Message'
+                      : 'คัดลอกข้อความ'}
                 </button>
-                {shop.promptPayTarget && (
+                {showPromptPay ? (
                   <button
                     type="button"
                     onClick={() => setDepositQrOpen(true)}
                     className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#271C24] px-3 py-2.5 text-xs font-semibold text-white hover:bg-[#A8586B]"
                   >
                     <QrCode className="h-3.5 w-3.5" />
-                    QR มัดจำ 200฿
+                    {isEn ? 'PromptPay QR' : 'QR มัดจำ 200฿'}
                   </button>
-                )}
+                ) : emailBookingUrl ? (
+                  <a
+                    href={emailBookingUrl}
+                    className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#271C24] px-3 py-2.5 text-xs font-semibold text-white hover:bg-[#A8586B]"
+                  >
+                    <Mail className="h-3.5 w-3.5" />
+                    {isEn ? 'Email Request' : 'ส่งอีเมล'}
+                  </a>
+                ) : null}
               </div>
             </div>
           </div>
         </aside>
       </main>
 
-      {shop.promptPayTarget && (
+      {showPromptPay && shop.promptPayTarget && (
         <PromptPayModal
           open={depositQrOpen}
           onClose={() => setDepositQrOpen(false)}
           target={shop.promptPayTarget}
           accountName={shop.promptPayAccountName}
           amount={200}
-          title="สแกนมัดจำล็อกคิว (200 บาท)"
-          lineOrderUrl={lineBookingUrl}
+          title={isEn ? 'Scan PromptPay Deposit (฿200)' : 'สแกนมัดจำล็อกคิว (200 บาท)'}
+          lineOrderUrl={showWhatsApp ? whatsAppBookingUrl : lineBookingUrl}
           onCopyOrderText={handleCopyBooking}
           copiedOrder={copied}
           isPreviewDemo={shop.isPreviewDemo}

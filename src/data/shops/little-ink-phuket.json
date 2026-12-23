@@ -1,0 +1,69 @@
+{
+  "slug": "little-ink-phuket",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Little Ink Tattoo Studio & Cafe",
+  "nameEn": "Little Ink Tattoo Studio & Coffee — Chalong Phuket",
+  "tagline": "Fine-line, custom bamboo & machine tattoo artists upstairs + specialty coffee lounge downstairs in Chalong, Phuket.",
+  "categoryLabel": "Tattoo Studio & Cafe • Phuket",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Chalong, Phuket, Thailand",
+  "district": "Chalong • Phuket",
+  "openHours": "Daily 10:00 – 20:00",
+  "contactEmail": "siritattoostudio@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Little Ink Phuket (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "11:00 Consultation",
+    "13:00 Session",
+    "15:30 Session",
+    "18:00 Consultation"
+  ],
+  "highlights": [
+    "Hospital-Grade Sterile Equipment",
+    "Custom Fine-Line & Sak Yant Art",
+    "Book Consult & Lock Deposit Fast"
+  ],
+  "items": [
+    {
+      "id": "li-1",
+      "category": "Tattoo Sessions",
+      "name": "Minimalist / Fine-Line Small Tattoo",
+      "price": 2000,
+      "durationMinutes": 60,
+      "description": "Crisp single-needle fine-line lettering, symbols, or custom mini pieces with complimentary artisan coffee.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "li-2",
+      "category": "Tattoo Sessions",
+      "name": "Custom Medium Piece (Half-Day Session)",
+      "price": 6500,
+      "durationMinutes": 180,
+      "description": "Includes custom stencil design consultation, sterile single-use needles, and aftercare balm.",
+      "badge": "Artist Pick",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "li-3",
+      "category": "Design Consult",
+      "name": "Free Design Consultation & Placement Quote",
+      "price": 0,
+      "durationMinutes": 30,
+      "description": "Drop by our coffee lounge or send reference photos via WhatsApp for an exact custom quote.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

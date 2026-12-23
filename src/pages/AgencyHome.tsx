@@ -7,6 +7,8 @@ import {
   Database,
   ExternalLink,
   FileText,
+  Globe,
+  Mail,
   Printer,
   QrCode,
   ShieldCheck,
@@ -16,10 +18,11 @@ import {
 } from 'lucide-react';
 import { AGENCY_CONFIG } from '../config/agency';
 import { FLAGSHIP_SHOPS } from '../data/shops';
-import { formatThb } from '../lib/line-order';
+import { formatMoney, formatThb } from '../lib/line-order';
 import { generatePromptPayQrDataUrl } from '../lib/promptpay';
 
 interface AgencyHomeProps {
+  initialLang?: 'th' | 'en';
   onNavigate: (hash: string) => void;
 }
 
@@ -27,36 +30,57 @@ const DEMO_TABS = [
   {
     slug: 'baan-khao-cafe',
     label: 'คาเฟ่ & ร้านอาหาร',
+    labelEn: 'Café & Restaurant',
     badge: 'Smart QR Menu + ตะกร้าเข้า LINE',
+    badgeEn: 'Smart QR Menu + WhatsApp / LINE Cart',
     bullets: [
       'ลูกค้าสแกน QR โต๊ะ เลือกความหวาน/ชนิดนม แล้วส่งออเดอร์เข้า LINE ร้านทันที',
       'เชื่อม Google Sheet แก้ราคาหรือกด "หมดชั่วคราว" เองจากมือถือใน 10 วินาที',
       'แถมไฟล์ป้าย QR ตั้งโต๊ะ A5/A6 พร้อมพิมพ์ส่งร้าน',
     ],
+    bulletsEn: [
+      'Guests scan the tabletop QR, customize options, and fire structured orders via WhatsApp or LINE',
+      'Live Google Sheets CMS — edit prices or toggle Sold Out from your phone in 10 seconds',
+      'Includes print-ready A5/A6 tabletop QR standee PDF at zero extra cost',
+    ],
   },
   {
     slug: 'luxe-nail-studio',
     label: 'คลินิก / ทำเล็บ / สปา',
+    labelEn: 'Salon, Clinic & Wellness',
     badge: 'แคตตาล็อกราคา + จองคิวเข้า LINE',
+    badgeEn: 'Service Menu + 30-Sec Slot Booking',
     bullets: [
       'โชว์รายการบริการ ระยะเวลา และราคาโปรโมชันชัดเจน ลดคำถามซ้ำในแชท',
       'ลูกค้าเลือกบริการ + วัน + ช่วงเวลา แล้วส่งข้อความจองคิวเป๊ะๆ เข้า LINE OA',
       'สร้าง QR มัดจำคิวพร้อมเพย์ ป้องกันลูกค้าเทนัด',
     ],
+    bulletsEn: [
+      'Showcase transparent prices & treatment durations — cut repetitive DM questions in half',
+      'Clients pick service + date + time slot and send a clean booking request to WhatsApp/LINE',
+      'Supports instant PromptPay deposit QR in Thailand or direct invoice confirmation globally',
+    ],
   },
   {
     slug: 'siam-pool-villa',
-    label: 'พูลวิลล่า / บริการ',
+    label: 'พูลวิลล่า / ทัวร์ / บริการ',
+    labelEn: 'Villas, Tours & Charters',
     badge: 'คำนวณราคาสด + ล็อกมัดจำ 50%',
+    badgeEn: '0%-Commission Direct Quote Engine',
     bullets: [
       'ลูกค้าเลือกวันธรรมดา/ศุกร์-อาทิตย์ จำนวนคืน-จำนวนคน ระบบคำนวณยอดรวมและมัดจำทันที',
       'โหลดเร็ว < 1 วินาที เหมาะวางบน Google Maps, Bio TikTok/IG และยิงแอด',
       'รองรับสลับ 2 ภาษา ไทย/อังกฤษ สำหรับรับลูกค้าต่างชาติ',
     ],
+    bulletsEn: [
+      'Stop paying 15–25% OTA / Viator / Airbnb commissions on repeat & Instagram/Maps traffic',
+      'Live weekday/peak price & deposit calculator loads under 1 second on mobile',
+      'Built-in Bilingual EN/TH switcher ready for international tourists & expats',
+    ],
   },
 ] as const;
 
-const AGENCY_FAQS = [
+const AGENCY_FAQS_TH = [
   {
     q: 'จ่ายครั้งเดียวจบจริงๆ ไหม? มีค่าโฮสติ้งรายเดือนหรือรายปีแอบแฝงหรือเปล่า?',
     a: 'จ่ายครั้งเดียวจบ 100% ครับ เว็บของคุณโฮสต์บนโครงสร้าง Static Cloud มาตรฐานโลก (GitHub Pages / Cloudflare) ซึ่งไม่มีค่ารายเดือนหรือค่าต่ออายุรายปี ยกเว้นกรณีที่คุณอยากซื้อชื่อโดเมน .com ส่วนตัวเพิ่มเองในอนาคต (ประมาณ 350–450 บาท/ปี จ่ายตรงกับผู้ให้บริการโดเมนได้เลย)',
@@ -75,19 +99,69 @@ const AGENCY_FAQS = [
   },
 ];
 
-export function AgencyHome({ onNavigate }: AgencyHomeProps) {
+const AGENCY_FAQS_EN = [
+  {
+    q: 'Is it genuinely a one-time payment with $0/month hosting?',
+    a: 'Yes — 100%. Your site runs on global static edge infrastructure (GitHub Pages / Cloudflare Pages) with zero monthly server or SaaS fees. The only optional cost is if you buy a custom .com domain (~$10–$12/yr paid directly to your registrar).',
+  },
+  {
+    q: 'Can I update prices, add dishes/packages, or mark items Sold Out myself?',
+    a: 'Yes! On Pro ($99 / ฿1,990) and Business ($149 / ฿2,990), your live website connects directly to your private Google Sheet. Open Google Sheets on your phone, edit a price or switch Available to Sold Out, and your live page updates automatically — no developer needed.',
+  },
+  {
+    q: 'Why do you build a free live demo preview first?',
+    a: 'Because we want you to tap through your actual mobile site, test the WhatsApp/LINE order flow, and feel the speed before spending a single dollar or baht. If you do not love it, you owe nothing.',
+  },
+  {
+    q: 'How fast is delivery and what payment methods do you accept?',
+    a: 'Starter goes live within 24 hours; Pro within 24–48 hours. For businesses in Thailand (including Expat-owned cafés, dive shops, gyms, and villas), we accept instant Thai PromptPay / Bank Transfer (฿990–฿2,990). For global clients, we accept international transfer / Wise / PayPal invoice (50% deposit to customize, 50% upon final approval).',
+  },
+];
+
+export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) {
+  const [lang, setLang] = useState<'th' | 'en'>(initialLang);
+  const [priceCurrency, setPriceCurrency] = useState<'THB' | 'USD'>(
+    initialLang === 'en' ? 'USD' : 'THB',
+  );
   const [activeTabIdx, setActiveTabIdx] = useState(0);
   const [monthlySaaSFee, setMonthlySaaSFee] = useState(590);
+  const [monthlySaaSFeeUsd, setMonthlySaaSFeeUsd] = useState(49);
   const [sandboxAmount, setSandboxAmount] = useState(1990);
   const [sandboxQr, setSandboxQr] = useState('');
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [copiedLine, setCopiedLine] = useState(false);
+  const [copiedEmail, setCopiedEmail] = useState(false);
+
+  useEffect(() => {
+    setLang(initialLang);
+    if (initialLang === 'en') {
+      setPriceCurrency('USD');
+    }
+  }, [initialLang]);
+
+  const isEn = lang === 'en';
+
+  const switchLang = (next: 'th' | 'en') => {
+    setLang(next);
+    setPriceCurrency(next === 'en' ? 'USD' : 'THB');
+    onNavigate(next === 'en' ? '#/en' : '#/');
+  };
 
   const handleCopyLineId = async () => {
     try {
       await navigator.clipboard.writeText(AGENCY_CONFIG.contactLineId);
       setCopiedLine(true);
       setTimeout(() => setCopiedLine(false), 1800);
+    } catch {
+      // ignore
+    }
+  };
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(AGENCY_CONFIG.contactEmail);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 1800);
     } catch {
       // ignore
     }
@@ -110,8 +184,15 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
     };
   }, [sandboxAmount]);
 
-  const yearlyCost = monthlySaaSFee * 12;
-  const firstYearSavings = yearlyCost - 1990;
+  const yearlyCost = isEn ? monthlySaaSFeeUsd * 12 : monthlySaaSFee * 12;
+  const firstYearSavings = isEn ? yearlyCost - 99 : yearlyCost - 1990;
+  const faqs = isEn ? AGENCY_FAQS_EN : AGENCY_FAQS_TH;
+
+  const emailSubject = encodeURIComponent('Free Custom Mobile Site Demo Request — PromptShop Studio');
+  const emailBody = encodeURIComponent(
+    'Hi PromptShop Studio,\n\nI would like a free custom mobile storefront / QR menu demo for my business:\n- Business Name:\n- Location / City:\n- Type (Cafe / Dive / Tour / Villa / Salon / Other):\n- Preferred WhatsApp / LINE / Website link:\n\nThank you!',
+  );
+  const mailtoUrl = `mailto:${AGENCY_CONFIG.contactEmail}?subject=${emailSubject}&body=${emailBody}`;
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0B2923]">
@@ -126,40 +207,55 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
               <p className="font-display text-sm leading-none font-bold tracking-tight text-[#0B2923]">
                 {AGENCY_CONFIG.brandName}
               </p>
-              <p className="mt-0.5 text-[11px] text-slate-500">เว็บหน้าร้านจบในคลิก • ไม่มีรายเดือน</p>
+              <p className="mt-0.5 text-[11px] text-slate-500">
+                {isEn
+                  ? 'Zero-Monthly Storefronts • Global & Thailand'
+                  : 'เว็บหน้าร้านจบในคลิก • ไม่มีรายเดือน'}
+              </p>
             </div>
           </div>
 
           <div className="hidden items-center gap-6 text-xs font-semibold text-slate-600 md:flex">
             <a href="#live-demos" className="hover:text-[#0B2923]">
-              ทดลองเล่นเดโม
+              {isEn ? 'Live Demos' : 'ทดลองเล่นเดโม'}
             </a>
             <a href="#roi-compare" className="hover:text-[#0B2923]">
-              เทียบความคุ้มค่า
+              {isEn ? 'Savings' : 'เทียบความคุ้มค่า'}
             </a>
             <a href="#pricing" className="hover:text-[#0B2923]">
-              แพ็กเกจราคา
+              {isEn ? 'Pricing' : 'แพ็กเกจราคา'}
             </a>
             <a href="#faq" className="hover:text-[#0B2923]">
-              คำถามที่พบบ่อย
+              {isEn ? 'FAQ' : 'คำถามที่พบบ่อย'}
             </a>
           </div>
 
           <div className="flex items-center gap-2">
             <button
               type="button"
-              onClick={() => onNavigate('#/invoice')}
-              className="hidden items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50 lg:inline-flex"
-              title="เครื่องมือออกใบเสนอราคา/ใบรับเงิน (Local)"
+              onClick={() => switchLang(isEn ? 'th' : 'en')}
+              className="inline-flex items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-2 text-xs font-bold text-[#0B2923] transition hover:bg-slate-50"
+              title="Switch Thai / English"
             >
-              <FileText className="h-3.5 w-3.5" />
-              ออกใบเสนอราคา
+              <Globe className="h-3.5 w-3.5 text-[#059669]" />
+              {isEn ? 'ไทย' : 'EN / Global'}
             </button>
+            {!isEn && (
+              <button
+                type="button"
+                onClick={() => onNavigate('#/invoice')}
+                className="hidden items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-50 lg:inline-flex"
+                title="เครื่องมือออกใบเสนอราคา/ใบรับเงิน (Local)"
+              >
+                <FileText className="h-3.5 w-3.5" />
+                ออกใบเสนอราคา
+              </button>
+            )}
             <a
               href="#pricing"
               className="inline-flex items-center gap-1.5 rounded-xl bg-[#059669] px-4 py-2 text-xs font-bold text-white shadow-xs transition hover:bg-[#047857]"
             >
-              ขอตัวอย่างฟรี
+              {isEn ? 'Get Free Demo' : 'ขอตัวอย่างฟรี'}
               <ArrowRight className="h-3.5 w-3.5" />
             </a>
           </div>
@@ -172,18 +268,44 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
           <div className="lg:col-span-6">
             <div className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 text-xs font-semibold text-emerald-900">
               <Sparkles className="h-3.5 w-3.5 text-emerald-600" />
-              ทำตัวอย่างเว็บของร้านคุณให้ดูก่อนฟรี — ถูกใจค่อยจ่าย
+              {isEn
+                ? 'We build your custom mobile demo FIRST for free — pay only if you love it'
+                : 'ทำตัวอย่างเว็บของร้านคุณให้ดูก่อนฟรี — ถูกใจค่อยจ่าย'}
             </div>
 
             <h1 className="mt-5 text-3xl leading-[1.18] font-bold tracking-tight text-[#0B2923] sm:text-5xl">
-              เว็บหน้าร้าน เมนู QR &amp; จองคิวเข้า LINE{' '}
-              <span className="text-[#059669]">จ่ายครั้งเดียวจบ ไม่มีรายเดือน</span>
+              {isEn ? (
+                <>
+                  Mobile Storefront, Smart QR Menu &amp; WhatsApp Booking —{' '}
+                  <span className="text-[#059669]">One-Time Fee, $0/mo Hosting</span>
+                </>
+              ) : (
+                <>
+                  เว็บหน้าร้าน เมนู QR &amp; จองคิวเข้า LINE{' '}
+                  <span className="text-[#059669]">จ่ายครั้งเดียวจบ ไม่มีรายเดือน</span>
+                </>
+              )}
             </h1>
 
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              ออกแบบมาเพื่อ <strong>คาเฟ่ ร้านอาหาร คลินิก ร้านทำเล็บ พูลวิลล่า และ SME ไทย</strong>{' '}
-              โหลดไวใน 1 วินาที วางบน Google Maps / Bio / ป้าย QR โต๊ะได้ทันที แถมเชื่อม{' '}
-              <strong>Google Sheet ให้คุณแก้ราคาหรือกดสินค้าหมดเองจากมือถือฟรีตลอดชีพ</strong>
+              {isEn ? (
+                <>
+                  Built for{' '}
+                  <strong>
+                    Cafés, Dive Shops, Yacht Tours, Muay Thai Gyms, Salons, Villas &amp; Local
+                    Businesses
+                  </strong>{' '}
+                  in Thailand &amp; Worldwide. Loads in under 1 second, captures{' '}
+                  <strong>0%-commission WhatsApp &amp; LINE orders</strong>, and lets you edit
+                  prices from your phone via <strong>Google Sheets forever</strong>.
+                </>
+              ) : (
+                <>
+                  ออกแบบมาเพื่อ <strong>คาเฟ่ ร้านอาหาร คลินิก ร้านทำเล็บ พูลวิลล่า และ SME ไทย</strong>{' '}
+                  โหลดไวใน 1 วินาที วางบน Google Maps / Bio / ป้าย QR โต๊ะได้ทันที แถมเชื่อม{' '}
+                  <strong>Google Sheet ให้คุณแก้ราคาหรือกดสินค้าหมดเองจากมือถือฟรีตลอดชีพ</strong>
+                </>
+              )}
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
@@ -192,50 +314,102 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                 className="inline-flex items-center gap-2 rounded-2xl bg-[#0B2923] px-6 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#134238]"
               >
                 <Smartphone className="h-4 w-4 text-emerald-300" />
-                กดทดลองเล่น 3 เว็บตัวอย่างจริง
+                {isEn ? 'Try 3 Interactive Demos' : 'กดทดลองเล่น 3 เว็บตัวอย่างจริง'}
               </a>
-              <a
-                href={AGENCY_CONFIG.contactLineUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#05b34c]"
-              >
-                แอด LINE ขอตัวอย่างฟรี
-                <ExternalLink className="h-4 w-4" />
-              </a>
-              {AGENCY_CONFIG.contactMessengerUrl && (
-                <a
-                  href={AGENCY_CONFIG.contactMessengerUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-2xl bg-[#1877F2] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#1465d1]"
-                >
-                  เพจ Facebook
-                  <ExternalLink className="h-4 w-4" />
-                </a>
+
+              {isEn ? (
+                <>
+                  <a
+                    href={mailtoUrl}
+                    className="inline-flex items-center gap-2 rounded-2xl bg-[#059669] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#047857]"
+                  >
+                    <Mail className="h-4 w-4" />
+                    Email for Free Demo
+                  </a>
+                  <button
+                    type="button"
+                    onClick={handleCopyEmail}
+                    className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
+                  >
+                    {copiedEmail ? (
+                      <Check className="h-4 w-4 text-emerald-600" />
+                    ) : (
+                      <Copy className="h-4 w-4 text-slate-500" />
+                    )}
+                    {copiedEmail ? 'Email Copied!' : AGENCY_CONFIG.contactEmail}
+                  </button>
+                  <a
+                    href={AGENCY_CONFIG.contactLineUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#05b34c]"
+                  >
+                    LINE (Thailand)
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </>
+              ) : (
+                <>
+                  <a
+                    href={AGENCY_CONFIG.contactLineUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#05b34c]"
+                  >
+                    แอด LINE ขอตัวอย่างฟรี
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                  {AGENCY_CONFIG.contactMessengerUrl && (
+                    <a
+                      href={AGENCY_CONFIG.contactMessengerUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 rounded-2xl bg-[#1877F2] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#1465d1]"
+                    >
+                      เพจ Facebook
+                      <ExternalLink className="h-4 w-4" />
+                    </a>
+                  )}
+                  <button
+                    type="button"
+                    onClick={handleCopyLineId}
+                    className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
+                  >
+                    {copiedLine ? (
+                      <Check className="h-4 w-4 text-emerald-600" />
+                    ) : (
+                      <Copy className="h-4 w-4 text-slate-500" />
+                    )}
+                    {copiedLine ? 'คัดลอก LINE ID แล้ว!' : `LINE ID: ${AGENCY_CONFIG.contactLineId}`}
+                  </button>
+                </>
               )}
-              <button
-                type="button"
-                onClick={handleCopyLineId}
-                className="inline-flex items-center gap-1.5 rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3.5 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
-              >
-                {copiedLine ? <Check className="h-4 w-4 text-emerald-600" /> : <Copy className="h-4 w-4 text-slate-500" />}
-                {copiedLine ? 'คัดลอก LINE ID แล้ว!' : `LINE ID: ${AGENCY_CONFIG.contactLineId}`}
-              </button>
             </div>
 
             <div className="mt-7 grid grid-cols-3 gap-4 border-t border-slate-100 pt-6">
               <div>
-                <p className="font-display text-2xl font-bold text-[#0B2923]">0 ฿</p>
-                <p className="text-xs text-slate-500">ค่าโฮสต์รายเดือนตลอดชีพ</p>
+                <p className="font-display text-2xl font-bold text-[#0B2923]">
+                  {isEn ? '$0 / mo' : '0 ฿'}
+                </p>
+                <p className="text-xs text-slate-500">
+                  {isEn ? 'Lifetime static hosting' : 'ค่าโฮสต์รายเดือนตลอดชีพ'}
+                </p>
               </div>
               <div>
-                <p className="font-display text-2xl font-bold text-[#059669]">24 ชม.</p>
-                <p className="text-xs text-slate-500">ส่งงานพร้อมใช้งานจริง</p>
+                <p className="font-display text-2xl font-bold text-[#059669]">
+                  {isEn ? '24 hrs' : '24 ชม.'}
+                </p>
+                <p className="text-xs text-slate-500">
+                  {isEn ? 'Fast turnaround delivery' : 'ส่งงานพร้อมใช้งานจริง'}
+                </p>
               </div>
               <div>
-                <p className="font-display text-2xl font-bold text-[#D97706]">990 ฿</p>
-                <p className="text-xs text-slate-500">เริ่มต้น จ่ายครั้งเดียวจบ</p>
+                <p className="font-display text-2xl font-bold text-[#D97706]">
+                  {isEn ? '$49 / ฿990' : '990 ฿'}
+                </p>
+                <p className="text-xs text-slate-500">
+                  {isEn ? 'One-time, no subscription' : 'เริ่มต้น จ่ายครั้งเดียวจบ'}
+                </p>
               </div>
             </div>
           </div>
@@ -256,7 +430,7 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                         : 'text-emerald-100/80 hover:text-white'
                     }`}
                   >
-                    {tab.label}
+                    {isEn ? tab.labelEn : tab.label}
                   </button>
                 ))}
               </div>
@@ -272,16 +446,20 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
                     <div className="absolute right-4 bottom-3 left-4 text-white">
                       <span className="inline-block rounded-full bg-emerald-500/90 px-2.5 py-0.5 text-[10px] font-bold">
-                        {activeTab.badge}
+                        {isEn ? activeTab.badgeEn : activeTab.badge}
                       </span>
-                      <h2 className="font-serif-th mt-1 text-xl font-bold">{activeShop.name}</h2>
-                      <p className="line-clamp-1 text-xs text-white/80">{activeShop.tagline}</p>
+                      <h2 className="font-serif-th mt-1 text-xl font-bold">
+                        {isEn && activeShop.nameEn ? activeShop.nameEn : activeShop.name}
+                      </h2>
+                      <p className="line-clamp-1 text-xs text-white/80">
+                        {isEn && activeShop.taglineEn ? activeShop.taglineEn : activeShop.tagline}
+                      </p>
                     </div>
                   </div>
 
                   <div className="p-4">
                     <ul className="space-y-1.5">
-                      {activeTab.bullets.map((b) => (
+                      {(isEn ? activeTab.bulletsEn : activeTab.bullets).map((b) => (
                         <li key={b} className="flex items-start gap-2 text-xs text-slate-700">
                           <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
                           <span>{b}</span>
@@ -295,7 +473,7 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                         onClick={() => onNavigate(`#/s/${activeShop.slug}`)}
                         className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#0B2923] px-3 py-2.5 text-xs font-bold text-white transition hover:bg-[#059669]"
                       >
-                        เปิดทดลองเล่นจริง
+                        {isEn ? 'Open Live Demo' : 'เปิดทดลองเล่นจริง'}
                         <ArrowRight className="h-3.5 w-3.5" />
                       </button>
                       <button
@@ -304,7 +482,7 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                         className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 text-xs font-bold text-slate-800 transition hover:bg-slate-100"
                       >
                         <Printer className="h-3.5 w-3.5 text-emerald-700" />
-                        ดูป้าย QR ตั้งโต๊ะ
+                        {isEn ? 'View QR Standee' : 'ดูป้าย QR ตั้งโต๊ะ'}
                       </button>
                     </div>
                   </div>
@@ -324,48 +502,85 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
               Zero Monthly Trap
             </p>
             <h2 className="mt-1 text-2xl font-bold text-[#0B2923]">
-              เทียบให้เห็นชัดๆ: หยุดจ่ายค่ารายเดือนทุกปี
+              {isEn
+                ? 'Stop Paying Monthly Website & Menu Subscriptions'
+                : 'เทียบให้เห็นชัดๆ: หยุดจ่ายค่ารายเดือนทุกปี'}
             </h2>
             <p className="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm">
-              ระบบเมนูออนไลน์หรือเซลเพจรายเดือนทั่วไปคิด 300–1,500 บาท/เดือน ลองเลื่อนแถบดูว่าใน 1 ปีร้านคุณประหยัดเงินสดไปได้กี่บาท:
+              {isEn
+                ? 'Typical SaaS menu builders, Wix/Squarespace plans, or booking apps charge $29–$120/month forever. Slide to see your Year-1 cash savings:'
+                : 'ระบบเมนูออนไลน์หรือเซลเพจรายเดือนทั่วไปคิด 300–1,500 บาท/เดือน ลองเลื่อนแถบดูว่าใน 1 ปีร้านคุณประหยัดเงินสดไปได้กี่บาท:'}
             </p>
 
             <div className="mt-6 rounded-2xl bg-slate-50 p-4">
               <div className="flex items-center justify-between text-xs font-semibold text-slate-700">
-                <span>ค่าระบบรายเดือนเจ้าอื่น</span>
+                <span>{isEn ? 'Typical Monthly SaaS / Wix Plan' : 'ค่าระบบรายเดือนเจ้าอื่น'}</span>
                 <span className="font-display text-base font-bold text-slate-900">
-                  {formatThb(monthlySaaSFee)} / เดือน
+                  {isEn ? `$${monthlySaaSFeeUsd} / mo` : `${formatThb(monthlySaaSFee)} / เดือน`}
                 </span>
               </div>
-              <input
-                type="range"
-                min={300}
-                max={1500}
-                step={50}
-                value={monthlySaaSFee}
-                onChange={(e) => setMonthlySaaSFee(Number(e.target.value))}
-                className="mt-3 w-full accent-[#059669]"
-              />
-              <div className="mt-1 flex justify-between text-[11px] text-slate-400">
-                <span>฿300/เดือน</span>
-                <span>฿900/เดือน</span>
-                <span>฿1,500/เดือน</span>
-              </div>
+              {isEn ? (
+                <>
+                  <input
+                    type="range"
+                    min={19}
+                    max={129}
+                    step={5}
+                    value={monthlySaaSFeeUsd}
+                    onChange={(e) => setMonthlySaaSFeeUsd(Number(e.target.value))}
+                    className="mt-3 w-full accent-[#059669]"
+                  />
+                  <div className="mt-1 flex justify-between text-[11px] text-slate-400">
+                    <span>$19/mo</span>
+                    <span>$69/mo</span>
+                    <span>$129/mo</span>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <input
+                    type="range"
+                    min={300}
+                    max={1500}
+                    step={50}
+                    value={monthlySaaSFee}
+                    onChange={(e) => setMonthlySaaSFee(Number(e.target.value))}
+                    className="mt-3 w-full accent-[#059669]"
+                  />
+                  <div className="mt-1 flex justify-between text-[11px] text-slate-400">
+                    <span>฿300/เดือน</span>
+                    <span>฿900/เดือน</span>
+                    <span>฿1,500/เดือน</span>
+                  </div>
+                </>
+              )}
             </div>
 
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               <div className="rounded-2xl border border-rose-200/80 bg-rose-50/60 p-4">
-                <p className="text-xs font-semibold text-rose-800">ระบบรายเดือน (รวม 1 ปี)</p>
-                <p className="font-display mt-1 text-2xl font-bold text-rose-900">
-                  {formatThb(yearlyCost)}
+                <p className="text-xs font-semibold text-rose-800">
+                  {isEn ? 'Subscription SaaS (Year 1)' : 'ระบบรายเดือน (รวม 1 ปี)'}
                 </p>
-                <p className="mt-1 text-[11px] text-rose-700">และต้องจ่ายต่อทุกปี หยุดจ่าย = เว็บปิด</p>
+                <p className="font-display mt-1 text-2xl font-bold text-rose-900">
+                  {isEn ? formatMoney(yearlyCost, 'USD') : formatThb(yearlyCost)}
+                </p>
+                <p className="mt-1 text-[11px] text-rose-700">
+                  {isEn
+                    ? 'Stop paying = your site & QR links go offline'
+                    : 'และต้องจ่ายต่อทุกปี หยุดจ่าย = เว็บปิด'}
+                </p>
               </div>
               <div className="rounded-2xl border border-emerald-300 bg-emerald-50 p-4">
-                <p className="text-xs font-semibold text-emerald-800">PromptShop Pro (จ่ายครั้งเดียว)</p>
-                <p className="font-display mt-1 text-2xl font-bold text-emerald-950">฿1,990</p>
+                <p className="text-xs font-semibold text-emerald-800">
+                  {isEn ? 'PromptShop Pro (One-Time)' : 'PromptShop Pro (จ่ายครั้งเดียว)'}
+                </p>
+                <p className="font-display mt-1 text-2xl font-bold text-emerald-950">
+                  {isEn ? '$99 (or ฿1,990)' : '฿1,990'}
+                </p>
                 <p className="mt-1 text-[11px] font-semibold text-emerald-800">
-                  ปีแรกประหยัดทันที {formatThb(Math.max(0, firstYearSavings))}!
+                  {isEn
+                    ? `Save ${formatMoney(Math.max(0, firstYearSavings), 'USD')} in Year 1 alone!`
+                    : `ปีแรกประหยัดทันที ${formatThb(Math.max(0, firstYearSavings))}!`}
                 </p>
               </div>
             </div>
@@ -375,11 +590,17 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
           <div className="rounded-3xl border border-slate-200 bg-[#0B2923] p-6 text-white shadow-sm lg:col-span-5 sm:p-8">
             <div className="flex items-center gap-2 text-xs font-bold tracking-[0.14em] text-emerald-300 uppercase">
               <QrCode className="h-4 w-4" />
-              Live PromptPay Engine
+              {isEn ? 'Live Thai PromptPay & Direct Pay' : 'Live PromptPay Engine'}
             </div>
-            <h3 className="mt-1 text-xl font-bold">ทดสอบสร้าง QR พร้อมเพย์อัตโนมัติ</h3>
+            <h3 className="mt-1 text-xl font-bold">
+              {isEn
+                ? 'Instant PromptPay QR for Thailand Businesses'
+                : 'ทดสอบสร้าง QR พร้อมเพย์อัตโนมัติ'}
+            </h3>
             <p className="mt-1.5 text-xs text-emerald-100/80">
-              เมื่อลูกค้ากดสั่งซื้อหรือจองคิวบนเว็บ ระบบจะสร้าง QR EMVCo ตรงตามยอดออเดอร์ให้สแกนจ่ายเข้าบัญชีร้านคุณทันที ไม่มีหัก GP
+              {isEn
+                ? 'Operating in Thailand (Phuket, Samui, Chiang Mai, Bangkok)? Your site auto-generates real EMVCo Thai QR Payment codes with 0% gateway fees. Global clients use direct WhatsApp/Invoice flow.'
+                : 'เมื่อลูกค้ากดสั่งซื้อหรือจองคิวบนเว็บ ระบบจะสร้าง QR EMVCo ตรงตามยอดออเดอร์ให้สแกนจ่ายเข้าบัญชีร้านคุณทันที ไม่มีหัก GP'}
             </p>
 
             <div className="mt-4 flex items-center gap-2">
@@ -415,12 +636,14 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
                 </div>
               )}
               <div className="text-xs">
-                <p className="font-bold text-[#113566]">Thai QR Payment แท้</p>
+                <p className="font-bold text-[#113566]">Official EMVCo Thai QR</p>
                 <p className="font-display mt-1 text-xl font-bold text-[#0B2923]">
                   {formatThb(sandboxAmount)}
                 </p>
                 <p className="mt-1 text-[11px] leading-snug text-slate-500">
-                  เงินโอนตรงเข้าบัญชีร้าน 100% ไม่ผ่านคนกลาง ไม่มีค่าธรรมเนียมรายรายการ
+                  {isEn
+                    ? '100% direct to your Thai bank account — zero middleman, zero GP cut.'
+                    : 'เงินโอนตรงเข้าบัญชีร้าน 100% ไม่ผ่านคนกลาง ไม่มีค่าธรรมเนียมรายรายการ'}
                 </p>
               </div>
             </div>
@@ -436,28 +659,49 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
               Google Sheets CMS
             </p>
             <h2 className="mt-1 text-2xl font-bold text-[#0B2923] sm:text-3xl">
-              แก้ราคา เพิ่มเมนู กดสินค้าหมดเองได้จากมือถือใน 10 วินาที
+              {isEn
+                ? 'Edit Prices, Packages, or Sold-Out Status From Your Phone in 10 Seconds'
+                : 'แก้ราคา เพิ่มเมนู กดสินค้าหมดเองได้จากมือถือใน 10 วินาที'}
             </h2>
           </div>
 
           <div className="mt-8 grid gap-5 md:grid-cols-3">
-            {[
-              {
-                icon: Database,
-                title: '1. เปิด Google Sheet ของร้านคุณ',
-                desc: 'เราเตรียมตารางภาษาไทยสำเร็จรูปให้ครบ (หมวดหมู่ • ชื่อเมนู • ราคา • สถานะพร้อมขาย/หมด)',
-              },
-              {
-                icon: Zap,
-                title: '2. แก้ราคาหรือเลือก "หมด"',
-                desc: 'พิมพ์แก้จากแอป Google Sheets บนมือถือได้เลย ไม่ต้องจำรหัสหลังบ้านซับซ้อน',
-              },
-              {
-                icon: ShieldCheck,
-                title: '3. หน้าเว็บอัปเดตให้ทันที',
-                desc: 'ลูกค้าที่สแกน QR ดูเมนูจะเห็นราคาและสถานะล่าสุดทันที โฮสต์ฟรี 0 บาทตลอดชีพ',
-              },
-            ].map((step) => {
+            {(isEn
+              ? [
+                  {
+                    icon: Database,
+                    title: '1. Open Your Private Google Sheet',
+                    desc: 'We hand you a clean, pre-formatted spreadsheet (Category • Name • Price • Available / Sold Out).',
+                  },
+                  {
+                    icon: Zap,
+                    title: '2. Edit Any Price or Toggle Sold Out',
+                    desc: 'Update straight from the Google Sheets mobile app — no WordPress logins, no code, no broken plugins.',
+                  },
+                  {
+                    icon: ShieldCheck,
+                    title: '3. Your Live Website Updates Automatically',
+                    desc: 'Customers scanning your QR code or clicking your Maps/IG link instantly see live prices at $0/mo.',
+                  },
+                ]
+              : [
+                  {
+                    icon: Database,
+                    title: '1. เปิด Google Sheet ของร้านคุณ',
+                    desc: 'เราเตรียมตารางภาษาไทยสำเร็จรูปให้ครบ (หมวดหมู่ • ชื่อเมนู • ราคา • สถานะพร้อมขาย/หมด)',
+                  },
+                  {
+                    icon: Zap,
+                    title: '2. แก้ราคาหรือเลือก "หมด"',
+                    desc: 'พิมพ์แก้จากแอป Google Sheets บนมือถือได้เลย ไม่ต้องจำรหัสหลังบ้านซับซ้อน',
+                  },
+                  {
+                    icon: ShieldCheck,
+                    title: '3. หน้าเว็บอัปเดตให้ทันที',
+                    desc: 'ลูกค้าที่สแกน QR ดูเมนูจะเห็นราคาและสถานะล่าสุดทันที โฮสต์ฟรี 0 บาทตลอดชีพ',
+                  },
+                ]
+            ).map((step) => {
               const Icon = step.icon;
               return (
                 <div
@@ -483,89 +727,133 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
             One-Time Pricing
           </p>
           <h2 className="mt-1 text-3xl font-bold text-[#0B2923]">
-            แพ็กเกจโปร่งใส จ่ายครั้งเดียวจบ ไม่มีรายเดือน
+            {isEn
+              ? 'Simple One-Time Pricing — Zero Monthly Hosting'
+              : 'แพ็กเกจโปร่งใส จ่ายครั้งเดียวจบ ไม่มีรายเดือน'}
           </h2>
           <p className="mt-2 text-sm text-slate-600">
-            ส่งข้อมูลร้านให้เราทำตัวอย่างดูก่อนฟรี ถูกใจแล้วค่อยมัดจำ 50% ผ่านพร้อมเพย์
+            {isEn
+              ? 'Request a free live preview of your business first. Pay 50% deposit only when you want to go live.'
+              : 'ส่งข้อมูลร้านให้เราทำตัวอย่างดูก่อนฟรี ถูกใจแล้วค่อยมัดจำ 50% ผ่านพร้อมเพย์'}
           </p>
+
+          {isEn && (
+            <div className="mt-5 inline-flex items-center gap-1 rounded-2xl border border-slate-200 bg-white p-1 shadow-2xs">
+              <button
+                type="button"
+                onClick={() => setPriceCurrency('USD')}
+                className={`rounded-xl px-4 py-1.5 text-xs font-bold transition ${
+                  priceCurrency === 'USD'
+                    ? 'bg-[#0B2923] text-white'
+                    : 'text-slate-600 hover:text-[#0B2923]'
+                }`}
+              >
+                Global USD (Wise / PayPal)
+              </button>
+              <button
+                type="button"
+                onClick={() => setPriceCurrency('THB')}
+                className={`rounded-xl px-4 py-1.5 text-xs font-bold transition ${
+                  priceCurrency === 'THB'
+                    ? 'bg-[#059669] text-white'
+                    : 'text-slate-600 hover:text-[#0B2923]'
+                }`}
+              >
+                Thailand Local THB (PromptPay)
+              </button>
+            </div>
+          )}
         </div>
 
         <div className="mt-10 grid gap-6 lg:grid-cols-3">
-          {AGENCY_CONFIG.packages.map((pkg) => (
-            <div
-              key={pkg.id}
-              className={`relative flex flex-col rounded-3xl border p-6 transition ${
-                pkg.highlighted
-                  ? 'border-[#059669] bg-[#0B2923] text-white shadow-xl'
-                  : 'border-slate-200 bg-white text-[#0B2923] shadow-xs'
-              }`}
-            >
-              {pkg.badge && (
-                <span
-                  className={`mb-3 inline-block w-fit rounded-full px-3 py-1 text-[11px] font-bold ${
-                    pkg.highlighted
-                      ? 'bg-emerald-500 text-white'
-                      : 'bg-amber-100 text-amber-900'
+          {AGENCY_CONFIG.packages.map((pkg) => {
+            const displayPrice =
+              priceCurrency === 'USD'
+                ? formatMoney(pkg.priceUsd, 'USD')
+                : formatThb(pkg.priceThb);
+            const ctaHref = isEn ? mailtoUrl : AGENCY_CONFIG.contactLineUrl;
+            return (
+              <div
+                key={pkg.id}
+                className={`relative flex flex-col rounded-3xl border p-6 transition ${
+                  pkg.highlighted
+                    ? 'border-[#059669] bg-[#0B2923] text-white shadow-xl'
+                    : 'border-slate-200 bg-white text-[#0B2923] shadow-xs'
+                }`}
+              >
+                {(isEn ? pkg.badgeEn : pkg.badge) && (
+                  <span
+                    className={`mb-3 inline-block w-fit rounded-full px-3 py-1 text-[11px] font-bold ${
+                      pkg.highlighted
+                        ? 'bg-emerald-500 text-white'
+                        : 'bg-amber-100 text-amber-900'
+                    }`}
+                  >
+                    {isEn ? pkg.badgeEn : pkg.badge}
+                  </span>
+                )}
+
+                <h3 className="text-lg font-bold">{isEn ? pkg.nameEn : pkg.name}</h3>
+                <p
+                  className={`mt-1.5 text-xs leading-relaxed ${
+                    pkg.highlighted ? 'text-emerald-100/80' : 'text-slate-500'
                   }`}
                 >
-                  {pkg.badge}
-                </span>
-              )}
+                  {isEn ? pkg.subtitleEn : pkg.subtitle}
+                </p>
 
-              <h3 className="text-lg font-bold">{pkg.name}</h3>
-              <p
-                className={`mt-1.5 text-xs leading-relaxed ${
-                  pkg.highlighted ? 'text-emerald-100/80' : 'text-slate-500'
-                }`}
-              >
-                {pkg.subtitle}
-              </p>
+                <div className="mt-5 flex items-baseline gap-2 border-y border-current/10 py-4">
+                  <span className="font-display text-4xl font-bold">{displayPrice}</span>
+                  <span
+                    className={`text-xs ${pkg.highlighted ? 'text-emerald-200' : 'text-slate-500'}`}
+                  >
+                    {isEn
+                      ? `one-time • ${pkg.turnaroundEn}`
+                      : `ครั้งเดียวจบ • ${pkg.turnaround}`}
+                  </span>
+                </div>
 
-              <div className="mt-5 flex items-baseline gap-2 border-y border-current/10 py-4">
-                <span className="font-display text-4xl font-bold">{formatThb(pkg.priceThb)}</span>
-                <span
-                  className={`text-xs ${pkg.highlighted ? 'text-emerald-200' : 'text-slate-500'}`}
+                <ul className="mt-5 flex-1 space-y-2.5">
+                  {(isEn ? pkg.featuresEn : pkg.features).map((feat) => (
+                    <li key={feat} className="flex items-start gap-2 text-xs leading-relaxed">
+                      <Check
+                        className={`mt-0.5 h-4 w-4 shrink-0 ${
+                          pkg.highlighted ? 'text-emerald-400' : 'text-emerald-600'
+                        }`}
+                      />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <a
+                  href={ctaHref}
+                  target={isEn ? undefined : '_blank'}
+                  rel={isEn ? undefined : 'noreferrer'}
+                  className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3.5 text-sm font-bold transition ${
+                    pkg.highlighted
+                      ? 'bg-emerald-500 text-white hover:bg-emerald-400'
+                      : 'bg-[#0B2923] text-white hover:bg-[#059669]'
+                  }`}
                 >
-                  ครั้งเดียวจบ • {pkg.turnaround}
-                </span>
+                  {isEn
+                    ? `Request Free Demo (${displayPrice})`
+                    : `ทักขอตัวอย่างฟรี (${displayPrice})`}
+                  <ExternalLink className="h-4 w-4" />
+                </a>
               </div>
-
-              <ul className="mt-5 flex-1 space-y-2.5">
-                {pkg.features.map((feat) => (
-                  <li key={feat} className="flex items-start gap-2 text-xs leading-relaxed">
-                    <Check
-                      className={`mt-0.5 h-4 w-4 shrink-0 ${
-                        pkg.highlighted ? 'text-emerald-400' : 'text-emerald-600'
-                      }`}
-                    />
-                    <span>{feat}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <a
-                href={AGENCY_CONFIG.contactLineUrl}
-                target="_blank"
-                rel="noreferrer"
-                className={`mt-6 inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3.5 text-sm font-bold transition ${
-                  pkg.highlighted
-                    ? 'bg-emerald-500 text-white hover:bg-emerald-400'
-                    : 'bg-[#0B2923] text-white hover:bg-[#059669]'
-                }`}
-              >
-                ทักขอตัวอย่างฟรี ({formatThb(pkg.priceThb)})
-                <ExternalLink className="h-4 w-4" />
-              </a>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
       {/* FAQ */}
       <section id="faq" className="mx-auto max-w-3xl px-4 pb-20 sm:px-6">
-        <h2 className="text-center text-2xl font-bold text-[#0B2923]">คำถามที่เจ้าของร้านถามบ่อย</h2>
+        <h2 className="text-center text-2xl font-bold text-[#0B2923]">
+          {isEn ? 'Frequently Asked Questions' : 'คำถามที่เจ้าของร้านถามบ่อย'}
+        </h2>
         <div className="mt-6 space-y-3">
-          {AGENCY_FAQS.map((faq, idx) => {
+          {faqs.map((faq, idx) => {
             const open = openFaq === idx;
             return (
               <div
@@ -598,10 +886,23 @@ export function AgencyHome({ onNavigate }: AgencyHomeProps) {
         <p className="font-semibold text-[#0B2923]">
           {AGENCY_CONFIG.brandName} ({AGENCY_CONFIG.brandNameTh})
         </p>
-        <p className="mt-1">เว็บหน้าร้าน เมนู QR และระบบจองคิวเข้า LINE สำหรับธุรกิจไทย • จ่ายครั้งเดียว ไม่มีรายเดือน</p>
+        <p className="mt-1">
+          {isEn
+            ? 'Zero-Monthly Mobile Storefronts, QR Menus & WhatsApp/LINE Direct Booking • Thailand & Worldwide'
+            : 'เว็บหน้าร้าน เมนู QR และระบบจองคิวเข้า LINE สำหรับธุรกิจไทย • จ่ายครั้งเดียว ไม่มีรายเดือน'}
+        </p>
         <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">
           <span>
-            LINE ID:{' '}
+            Email:{' '}
+            <a
+              href={`mailto:${AGENCY_CONFIG.contactEmail}`}
+              className="underline hover:text-emerald-600"
+            >
+              {AGENCY_CONFIG.contactEmail}
+            </a>
+          </span>
+          <span>
+            • LINE ID:{' '}
             <a
               href={AGENCY_CONFIG.contactLineUrl}
               target="_blank"

@@ -1,0 +1,69 @@
+{
+  "slug": "super-divers-phuket",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "trip",
+  "unitLabelTh": "ทริป",
+  "name": "Super Divers Phuket",
+  "nameEn": "Super Divers Phuket — Patong Beach",
+  "tagline": "PADI 5-Star Dive Center in Patong — Daily dive boats, Try Diving for beginners & PADI courses with instant WhatsApp booking.",
+  "categoryLabel": "PADI 5-Star Dive Center • Patong",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Patong Beach, Phuket, Thailand",
+  "district": "Patong Beach • Phuket",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 80 096 9684",
+  "whatsappNumber": "+66800969684",
+  "contactEmail": "superdiversphuket@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Super Divers Phuket (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "PADI 5-Star Certified Instructors",
+    "Instant WhatsApp Seat Check",
+    "Mobile-First Speed (< 1 sec load)",
+    "Zero Monthly Website Cost"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sdp-try",
+      "name": "Try Scuba Diving — Beginner Day Trip",
+      "subtitle": "2 shallow dives at Racha Yai with personal PADI Instructor",
+      "priceWeekday": 4300,
+      "priceWeekend": 4300,
+      "maxGuests": 1,
+      "extraGuestFee": 4300,
+      "depositPercent": 30,
+      "highlights": [
+        "Complete scuba kit & wetsuit included",
+        "Hotel transfer from Patong, Karon & Kata",
+        "Breakfast & fresh lunch onboard"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sdp-3dive",
+      "name": "Certified Diver 3-Dive Adventure",
+      "subtitle": "Choose Phi Phi, King Cruiser Wreck, or Racha Noi",
+      "priceWeekday": 4500,
+      "priceWeekend": 4500,
+      "maxGuests": 1,
+      "extraGuestFee": 4500,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual guides",
+        "Tanks, weights & full meals included",
+        "Small buddy groups"
+      ],
+      "recommended": false
+    }
+  ]
+}

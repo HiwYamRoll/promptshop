@@ -1,0 +1,75 @@
+{
+  "slug": "inmind-cleaner-bkk",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "In Mind Cleaner Service กทม.",
+  "nameEn": "In Mind Big Cleaning & Home Care Bangkok",
+  "tagline": "บริการทำความสะอาด Big Cleaning คอนโด บ้าน สำนักงาน โดยทีมแม่บ้านมืออาชีพ • จองคิวไวผ่าน LINE",
+  "taglineEn": "Professional Big Cleaning for Condos, Houses & Offices in Bangkok",
+  "categoryLabel": "Professional Cleaning Service",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "ให้บริการทั่วเขตกรุงเทพฯ นนทบุรี ปทุมธานี สมุทรปราการ",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "เปิดบริการทุกวัน 08:00 – 19:00 น.",
+  "contactEmail": "inmind55@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "In Mind Cleaner (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "09:00 – 13:00",
+    "13:30 – 17:30",
+    "เต็มวัน 09:00 – 17:00"
+  ],
+  "highlights": [
+    "โชว์เรทราคาตามขนาดพื้นที่ชัดเจน",
+    "ลูกค้าเลือกวัน-เวลาส่งสรุปจองเข้าแชท",
+    "รับมัดจำคิวผ่าน QR พร้อมเพย์ทันที"
+  ],
+  "items": [
+    {
+      "id": "im-1",
+      "category": "Big Cleaning คอนโด",
+      "categoryEn": "Condo Cleaning",
+      "name": "Big Cleaning คอนโด (ไม่เกิน 40 ตร.ม.)",
+      "nameEn": "Condo Big Cleaning (up to 40 sqm)",
+      "price": 2490,
+      "durationMinutes": 240,
+      "description": "ทีมงาน 2–3 ท่าน พร้อมน้ำยาและเครื่องดูดฝุ่นอุตสาหกรรม เก็บงานละเอียดก่อนเข้าอยู่/ย้ายออก",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "im-2",
+      "category": "Big Cleaning บ้าน",
+      "categoryEn": "House Cleaning",
+      "name": "Big Cleaning ทาวน์โฮม / บ้านเดี่ยว (ไม่เกิน 150 ตร.ม.)",
+      "nameEn": "Townhome / House Deep Clean (up to 150 sqm)",
+      "price": 4500,
+      "durationMinutes": 360,
+      "description": "ทำความสะอาดครบทุกห้อง กระจก ห้องน้ำ ครัว และระเบียง พร้อมตรวจงานก่อนส่งมอบ",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "im-3",
+      "category": "บริการเสริม",
+      "categoryEn": "Add-on",
+      "name": "ซักโซฟา / ดูดไรฝุ่นที่นอน 6 ฟุต",
+      "nameEn": "Sofa & King Mattress Deep Extraction",
+      "price": 1290,
+      "durationMinutes": 90,
+      "description": "ขจัดคราบฝังลึก กลิ่นอับ และไรฝุ่นด้วยเครื่องซักพรมระบบน้ำร้อน",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

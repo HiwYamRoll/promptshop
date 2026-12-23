@@ -1,0 +1,78 @@
+{
+  "slug": "sompetch-clinic-cnx",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "สมเพชรคลินิก เชียงใหม่ (Sompetch Clinic)",
+  "nameEn": "Sompetch Aesthetic & Surgery Clinic Chiang Mai",
+  "tagline": "คลินิกศัลยกรรมและความงามย่านคูเมืองเชียงใหม่ • เช็กรายการบริการและจองคิวปรึกษาแพทย์ผ่าน LINE",
+  "taglineEn": "Trusted Cosmetic Surgery & Aesthetic Clinic in Chiang Mai Old City",
+  "categoryLabel": "Surgery & Aesthetic Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ย่านคูเมือง เชียงใหม่",
+  "district": "คูเมือง • เชียงใหม่",
+  "openHours": "เปิดบริการ 10:00 – 19:00 น.",
+  "phone": "088-861-5559",
+  "contactEmail": "sompetchclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Sompetch Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "10:00 – 12:00",
+    "13:00 – 15:00",
+    "15:00 – 17:00",
+    "17:00 – 18:30"
+  ],
+  "highlights": [
+    "ดูแลโดยแพทย์ผู้เชี่ยวชาญทุกเคส",
+    "ดูเรทราคาโปร่งใส ลดคำถามซ้ำในแชท",
+    "รองรับลูกค้าไทย & ต่างชาติในเชียงใหม่"
+  ],
+  "items": [
+    {
+      "id": "sm-1",
+      "category": "ศัลยกรรมความงาม",
+      "categoryEn": "Aesthetic Surgery",
+      "name": "ปรึกษาออกแบบทรงจมูก / ตาสองชั้น กับแพทย์",
+      "nameEn": "Rhinoplasty / Double Eyelid Consultation",
+      "price": 0,
+      "durationMinutes": 30,
+      "description": "ประเมินโครงหน้าและแนะนำเทคนิคที่ปลอดภัยเหมาะกับแต่ละบุคคล",
+      "badge": "ฟรีปรึกษา",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sm-2",
+      "category": "ปรับรูปหน้า",
+      "categoryEn": "Injectables",
+      "name": "โปรแกรมลดริ้วรอย & ลิฟต์กรอบหน้า (Botulinum)",
+      "nameEn": "Anti-Wrinkle & Jawline Contouring",
+      "price": 3990,
+      "originalPrice": 5500,
+      "durationMinutes": 30,
+      "description": "ตัวยาแท้ตรวจสอบได้ทุกกล่อง ฉีดโดยแพทย์มือเบา",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sm-3",
+      "category": "บำรุงผิวใส",
+      "categoryEn": "Skin Boost",
+      "name": "โปรแกรมดริปวิตามินผิวใส + ทรีตเมนต์ผลักวิตามิน",
+      "nameEn": "Glow Vitamin Drip & Skin Therapy",
+      "price": 1590,
+      "durationMinutes": 45,
+      "description": "ฟื้นฟูผิวคล้ำเสีย เพิ่มความชุ่มชื้นกระจ่างใส",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

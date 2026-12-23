@@ -1,0 +1,58 @@
+{
+  "slug": "chef-vj-cooking-phuket",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Phuket Thai Cooking by Chef VJ",
+  "nameEn": "Phuket Thai Cooking Class by Chef VJ — Karon",
+  "tagline": "Learn authentic Southern & Classic Thai cuisine near Karon Beach — fun hands-on classes with instant WhatsApp reservation.",
+  "categoryLabel": "Thai Cooking Class • Karon Phuket",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Karon Beach, Phuket, Thailand",
+  "district": "Karon Beach • Phuket",
+  "openHours": "Daily 09:30 – 20:30",
+  "contactEmail": "thaicookingclassphuket@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Chef VJ Cooking Phuket (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "Morning Market Class (09:30)",
+    "Afternoon Class (14:00)",
+    "Evening Dinner Class (17:30)"
+  ],
+  "highlights": [
+    "5-Star Rated Chef VJ in Karon",
+    "Vegetarian & Allergy-Friendly",
+    "Direct WhatsApp & PromptPay Ready"
+  ],
+  "items": [
+    {
+      "id": "vj-1",
+      "category": "Cooking Classes",
+      "name": "Signature 4-Dish Phuket Cooking Class",
+      "price": 1900,
+      "durationMinutes": 210,
+      "description": "Cook Tom Yum Goong, Pad Thai, Green/Massaman Curry & Mango Sticky Rice with Chef VJ.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "vj-2",
+      "category": "Cooking Classes",
+      "name": "Local Market Tour + 5-Dish Deluxe Class",
+      "price": 2400,
+      "durationMinutes": 270,
+      "description": "Includes guided Phuket fresh market exploration, exotic fruit tasting, and 5 full Thai dishes.",
+      "badge": "Recommended",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

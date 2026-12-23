@@ -1,0 +1,70 @@
+{
+  "slug": "mariana-nail-sg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Mariana Nail Services",
+  "nameEn": "Mariana Nail Services — Paya Lebar Square",
+  "tagline": "Express & classic gel manicures, nail extensions & pedicures at Paya Lebar Square — instant WhatsApp appointment booking.",
+  "categoryLabel": "Nail Studio • Paya Lebar SG",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Paya Lebar Square, Singapore",
+  "district": "Paya Lebar • Singapore",
+  "openHours": "Daily 11:00 – 21:00",
+  "phone": "+65 8225 4591",
+  "whatsappNumber": "+6582254591",
+  "contactEmail": "mariananailservices@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "11:30 – 13:00",
+    "13:30 – 15:00",
+    "16:00 – 17:30",
+    "18:30 – 20:00"
+  ],
+  "highlights": [
+    "Clear Menu Cuts Repetitive DMs",
+    "1-Tap WhatsApp Slot Confirmation",
+    "Edit Seasonal Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "mn-1",
+      "category": "Gel Nails",
+      "name": "Express Gel Manicure",
+      "price": 32,
+      "durationMinutes": 40,
+      "description": "Quick shaping and glossy UV gel polish for busy schedules.",
+      "badge": "Fast",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mn-2",
+      "category": "Gel Nails",
+      "name": "Classic Gel Mani + Pedi Combo",
+      "price": 88,
+      "originalPrice": 105,
+      "durationMinutes": 105,
+      "description": "Complete hand & foot pampering with cuticle work and durable gel colors.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mn-3",
+      "category": "Extensions",
+      "name": "Hard Gel / Soft Gel-X Extensions",
+      "price": 78,
+      "durationMinutes": 90,
+      "description": "Natural lightweight length extensions shaped to your preference.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

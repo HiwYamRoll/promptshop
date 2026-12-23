@@ -1,0 +1,77 @@
+{
+  "slug": "ydc-dental-bkk",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "YDC Dental Clinic ทาวน์อินทาวน์",
+  "nameEn": "YDC Dental Clinic Town in Town Bangkok",
+  "tagline": "ทันตกรรมครบวงจร จัดฟันใส วีเนียร์ รากฟันเทียม ย่านลาดพร้าว 94 • จองคิวเข้า LINE ง่ายใน 30 วิ",
+  "taglineEn": "Full-Service Dental Studio — Clear Aligners, Veneers & Implants in Bangkok",
+  "categoryLabel": "Dental & Smile Studio",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "โครงการทาวน์อินทาวน์ ซอยลาดพร้าว 94 กรุงเทพฯ",
+  "district": "ทาวน์อินทาวน์ • ลาดพร้าว",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "contactEmail": "ydcdentalclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "YDC Dental Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "18:00 – 19:30"
+  ],
+  "highlights": [
+    "โชว์แพ็กเกจจัดฟันใส & วีเนียร์ชัดเจน",
+    "ระบบจองคิวเลือกวัน-เวลาเข้า LINE",
+    "อัปเดตโปรประจำเดือนเองผ่าน Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "ydc-1",
+      "category": "ดูแลช่องปาก",
+      "categoryEn": "Preventive Care",
+      "name": "ขูดหินปูน Airflow ขจัดคราบชา-กาแฟ",
+      "nameEn": "Airflow Spa Scaling & Stain Removal",
+      "price": 1500,
+      "durationMinutes": 45,
+      "description": "ทำความสะอาดอ่อนโยน ไม่เสียวฟัน ขจัดคราบพลัคและคราบกาแฟได้หมดจด",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ydc-2",
+      "category": "จัดฟันใส",
+      "categoryEn": "Clear Aligners",
+      "name": "แพ็กเกจสแกนฟัน 3 มิติ + ปรึกษาจัดฟันใส",
+      "nameEn": "3D Intraoral Scan & Clear Aligner Plan",
+      "price": 990,
+      "originalPrice": 2500,
+      "durationMinutes": 45,
+      "description": "เห็นภาพจำลองรอยยิ้มก่อนเริ่มจัดฟันจริงทันที",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ydc-3",
+      "category": "รากเทียม & วีเนียร์",
+      "categoryEn": "Implants & Veneers",
+      "name": "รากฟันเทียมมาตรฐานยุโรป/เกาหลี (รวมครอบฟัน)",
+      "nameEn": "Complete Dental Implant + Crown",
+      "price": 35000,
+      "durationMinutes": 90,
+      "description": "ดูแลโดยทันตแพทย์เฉพาะทาง แบ่งชำระเป็นงวดได้",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -50,10 +50,17 @@ export const ShopFaqSchema = z.object({
   a: z.string().min(1),
 });
 
+export const CurrencyCodeSchema = z.enum(['THB', 'USD', 'EUR', 'GBP', 'AUD', 'SGD']);
+export type CurrencyCode = z.infer<typeof CurrencyCodeSchema>;
+
 export const ShopConfigSchema = z.object({
   slug: z.string().regex(/^[a-z0-9-]+$/, 'slug ต้องเป็นตัวพิมพ์เล็ก ตัวเลข หรือขีดกลางเท่านั้น'),
   template: z.enum(['cafe-menu', 'clinic-salon', 'sale-page']),
   isPreviewDemo: z.boolean().default(true),
+  defaultLang: z.enum(['th', 'en']).default('th'),
+  currency: CurrencyCodeSchema.default('THB'),
+  unitLabelTh: z.string().optional(),
+  unitLabelEn: z.string().optional(),
   name: z.string().min(1),
   nameEn: z.string().optional(),
   tagline: z.string().min(1),
@@ -65,6 +72,8 @@ export const ShopConfigSchema = z.object({
   district: z.string().min(1),
   openHours: z.string().min(1),
   phone: z.string().optional(),
+  whatsappNumber: z.string().optional(),
+  contactEmail: z.string().optional(),
   lineOaId: z.string().optional(),
   lineUrl: z.string().optional(),
   facebookUrl: z.string().optional(),

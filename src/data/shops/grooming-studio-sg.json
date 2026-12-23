@@ -1,0 +1,58 @@
+{
+  "slug": "grooming-studio-sg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Grooming Studio SG (Mobile)",
+  "nameEn": "Grooming Studio SG — Housecall Mobile Pet Grooming",
+  "tagline": "Stress-free door-to-door housecall pet grooming anywhere in Singapore — choose package & preferred slot directly on WhatsApp.",
+  "categoryLabel": "Mobile Pet Grooming • Singapore",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Island-wide Housecall Service across Singapore",
+  "district": "Island-wide • Singapore",
+  "openHours": "Daily 09:00 – 19:00",
+  "phone": "+65 8414 1441",
+  "whatsappNumber": "+6584141441",
+  "contactEmail": "GroomingStudiosg@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "09:30 Morning Visit",
+    "13:00 Afternoon Visit",
+    "16:00 Late Afternoon"
+  ],
+  "highlights": [
+    "Zero Travel Stress for Senior/Shy Pets",
+    "1-on-1 Groomer Comes to Your Home",
+    "Fast WhatsApp Booking & Pricing"
+  ],
+  "items": [
+    {
+      "id": "gs-1",
+      "category": "Housecall Grooming",
+      "name": "Mobile Basic Grooming (Small Dog / Cat)",
+      "price": 68,
+      "durationMinutes": 75,
+      "description": "Bath, blow dry, nails, ears & sanitary trim right in the comfort of your home.",
+      "badge": "Convenient",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "gs-2",
+      "category": "Housecall Grooming",
+      "name": "Mobile Full Styling & Haircut (Small)",
+      "price": 98,
+      "durationMinutes": 120,
+      "description": "Complete stress-free housecall bath & full custom scissor haircut with full cleanup.",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "bangkok-hair-clinic",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "Bangkok Hair Clinic สุขุมวิท 49",
+  "nameEn": "Bangkok Hair Clinic Sukhumvit 49",
+  "tagline": "ศูนย์ปลูกผมถาวรและรักษาผมร่วงโดยทีมแพทย์เฉพาะทาง • จองคิวประเมินฟรีผ่าน LINE",
+  "taglineEn": "Specialist Hair Transplant & Restoration Clinic in Sukhumvit 49 • Instant Booking",
+  "categoryLabel": "Hair Restoration Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "สุขุมวิท 49 (ใกล้ BTS พร้อมพงษ์ / ทองหล่อ) กรุงเทพฯ",
+  "district": "สุขุมวิท 49 • กรุงเทพฯ",
+  "openHours": "เปิดบริการ 10:00 – 19:00 น.",
+  "lineOaId": "@bangkokhairclinic",
+  "contactEmail": "bangkokhairclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Bangkok Hair Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "17:30 – 19:00"
+  ],
+  "highlights": [
+    "ทีมแพทย์เฉพาะทางด้านเส้นผม",
+    "เทคนิค FUE / DHI แผลเล็ก ฟื้นตัวไว",
+    "จองคิวปรึกษาเข้า LINE ใน 30 วิ"
+  ],
+  "items": [
+    {
+      "id": "bh-1",
+      "category": "ปรึกษา & ตรวจหนังศีรษะ",
+      "categoryEn": "Consultation",
+      "name": "ตรวจวิเคราะห์รากผมด้วยกล้องจุลทรรศน์ + วางแผนรักษา",
+      "nameEn": "Microscopic Scalp & Hair Follicle Analysis",
+      "price": 0,
+      "durationMinutes": 30,
+      "description": "ประเมินจำนวนกราฟต์และแนวทางการรักษาเฉพาะบุคคลกับแพทย์",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bh-2",
+      "category": "บำรุงรากผม",
+      "categoryEn": "Hair Therapy",
+      "name": "PRP Hair Growth บำรุงรากผมเข้มข้น",
+      "nameEn": "PRP Hair Regrowth Therapy",
+      "price": 4900,
+      "originalPrice": 6500,
+      "durationMinutes": 45,
+      "description": "กระตุ้นการงอกใหม่ ลดผมร่วง เห็นความเปลี่ยนแปลงอย่างเป็นธรรมชาติ",
+      "badge": "โปรโมชัน",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bh-3",
+      "category": "ปลูกผมถาวร",
+      "categoryEn": "Hair Transplant",
+      "name": "ปลูกผมถาวรเทคนิค FUE / DHI (เริ่มต้น 1,500 กราฟต์)",
+      "nameEn": "Permanent FUE / DHI Hair Transplant (from 1,500 grafts)",
+      "price": 59000,
+      "durationMinutes": 360,
+      "description": "ออกแบบแนวไรผมใหม่ให้เข้ากับรูปหน้า พร้อมชุดดูแลหลังทำครบเซต",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

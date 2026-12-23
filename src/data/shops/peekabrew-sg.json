@@ -1,0 +1,83 @@
+{
+  "slug": "peekabrew-sg",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Peekabrew Singapore",
+  "nameEn": "Peekabrew — Kampong Glam Specialty Coffee",
+  "tagline": "Artisanal specialty coffee, ceremonial matcha & freshly baked pastries in Kampong Glam — scan QR to order ahead via WhatsApp.",
+  "categoryLabel": "Specialty Café • Kampong Glam SG",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Kampong Glam, Singapore",
+  "district": "Kampong Glam • Singapore",
+  "openHours": "Daily 08:30 – 18:30",
+  "phone": "+65 9363 0673",
+  "whatsappNumber": "+6593630673",
+  "contactEmail": "peekabrewsg@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Skip the Queue — WhatsApp Pre-Order",
+    "0% Grab/Deliveroo Commission",
+    "Live Google Sheets Menu Updates"
+  ],
+  "items": [
+    {
+      "id": "pk-1",
+      "category": "Signature Coffee",
+      "name": "Iced Oat White",
+      "price": 7,
+      "description": "Double ristretto house blend over creamy barista oat milk.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "Milk Choice",
+          "required": true,
+          "choices": [
+            {
+              "label": "Oat Milk",
+              "priceDelta": 0
+            },
+            {
+              "label": "Fresh Milk",
+              "priceDelta": 0
+            },
+            {
+              "label": "Soy Milk",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pk-2",
+      "category": "Matcha & Non-Coffee",
+      "name": "Ceremonial Uji Matcha Latte",
+      "price": 8,
+      "description": "Hand-whisked Kyoto ceremonial matcha with velvety steamed or iced milk.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Must Try",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pk-3",
+      "category": "Fresh Bakes",
+      "name": "Kouign-Amann / Butter Croissant",
+      "price": 6,
+      "description": "Caramelized flaky pastry baked fresh every morning.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

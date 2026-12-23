@@ -1,0 +1,71 @@
+{
+  "slug": "sge-energy-solar",
+  "template": "sale-page",
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "โครงการ",
+  "unitLabelEn": "project",
+  "name": "SGE Energy โซล่าเซลล์บ้าน & โรงงาน",
+  "nameEn": "SGE Energy Solar Solutions",
+  "tagline": "โซล่าเซลล์มาตรฐานวิศวกรรม ลดค่าไฟกลางวันสูงสุด 70% • เช็กราคาและนัดสำรวจหน้างานผ่าน LINE",
+  "taglineEn": "Commercial & Residential Solar Rooftop Engineering in Thailand",
+  "categoryLabel": "Solar & Clean Energy",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "กรุงเทพฯ • ปริมณฑล • ภาคกลางและภาคตะวันออก",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "จันทร์–เสาร์ 08:30 – 18:00 น.",
+  "lineOaId": "@sgeenergy",
+  "contactEmail": "sakulkittithamrong@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "SGE Energy (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#0F2922",
+    "accent": "#D97706",
+    "surface": "#F7FAF8",
+    "ink": "#0F2922"
+  },
+  "highlights": [
+    "โหลดไว < 1 วิ เหมาะทำหน้า Sale Page ยิงแอดลดต้นทุน Lead",
+    "โชว์แพ็กเกจ 5kW / 10kW / โรงงาน ชัดเจน",
+    "ส่งสเปกและบิลค่าไฟเข้า LINE OA ได้ทันที",
+    "ไม่มีค่ารายเดือน แก้ราคาแพ็กเกจเองได้ตลอด"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sge-5kw",
+      "name": "แพ็กเกจบ้าน 5 kW On-Grid",
+      "nameEn": "5 kW Home On-Grid Package",
+      "subtitle": "เหมาะกับบ้านที่เปิดแอร์กลางวัน ค่าไฟ 4,000+ บ./เดือน",
+      "priceWeekday": 135000,
+      "priceWeekend": 135000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "อุปกรณ์มาตรฐานการไฟฟ้าครบชุด",
+        "ฟรีล้างแผงและตรวจเช็กระบบปีแรก",
+        "ดูแลยื่นเอกสารขออนุญาตครบทุกขั้นตอน"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sge-20kw",
+      "name": "แพ็กเกจธุรกิจ/โรงงาน 20 kW",
+      "nameEn": "20 kW Commercial Factory Solar",
+      "subtitle": "ประหยัดค่าไฟ 10,000–13,000 บ./เดือน",
+      "priceWeekday": 449000,
+      "priceWeekend": 449000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "ออกแบบโครงสร้างรับน้ำหนักโดยวิศวกรโยธา/ไฟฟ้า",
+        "คืนทุนไวเฉลี่ย 3–3.5 ปี",
+        "บริการหลังการขายและ Monitoring ตลอดอายุการใช้งาน"
+      ],
+      "recommended": false
+    }
+  ]
+}

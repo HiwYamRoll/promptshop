@@ -1,0 +1,57 @@
+{
+  "slug": "small-house-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Small House Thai Cooking Class",
+  "nameEn": "Small House Thai Cooking Class Chiang Mai",
+  "tagline": "Intimate home-style Thai cooking workshop in Chiang Mai — small groups, market walk, individual woks & direct booking.",
+  "categoryLabel": "Thai Cooking Workshop • Chiang Mai",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Chiang Mai City (Complimentary hotel pickup within 3 km of Old City)",
+  "district": "Chiang Mai • Thailand",
+  "openHours": "Daily 09:00 – 20:00",
+  "contactEmail": "thaifoodworkshop@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Small House Cooking (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "Morning Class (09:00–13:30)",
+    "Evening Class (16:00–20:00)",
+    "Private Workshop"
+  ],
+  "highlights": [
+    "Intimate Small Groups (Max 6)",
+    "Individual Wok & Fresh Ingredients",
+    "Direct Booking — No Agency Cut"
+  ],
+  "items": [
+    {
+      "id": "shc-1",
+      "category": "Workshops",
+      "name": "Morning Market + 5-Dish Thai Workshop",
+      "price": 1100,
+      "durationMinutes": 270,
+      "description": "Guided fresh market tour, curry paste pounding, and 5 authentic Northern & Central Thai dishes.",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "shc-2",
+      "category": "Workshops",
+      "name": "Evening Sunset Cooking Class (4 Dishes)",
+      "price": 950,
+      "durationMinutes": 210,
+      "description": "Cook your own delicious Thai dinner in a cozy garden kitchen with recipe e-book included.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

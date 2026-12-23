@@ -1,0 +1,77 @@
+{
+  "slug": "absolute-hair-clinic",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "Absolute Hair Clinic กรุงธนบุรี",
+  "nameEn": "Absolute Hair Clinic Bangkok",
+  "tagline": "คลินิกปลูกผมมาตรฐานสากล โดยแพทย์ระดับโลก • นัดคิวปรึกษา 2 ภาษาผ่าน LINE",
+  "taglineEn": "World-Class Hair Transplant & Scalp Restoration in Bangkok",
+  "categoryLabel": "Specialist Hair Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ใกล้ BTS กรุงธนบุรี เขตคลองสาน กรุงเทพฯ",
+  "district": "กรุงธนบุรี • กรุงเทพฯ",
+  "openHours": "เปิดบริการ 09:00 – 18:00 น.",
+  "lineOaId": "@absolutehairclinic",
+  "contactEmail": "consultabsolutehairclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Absolute Hair Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "09:30 – 11:00",
+    "11:30 – 13:00",
+    "14:00 – 15:30",
+    "16:00 – 17:30"
+  ],
+  "highlights": [
+    "รองรับคนไข้ไทยและต่างชาติ 2 ภาษา",
+    "ประเมินกราฟต์โปร่งใส ชัดเจน",
+    "นัดเวลาปรึกษาส่งตรงเข้า LINE"
+  ],
+  "items": [
+    {
+      "id": "ah-1",
+      "category": "ปรึกษาแพทย์",
+      "categoryEn": "Consultation",
+      "name": "ปรึกษาแพทย์เฉพาะทาง + ประเมินแนวไรผม",
+      "nameEn": "Doctor Hairline & Graft Assessment",
+      "price": 500,
+      "durationMinutes": 30,
+      "description": "วิเคราะห์สภาพรากผม วางแผนเทคนิคที่เหมาะสมที่สุด (หักเป็นส่วนลดเมื่อรับบริการ)",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ah-2",
+      "category": "ฟื้นฟูเส้นผม",
+      "categoryEn": "Regrowth",
+      "name": "โปรแกรมฟื้นฟูรากผม + เลเซอร์กระตุ้น (LLLT)",
+      "nameEn": "Hair Revitalization & LLLT Laser Program",
+      "price": 3900,
+      "durationMinutes": 45,
+      "description": "ลดการหลุดร่วง เสริมความหนาแน่นของเส้นผมโดยไม่ต้องผ่าตัด",
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "ah-3",
+      "category": "ปลูกผมถาวร",
+      "categoryEn": "Transplant",
+      "name": "ปลูกผมถาวรไร้แผลเป็น Non-Shaven FUE",
+      "nameEn": "Non-Shaven FUE Hair Transplant",
+      "price": 79000,
+      "durationMinutes": 360,
+      "description": "ไม่ต้องโกนผม กลับไปใช้ชีวิตและทำงานได้ไว เหมาะสำหรับผู้บริหารและคนไข้ต่างชาติ",
+      "badge": "พรีเมียม",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "island-yoga-yaonoi",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "night",
+  "unitLabelTh": "คืน",
+  "name": "Island Yoga Koh Yao Noi",
+  "nameEn": "Island Yoga — Koh Yao Noi Retreat",
+  "tagline": "Peaceful beachfront yoga retreats, daily drop-in classes & wellness stays overlooking Phang Nga Bay — direct booking with 0% OTA fee.",
+  "categoryLabel": "Yoga & Wellness Retreat • Koh Yao Noi",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Yao Noi, Phang Nga Bay (30 min speedboat from Phuket)",
+  "district": "Koh Yao Noi • Phang Nga",
+  "openHours": "Daily 07:00 – 20:00",
+  "phone": "+66 65 771 2550",
+  "whatsappNumber": "+66657712550",
+  "contactEmail": "thairetreats@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Island Yoga (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Direct Retreat Rate (0% Platform Fee)",
+    "Live Multi-Night Package Calculator",
+    "1-Tap WhatsApp Retreat Coordinator",
+    "Instant PromptPay or Transfer Lock"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "iy-retreat",
+      "name": "All-Inclusive Beachfront Yoga Retreat (Per Night)",
+      "subtitle": "Private garden bungalow, 2 daily yoga classes & healthy breakfast/brunch",
+      "priceWeekday": 4200,
+      "priceWeekend": 4600,
+      "maxGuests": 1,
+      "extraGuestFee": 2200,
+      "depositPercent": 30,
+      "highlights": [
+        "Morning Vinyasa + Sunset Yin Yoga in open-air ocean shala",
+        "Organic plant-forward brunch & herbal teas",
+        "Optional Thai massage & longtail island excursions"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "iy-private",
+      "name": "Ocean-View Private Villa Retreat Stay (Per Night)",
+      "subtitle": "Spacious sea-view villa for solo travelers or couples",
+      "priceWeekday": 6500,
+      "priceWeekend": 7200,
+      "maxGuests": 2,
+      "extraGuestFee": 2200,
+      "depositPercent": 30,
+      "highlights": [
+        "Panoramic Phang Nga Bay sunrise views",
+        "Unlimited yoga & meditation sessions included",
+        "Speedboat pier transfer arranged from Phuket"
+      ],
+      "recommended": false
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   Calendar,
   Check,
@@ -6,14 +6,22 @@ import {
   Copy,
   ExternalLink,
   Globe,
+  Mail,
   MapPin,
+  MessageCircle,
   Phone,
   QrCode,
   Sparkles,
   Users,
 } from 'lucide-react';
 import type { SalePackage, ShopConfig } from '../lib/site-schema';
-import { buildLineDeepLink, formatSaleInquiryMessage, formatThb } from '../lib/line-order';
+import {
+  buildEmailInquiryLink,
+  buildLineDeepLink,
+  buildWhatsAppDeepLink,
+  formatMoney,
+  formatSaleInquiryMessage,
+} from '../lib/line-order';
 import { PreviewBanner } from '../components/PreviewBanner';
 import { PromptPayModal } from '../components/PromptPayModal';
 
@@ -23,24 +31,33 @@ interface SalePageTemplateProps {
 }
 
 export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
-  const packages: SalePackage[] = shop.salePackages && shop.salePackages.length > 0
-    ? shop.salePackages
-    : [
-        {
-          id: 'default-pkg',
-          name: 'แพ็กเกจมาตรฐาน',
-          subtitle: 'ครบจบพร้อมใช้งาน',
-          priceWeekday: 3900,
-          priceWeekend: 4900,
-          maxGuests: 6,
-          extraGuestFee: 500,
-          depositPercent: 50,
-          highlights: shop.highlights,
-          recommended: true,
-        },
-      ];
+  const packages: SalePackage[] =
+    shop.salePackages && shop.salePackages.length > 0
+      ? shop.salePackages
+      : [
+          {
+            id: 'default-pkg',
+            name: 'Standard Package',
+            subtitle: 'All-inclusive direct rate',
+            priceWeekday: 3900,
+            priceWeekend: 4900,
+            maxGuests: 6,
+            extraGuestFee: 500,
+            depositPercent: 50,
+            highlights: shop.highlights,
+            recommended: true,
+          },
+        ];
 
-  const [lang, setLang] = useState<'th' | 'en'>('th');
+  const [lang, setLang] = useState<'th' | 'en'>(shop.defaultLang ?? 'th');
+  const currency = shop.currency ?? 'THB';
+  const isEn = lang === 'en';
+  const unitLabel = isEn ? (shop.unitLabelEn || 'night') : (shop.unitLabelTh || 'คืน');
+  const unitPluralEn = unitLabel.endsWith('s') ? unitLabel : `${unitLabel}s`;
+  const showPromptPay = Boolean(shop.promptPayTarget) && currency === 'THB';
+  const showWhatsApp = Boolean(shop.whatsappNumber) || isEn;
+  const showLine = Boolean(shop.lineOaId || shop.lineUrl) || !isEn;
+
   const [selectedPkgId, setSelectedPkgId] = useState<string>(packages[0].id);
   const [dayType, setDayType] = useState<'weekday' | 'weekend'>('weekend');
   const [nights, setNights] = useState<number>(1);
@@ -51,6 +68,10 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
   const [openFaqIdx, setOpenFaqIdx] = useState<number | null>(0);
   const [copied, setCopied] = useState(false);
   const [qrOpen, setQrOpen] = useState(false);
+
+  useEffect(() => {
+    setLang(shop.defaultLang ?? 'th');
+  }, [shop.slug, shop.defaultLang]);
 
   const activePkg = useMemo(
     () => packages.find((p) => p.id === selectedPkgId) ?? packages[0],
@@ -66,11 +87,16 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
     return { baseRate, extraGuests, extraCostPerNight, totalThb, depositThb };
   }, [activePkg, dayType, guests, nights]);
 
+  const displayName = isEn && shop.nameEn ? shop.nameEn : shop.name;
+
   const inquiryMessage = useMemo(
     () =>
       formatSaleInquiryMessage({
-        shopName: shop.name,
-        packageName: activePkg.name,
+        shopName: displayName,
+        lang,
+        currency,
+        unitLabel: isEn ? (nights > 1 ? unitPluralEn : unitLabel) : unitLabel,
+        packageName: isEn && activePkg.nameEn ? activePkg.nameEn : activePkg.name,
         dayType,
         guests,
         nights,
@@ -80,12 +106,44 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
         customerName: customerName.trim() || undefined,
         customerPhone: customerPhone.trim() || undefined,
       }),
-    [shop.name, activePkg.name, dayType, guests, nights, checkInDate, pricing, customerName, customerPhone],
+    [
+      displayName,
+      lang,
+      currency,
+      isEn,
+      unitLabel,
+      unitPluralEn,
+      activePkg,
+      dayType,
+      guests,
+      nights,
+      checkInDate,
+      pricing,
+      customerName,
+      customerPhone,
+    ],
   );
 
   const lineUrl = useMemo(
     () => buildLineDeepLink({ lineOaId: shop.lineOaId, lineUrl: shop.lineUrl, message: inquiryMessage }),
     [shop.lineOaId, shop.lineUrl, inquiryMessage],
+  );
+
+  const whatsAppUrl = useMemo(
+    () => buildWhatsAppDeepLink({ whatsappNumber: shop.whatsappNumber, message: inquiryMessage }),
+    [shop.whatsappNumber, inquiryMessage],
+  );
+
+  const emailUrl = useMemo(
+    () =>
+      shop.contactEmail
+        ? buildEmailInquiryLink({
+            email: shop.contactEmail,
+            subject: `Direct Booking Inquiry — ${displayName}`,
+            message: inquiryMessage,
+          })
+        : '',
+    [shop.contactEmail, displayName, inquiryMessage],
   );
 
   const lowestRate = Math.min(...packages.map((p) => p.priceWeekday));
@@ -105,14 +163,14 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
       className="min-h-screen pb-24"
       style={{ backgroundColor: shop.theme.surface, color: shop.theme.ink }}
     >
-      <PreviewBanner shop={shop} onNavigate={onNavigate} />
+      <PreviewBanner shop={shop} lang={lang} onNavigate={onNavigate} />
 
       {/* Atmospheric Twilight Hero */}
       <header className="relative overflow-hidden bg-[#0D2C34] text-white">
         <div className="relative h-[420px] w-full sm:h-[480px]">
           <img
             src={shop.heroImage}
-            alt={shop.name}
+            alt={displayName}
             className="h-full w-full object-cover object-center"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0D2C34] via-[#0D2C34]/45 to-black/25" />
@@ -137,13 +195,15 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
           <div className="absolute right-0 bottom-0 left-0 mx-auto max-w-5xl px-5 pb-8">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-[#D95D39] px-3 py-1 text-xs font-bold text-white shadow-sm">
               <Sparkles className="h-3.5 w-3.5" />
-              เริ่มต้นเพียง {formatThb(lowestRate)} / คืน
+              {isEn
+                ? `Direct Rate From ${formatMoney(lowestRate, currency)} / ${unitLabel}`
+                : `เริ่มต้นเพียง ${formatMoney(lowestRate, currency)} / ${unitLabel}`}
             </div>
             <h1 className="font-serif-th mt-3 text-3xl leading-tight font-bold sm:text-5xl">
-              {lang === 'en' && shop.nameEn ? shop.nameEn : shop.name}
+              {displayName}
             </h1>
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-teal-50/90 sm:text-base">
-              {lang === 'en' && shop.taglineEn ? shop.taglineEn : shop.tagline}
+              {isEn && shop.taglineEn ? shop.taglineEn : shop.tagline}
             </p>
 
             <div className="mt-5 flex flex-wrap gap-3">
@@ -151,7 +211,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                 href="#price-estimator"
                 className="inline-flex items-center gap-2 rounded-2xl bg-[#D95D39] px-6 py-3 text-sm font-bold text-white shadow-lg transition hover:bg-[#c34f2d]"
               >
-                คำนวณราคา & เช็กวันว่างทันที
+                {isEn ? 'Calculate Price & Check Availability' : 'คำนวณราคา & เช็กวันว่างทันที'}
               </a>
               {shop.phone && (
                 <a
@@ -159,7 +219,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                   className="inline-flex items-center gap-2 rounded-2xl border border-white/30 bg-white/10 px-5 py-3 text-sm font-semibold text-white backdrop-blur-md transition hover:bg-white/20"
                 >
                   <Phone className="h-4 w-4" />
-                  โทร {shop.phone}
+                  {isEn ? `Call ${shop.phone}` : `โทร ${shop.phone}`}
                 </a>
               )}
             </div>
@@ -191,10 +251,10 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
           <div className="space-y-4 lg:col-span-7">
             <div>
               <p className="text-xs font-bold tracking-[0.16em] text-[#D95D39] uppercase">
-                Transparent Packages
+                Transparent Direct Packages
               </p>
               <h2 className="font-serif-th mt-1 text-2xl font-bold text-[#0D2C34]">
-                เลือกแพ็กเกจที่เหมาะกับทริปของคุณ
+                {isEn ? 'Choose Your Package (0% OTA Markup)' : 'เลือกแพ็กเกจที่เหมาะกับทริปของคุณ'}
               </h2>
             </div>
 
@@ -217,22 +277,24 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                     <div>
                       <div className="flex items-center gap-2">
                         <h3 className="font-serif-th text-lg font-bold text-[#0D2C34]">
-                          {lang === 'en' && pkg.nameEn ? pkg.nameEn : pkg.name}
+                          {isEn && pkg.nameEn ? pkg.nameEn : pkg.name}
                         </h3>
                         {pkg.recommended && (
                           <span className="rounded-full bg-[#FDECE6] px-2.5 py-0.5 text-[10px] font-bold text-[#D95D39]">
-                            แนะนำ
+                            {isEn ? 'Popular' : 'แนะนำ'}
                           </span>
                         )}
                       </div>
                       <p className="mt-0.5 text-xs text-[#4A656B]">{pkg.subtitle}</p>
                     </div>
                     <div className="text-right">
-                      <p className="text-[11px] text-[#4A656B]">จ.–พฤ. / ศ.–อา.</p>
+                      <p className="text-[11px] text-[#4A656B]">
+                        {isEn ? 'Weekday / Peak' : 'จ.–พฤ. / ศ.–อา.'}
+                      </p>
                       <p className="font-display text-lg font-bold text-[#0D2C34]">
-                        {formatThb(pkg.priceWeekday)}{' '}
+                        {formatMoney(pkg.priceWeekday, currency)}{' '}
                         <span className="text-sm font-medium text-[#D95D39]">
-                          / {formatThb(pkg.priceWeekend)}
+                          / {formatMoney(pkg.priceWeekend, currency)}
                         </span>
                       </p>
                     </div>
@@ -254,7 +316,9 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
             <div className="rounded-3xl border border-[#DCE6E6] bg-white p-5">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
-                  <h3 className="font-serif-th text-base font-bold text-[#0D2C34]">ที่ตั้งและเวลาเช็กอิน</h3>
+                  <h3 className="font-serif-th text-base font-bold text-[#0D2C34]">
+                    {isEn ? 'Location & Hours' : 'ที่ตั้งและเวลาเช็กอิน'}
+                  </h3>
                   <p className="mt-1 text-xs text-[#4A656B]">{shop.address}</p>
                   <p className="mt-0.5 text-xs text-[#4A656B]">{shop.openHours}</p>
                 </div>
@@ -266,7 +330,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                     className="inline-flex items-center gap-1.5 rounded-xl bg-[#E4EFEF] px-3.5 py-2 text-xs font-bold text-[#0D2C34] hover:bg-[#d4e7e7]"
                   >
                     <MapPin className="h-3.5 w-3.5" />
-                    เปิดแผนที่ Google Maps
+                    {isEn ? 'Open Google Maps' : 'เปิดแผนที่ Google Maps'}
                   </a>
                 )}
               </div>
@@ -274,7 +338,9 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
 
             {shop.faqs && shop.faqs.length > 0 && (
               <div className="space-y-2">
-                <h3 className="font-serif-th text-lg font-bold text-[#0D2C34]">คำถามที่พบบ่อย</h3>
+                <h3 className="font-serif-th text-lg font-bold text-[#0D2C34]">
+                  {isEn ? 'Frequently Asked Questions' : 'คำถามที่พบบ่อย'}
+                </h3>
                 {shop.faqs.map((faq, idx) => {
                   const open = openFaqIdx === idx;
                   return (
@@ -311,7 +377,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                 Instant Price Calculator
               </p>
               <h3 className="font-serif-th mt-1 text-xl font-bold text-[#0D2C34]">
-                คำนวณค่าที่พัก & เช็กวันว่าง
+                {isEn ? 'Instant Quote & Direct Booking' : 'คำนวณค่าที่พัก & เช็กวันว่าง'}
               </h3>
 
               <div className="mt-4 space-y-4">
@@ -326,7 +392,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                         : 'text-[#4A656B] hover:text-[#0D2C34]'
                     }`}
                   >
-                    วันธรรมดา (จ.–พฤ.)
+                    {isEn ? 'Weekday (Mon–Thu)' : 'วันธรรมดา (จ.–พฤ.)'}
                   </button>
                   <button
                     type="button"
@@ -337,16 +403,16 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                         : 'text-[#4A656B] hover:text-[#0D2C34]'
                     }`}
                   >
-                    ศุกร์–อาทิตย์ / หยุด
+                    {isEn ? 'Weekend / Peak' : 'ศุกร์–อาทิตย์ / หยุด'}
                   </button>
                 </div>
 
-                {/* Nights & Guests */}
+                {/* Units & Guests */}
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-2xl border border-[#DCE6E6] p-3">
                     <label className="flex items-center gap-1 text-[11px] font-semibold text-[#4A656B]">
                       <Calendar className="h-3.5 w-3.5 text-[#D95D39]" />
-                      จำนวนคืน
+                      {isEn ? `Number of ${unitPluralEn}` : `จำนวน${unitLabel}`}
                     </label>
                     <div className="mt-2 flex items-center justify-between">
                       <button
@@ -356,10 +422,12 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                       >
                         -
                       </button>
-                      <span className="font-display text-base font-bold">{nights} คืน</span>
+                      <span className="font-display text-base font-bold">
+                        {nights} {isEn ? (nights > 1 ? unitPluralEn : unitLabel) : unitLabel}
+                      </span>
                       <button
                         type="button"
-                        onClick={() => setNights((n) => Math.min(7, n + 1))}
+                        onClick={() => setNights((n) => Math.min(14, n + 1))}
                         className="flex h-7 w-7 items-center justify-center rounded-full bg-[#0D2C34] font-bold text-white"
                       >
                         +
@@ -370,20 +438,22 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                   <div className="rounded-2xl border border-[#DCE6E6] p-3">
                     <label className="flex items-center gap-1 text-[11px] font-semibold text-[#4A656B]">
                       <Users className="h-3.5 w-3.5 text-[#D95D39]" />
-                      จำนวนผู้เข้าพัก
+                      {isEn ? 'Guests' : 'จำนวนผู้เข้าพัก'}
                     </label>
                     <div className="mt-2 flex items-center justify-between">
                       <button
                         type="button"
-                        onClick={() => setGuests((g) => Math.max(2, g - 1))}
+                        onClick={() => setGuests((g) => Math.max(1, g - 1))}
                         className="flex h-7 w-7 items-center justify-center rounded-full bg-[#F0F4F4] font-bold text-[#0D2C34]"
                       >
                         -
                       </button>
-                      <span className="font-display text-base font-bold">{guests} ท่าน</span>
+                      <span className="font-display text-base font-bold">
+                        {guests} {isEn ? 'pax' : 'ท่าน'}
+                      </span>
                       <button
                         type="button"
-                        onClick={() => setGuests((g) => Math.min(20, g + 1))}
+                        onClick={() => setGuests((g) => Math.min(30, g + 1))}
                         className="flex h-7 w-7 items-center justify-center rounded-full bg-[#0D2C34] font-bold text-white"
                       >
                         +
@@ -394,7 +464,7 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
 
                 <div>
                   <label className="mb-1 block text-xs font-semibold text-[#0D2C34]">
-                    วันที่ต้องการเช็กอิน (ไม่บังคับ)
+                    {isEn ? 'Preferred Date (optional)' : 'วันที่ต้องการเช็กอิน (ไม่บังคับ)'}
                   </label>
                   <input
                     type="date"
@@ -409,14 +479,14 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                     type="text"
                     value={customerName}
                     onChange={(e) => setCustomerName(e.target.value)}
-                    placeholder="ชื่อติดต่อ"
+                    placeholder={isEn ? 'Your Name' : 'ชื่อติดต่อ'}
                     className="rounded-xl border border-[#DCE6E6] px-3 py-2 text-xs focus:border-[#0D2C34] focus:outline-none"
                   />
                   <input
                     type="tel"
                     value={customerPhone}
                     onChange={(e) => setCustomerPhone(e.target.value)}
-                    placeholder="เบอร์โทร"
+                    placeholder={isEn ? 'WhatsApp / Phone' : 'เบอร์โทร'}
                     className="rounded-xl border border-[#DCE6E6] px-3 py-2 text-xs focus:border-[#0D2C34] focus:outline-none"
                   />
                 </div>
@@ -425,39 +495,69 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                 <div className="rounded-2xl bg-[#0D2C34] p-4 text-white">
                   <div className="flex justify-between text-xs text-teal-100/80">
                     <span>
-                      ค่าบ้าน ({nights} คืน × {formatThb(pricing.baseRate)})
+                      {isEn
+                        ? `Base (${nights} × ${formatMoney(pricing.baseRate, currency)})`
+                        : `ค่าแพ็กเกจ (${nights} ${unitLabel} × ${formatMoney(pricing.baseRate, currency)})`}
                     </span>
-                    <span className="font-display">{formatThb(pricing.baseRate * nights)}</span>
+                    <span className="font-display">
+                      {formatMoney(pricing.baseRate * nights, currency)}
+                    </span>
                   </div>
                   {pricing.extraGuests > 0 && (
                     <div className="mt-1 flex justify-between text-xs text-teal-100/80">
-                      <span>เสริม {pricing.extraGuests} ท่าน</span>
+                      <span>
+                        {isEn
+                          ? `Extra ${pricing.extraGuests} guest(s)`
+                          : `เสริม ${pricing.extraGuests} ท่าน`}
+                      </span>
                       <span className="font-display">
-                        {formatThb(pricing.extraCostPerNight * nights)}
+                        {formatMoney(pricing.extraCostPerNight * nights, currency)}
                       </span>
                     </div>
                   )}
                   <div className="mt-3 flex items-baseline justify-between border-t border-white/15 pt-3">
-                    <span className="text-xs font-semibold">ยอดรวมประมาณการ</span>
+                    <span className="text-xs font-semibold">
+                      {isEn ? 'Estimated Total' : 'ยอดรวมประมาณการ'}
+                    </span>
                     <span className="font-display text-2xl font-bold text-amber-300">
-                      {formatThb(pricing.totalThb)}
+                      {formatMoney(pricing.totalThb, currency)}
                     </span>
                   </div>
                   <div className="mt-1 flex justify-between text-[11px] text-teal-200">
-                    <span>มัดจำล็อกวัน ({activePkg.depositPercent}%)</span>
-                    <span className="font-display font-bold">{formatThb(pricing.depositThb)}</span>
+                    <span>
+                      {isEn
+                        ? `Deposit to lock date (${activePkg.depositPercent}%)`
+                        : `มัดจำล็อกวัน (${activePkg.depositPercent}%)`}
+                    </span>
+                    <span className="font-display font-bold">
+                      {formatMoney(pricing.depositThb, currency)}
+                    </span>
                   </div>
                 </div>
 
-                <a
-                  href={lineUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3.5 text-sm font-bold text-white transition hover:bg-[#05b34c]"
-                >
-                  ส่งสรุปเช็กวันว่างทาง LINE ทันที
-                  <ExternalLink className="h-4 w-4" />
-                </a>
+                {showWhatsApp && (
+                  <a
+                    href={whatsAppUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-4 py-3.5 text-sm font-bold text-white transition hover:bg-[#1ebe5d]"
+                  >
+                    <MessageCircle className="h-4 w-4" />
+                    {isEn ? 'Send Quote via WhatsApp' : 'ส่งสรุปเช็กวันว่างทาง WhatsApp'}
+                  </a>
+                )}
+
+                {showLine && (
+                  <a
+                    href={lineUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3.5 text-sm font-bold text-white transition hover:bg-[#05b34c]"
+                  >
+                    {isEn ? 'Send Quote via LINE' : 'ส่งสรุปเช็กวันว่างทาง LINE ทันที'}
+                    <ExternalLink className="h-4 w-4" />
+                  </a>
+                )}
 
                 <div className="grid grid-cols-2 gap-2">
                   <button
@@ -465,19 +565,37 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
                     onClick={handleCopy}
                     className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#DCE6E6] py-2.5 text-xs font-semibold text-[#0D2C34] hover:bg-[#F6F4EE]"
                   >
-                    {copied ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
-                    {copied ? 'คัดลอกแล้ว' : 'คัดลอกสรุป'}
+                    {copied ? (
+                      <Check className="h-3.5 w-3.5 text-emerald-600" />
+                    ) : (
+                      <Copy className="h-3.5 w-3.5" />
+                    )}
+                    {copied
+                      ? isEn
+                        ? 'Copied'
+                        : 'คัดลอกแล้ว'
+                      : isEn
+                        ? 'Copy Quote'
+                        : 'คัดลอกสรุป'}
                   </button>
-                  {shop.promptPayTarget && (
+                  {showPromptPay ? (
                     <button
                       type="button"
                       onClick={() => setQrOpen(true)}
                       className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#D95D39] py-2.5 text-xs font-semibold text-white hover:bg-[#c34f2d]"
                     >
                       <QrCode className="h-3.5 w-3.5" />
-                      ดู QR มัดจำ
+                      {isEn ? 'PromptPay QR' : 'ดู QR มัดจำ'}
                     </button>
-                  )}
+                  ) : emailUrl ? (
+                    <a
+                      href={emailUrl}
+                      className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-[#D95D39] py-2.5 text-xs font-semibold text-white hover:bg-[#c34f2d]"
+                    >
+                      <Mail className="h-3.5 w-3.5" />
+                      {isEn ? 'Email Inquiry' : 'ส่งอีเมล'}
+                    </a>
+                  ) : null}
                 </div>
               </div>
             </div>
@@ -485,15 +603,19 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
         </div>
       </main>
 
-      {shop.promptPayTarget && (
+      {showPromptPay && shop.promptPayTarget && (
         <PromptPayModal
           open={qrOpen}
           onClose={() => setQrOpen(false)}
           target={shop.promptPayTarget}
           accountName={shop.promptPayAccountName}
           amount={pricing.depositThb}
-          title={`สแกนโอนมัดจำ ${activePkg.depositPercent}%`}
-          lineOrderUrl={lineUrl}
+          title={
+            isEn
+              ? `Scan PromptPay Deposit (${activePkg.depositPercent}%)`
+              : `สแกนโอนมัดจำ ${activePkg.depositPercent}%`
+          }
+          lineOrderUrl={showWhatsApp ? whatsAppUrl : lineUrl}
           onCopyOrderText={handleCopy}
           copiedOrder={copied}
           isPreviewDemo={shop.isPreviewDemo}

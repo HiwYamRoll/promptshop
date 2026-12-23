@@ -1,0 +1,68 @@
+{
+  "slug": "smile-organic-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Smile Organic Farm Cooking School",
+  "nameEn": "Smile Organic Farm Cooking School Chiang Mai",
+  "tagline": "Hands-on organic farm-to-table Thai cooking classes in Chiang Mai — pick fresh herbs, visit the local market & cook 6 authentic dishes.",
+  "categoryLabel": "Organic Cooking School • Chiang Mai",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Organic Farm (Free pickup from Chiang Mai Old City & Nimman hotels)",
+  "district": "Chiang Mai • Thailand",
+  "openHours": "Morning 08:30–14:30 • Evening 15:30–20:30",
+  "contactEmail": "smileorganicfarm@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Smile Organic Farm (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "Morning Full Day (08:30)",
+    "Morning Half Day (08:30)",
+    "Evening Class (15:30)"
+  ],
+  "highlights": [
+    "0% OTA Commission Direct Rate",
+    "100% Vegan / Gluten-Free Friendly",
+    "Free Chiang Mai Hotel Pickup"
+  ],
+  "items": [
+    {
+      "id": "soc-1",
+      "category": "Cooking Classes",
+      "name": "Half-Day Organic Farm Cooking Class (5 Dishes)",
+      "price": 1000,
+      "durationMinutes": 270,
+      "description": "Local market tour + organic garden walk + cook 5 Thai dishes (Pad Thai, Curry Paste, Soup, Stir-fry & Mango Sticky Rice).",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "soc-2",
+      "category": "Cooking Classes",
+      "name": "Full-Day Farm-to-Wok Experience (6 Dishes)",
+      "price": 1300,
+      "durationMinutes": 360,
+      "description": "Relaxed full-day farm immersion with 6 dishes, homemade curry paste from scratch, recipe book & round-trip hotel transfer.",
+      "badge": "Top Rated",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "soc-3",
+      "category": "Private Groups",
+      "name": "Private Family / Group Cooking Class (Up to 4 Guests)",
+      "price": 5200,
+      "durationMinutes": 300,
+      "description": "Dedicated chef instructor, custom menu selection, and private hotel pickup van.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

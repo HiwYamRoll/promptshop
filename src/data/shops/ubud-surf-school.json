@@ -1,0 +1,66 @@
+{
+  "slug": "ubud-surf-school",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "session",
+  "name": "Ubud Surf School Bali",
+  "nameEn": "Ubud Surf School — Daily Bali Surf Trips",
+  "tagline": "Private & beginner surf lessons with free return transport from Ubud to Bali best ocean breaks — instant WhatsApp booking.",
+  "categoryLabel": "Surf School • Ubud Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ubud pickup to Canggu / Seminyak / Sanur breaks, Bali, Indonesia",
+  "district": "Ubud • Bali",
+  "openHours": "Daily 06:30 – 19:00",
+  "phone": "+62 813 399 32867",
+  "whatsappNumber": "+6281339932867",
+  "contactEmail": "ubudsurfschool@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Free Ubud Hotel Pickup & Drop-off",
+    "Board, Rash Guard & Surf Photos",
+    "0% Agency Commission Direct Rate",
+    "1-Tap WhatsApp Confirmation"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "uss-1",
+      "name": "Beginner Surf Lesson + Ubud Transport (2 Hours)",
+      "subtitle": "Per surfer — 1-on-2 certified Bali surf coach",
+      "priceWeekday": 49,
+      "priceWeekend": 49,
+      "maxGuests": 1,
+      "extraGuestFee": 49,
+      "depositPercent": 25,
+      "highlights": [
+        "Includes surfboard, rash guard, reef boots & zinc",
+        "Free round-trip AC car from your Ubud villa",
+        "Guaranteed standing up on your first session"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "uss-3",
+      "name": "3-Day Surf Progression Package",
+      "subtitle": "Build wave reading, turning & paddling confidence",
+      "priceWeekday": 135,
+      "priceWeekend": 135,
+      "maxGuests": 1,
+      "extraGuestFee": 135,
+      "depositPercent": 25,
+      "highlights": [
+        "3 ocean sessions matched to best daily tide",
+        "Video/photo feedback after sessions",
+        "Ubud transfers included every day"
+      ],
+      "recommended": false
+    }
+  ]
+}

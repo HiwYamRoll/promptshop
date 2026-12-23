@@ -1,0 +1,63 @@
+{
+  "slug": "river-coffee-sg",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "River Coffee & Bakes",
+  "nameEn": "River Coffee & Bakes — Springside Singapore",
+  "tagline": "Cozy neighborhood specialty coffee roasts & homemade bakes in Springside — mobile QR menu & WhatsApp pickup pre-orders.",
+  "categoryLabel": "Coffee & Bakes • Singapore",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Springside, Singapore",
+  "district": "Springside • Singapore",
+  "openHours": "Tue–Sun 08:00 – 17:30",
+  "phone": "+65 8856 2920",
+  "whatsappNumber": "+6588562920",
+  "contactEmail": "riverthecafe@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "WhatsApp Pickup Pre-Orders",
+    "Update Sold-Out Bakes via Google Sheet",
+    "Print-Ready Tabletop QR Standee"
+  ],
+  "items": [
+    {
+      "id": "rc-1",
+      "category": "Espresso Bar",
+      "name": "Flat White / Iced Latte",
+      "price": 6,
+      "description": "Smooth balanced espresso with nutty chocolate notes.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "rc-2",
+      "category": "Homemade Bakes",
+      "name": "Burnt Basque Cheesecake Slice",
+      "price": 9,
+      "description": "Creamy caramelized crust baked fresh in small batches.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "House Favorite",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "rc-3",
+      "category": "Whole Cake Box",
+      "name": "Assorted Pastry Box (6 pcs)",
+      "price": 32,
+      "description": "Pre-order via WhatsApp for weekend family gatherings or office meetings.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "furrest-pets-sg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Furrest Pets Grooming SG",
+  "nameEn": "Furrest Pets — Balestier Grooming Studio",
+  "tagline": "Gentle, stress-free dog & cat grooming, ozone spa baths & breed styling on Balestier Road — book your pet slot fast on WhatsApp.",
+  "categoryLabel": "Pet Grooming Studio • Singapore",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Balestier Road, Singapore",
+  "district": "Balestier • Singapore",
+  "openHours": "Tue–Sun 10:00 – 19:00",
+  "phone": "+65 9691 3165",
+  "whatsappNumber": "+6596913165",
+  "contactEmail": "furrestpets@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:00 Morning Drop-off",
+    "12:30 Midday Slot",
+    "15:00 Afternoon Slot"
+  ],
+  "highlights": [
+    "Cage-Free Low-Stress Grooming",
+    "Clear Size & Coat Rate Card",
+    "Instant WhatsApp Slot Booking"
+  ],
+  "items": [
+    {
+      "id": "fp-1",
+      "category": "Full Grooming",
+      "name": "Small Breed Full Grooming (< 5 kg)",
+      "price": 78,
+      "durationMinutes": 120,
+      "description": "Organic bath, fluff dry, ear cleaning, nail trim, sanitary trim & custom scissor styling.",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "fp-2",
+      "category": "Spa Add-On",
+      "name": "Microbubble Ozone Hydro-Spa Bath",
+      "price": 45,
+      "durationMinutes": 45,
+      "description": "Deep cleans sensitive skin, reduces shedding & leaves coat cloud-soft.",
+      "badge": "Skin Care",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "fp-3",
+      "category": "Full Grooming",
+      "name": "Medium Breed Full Grooming (5–12 kg)",
+      "price": 98,
+      "durationMinutes": 150,
+      "description": "Complete bath, de-shedding treatment & breed-standard cut.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

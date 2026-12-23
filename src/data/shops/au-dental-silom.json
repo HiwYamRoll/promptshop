@@ -1,0 +1,77 @@
+{
+  "slug": "au-dental-silom",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "คลินิกทันตกรรมเอยู สีลม (AU Dental)",
+  "nameEn": "AU Dental Clinic Silom Bangkok",
+  "tagline": "คลินิกทันตกรรมใจกลางสีลม-บางรัก • ขูดหินปูน จัดฟัน รากเทียม 2 ภาษา จองคิวเข้า LINE ใน 30 วิ",
+  "taglineEn": "Modern Dental Clinic in Silom Bangkok — Scaling, Braces, Implants & Whitening",
+  "categoryLabel": "Dental Clinic • Silom",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "ถนนสีลม เขตบางรัก กรุงเทพฯ (ใกล้ BTS ศาลาแดง / ช่องนนทรี)",
+  "district": "สีลม • บางรัก • กรุงเทพฯ",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "contactEmail": "audentalclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "AU Dental Silom (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:00 – 14:30",
+    "15:00 – 16:30",
+    "17:30 – 19:30"
+  ],
+  "highlights": [
+    "รองรับคนทำงานสีลม & Expat 2 ภาษา",
+    "ราคาโปร่งใส ใช้สิทธิประกันสังคมได้",
+    "จองคิวนอกเวลาทำงานสะดวกผ่านมือถือ"
+  ],
+  "items": [
+    {
+      "id": "au-1",
+      "category": "ทันตกรรมทั่วไป",
+      "categoryEn": "General Dentistry",
+      "name": "ขูดหินปูน + ขัดฟัน + ตรวจสุขภาพช่องปาก",
+      "nameEn": "Scaling, Polishing & Oral Checkup",
+      "price": 900,
+      "durationMinutes": 45,
+      "description": "ใช้สิทธิประกันสังคม 900 บาท/ปี ไม่ต้องสำรองจ่าย",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "au-2",
+      "category": "ทันตกรรมความงาม",
+      "categoryEn": "Cosmetic Dentistry",
+      "name": "ฟอกสีฟันขาว Zoom / Cool Light ในคลินิก",
+      "nameEn": "In-Office Teeth Whitening",
+      "price": 4900,
+      "originalPrice": 6900,
+      "durationMinutes": 60,
+      "description": "ปรับเฉดสีฟันให้ขาวสว่างขึ้นทันทีใน 1 ชั่วโมง พร้อมเจลลดเสียวฟัน",
+      "badge": "โปรโมชัน",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "au-3",
+      "category": "จัดฟัน & รากเทียม",
+      "categoryEn": "Ortho & Implants",
+      "name": "ปรึกษาจัดฟันใส / รากฟันเทียม + วางแผนรักษา",
+      "nameEn": "Clear Aligner / Dental Implant Consultation",
+      "price": 500,
+      "durationMinutes": 45,
+      "description": "วางแผนการรักษาโดยทันตแพทย์เฉพาะทาง พร้อมแจ้งแผนผ่อนชำระชัดเจน",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

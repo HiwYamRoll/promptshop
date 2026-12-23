@@ -1,0 +1,81 @@
+{
+  "slug": "tg-engineer-solar",
+  "template": "sale-page",
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "ระบบ",
+  "unitLabelEn": "system",
+  "name": "TG Engineer โซล่าเซลล์ & EV Charger",
+  "nameEn": "TG Engineer Solar Rooftop & EV Charger",
+  "tagline": "รับติดตั้งโซล่าเซลล์บ้าน-โรงงาน และ EV Charger โดยทีมวิศวกรมืออาชีพ • คำนวณงบและขอประเมินฟรี",
+  "taglineEn": "Turnkey Solar Rooftop & EV Charger Installation by Licensed Engineers",
+  "categoryLabel": "Solar Rooftop & EV Engineering",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "ให้บริการทั่วกรุงเทพฯ ปริมณฑล และจังหวัดใกล้เคียง",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "ติดต่อทีมวิศวกรได้ทุกวัน 08:30 – 18:30 น.",
+  "lineOaId": "tg_solar",
+  "contactEmail": "tgengineering88888@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "TG Engineer Solar (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#0F2922",
+    "accent": "#D97706",
+    "surface": "#F7FAF8",
+    "ink": "#0F2922"
+  },
+  "highlights": [
+    "ทีมวิศวกรไฟฟ้าดูแลครบ ขออนุญาตการไฟฟ้าให้ฟรี",
+    "แผง Tier 1 + Inverter รับประกันศูนย์ไทย",
+    "เหมาะใช้เป็นหน้า Sale Page ยิงแอด Facebook/Google",
+    "ลูกค้ากดเลือกขนาด kW แล้วส่งสเปกเข้า LINE ทันที"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "tg-5kw",
+      "name": "Solar Rooftop 5 kW (บ้านพักอาศัย)",
+      "nameEn": "5 kW Residential Solar System",
+      "subtitle": "ประหยัดค่าไฟเฉลี่ย 2,500–3,200 บ./เดือน",
+      "priceWeekday": 129000,
+      "priceWeekend": 129000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "แผง Tier-1 Mono Half-Cell รับประกันไฟ 25 ปี",
+        "Inverter พร้อมแอปดูยอดผลิตไฟเรียลไทม์",
+        "ฟรีดำเนินการขออนุญาตขนานไฟการไฟฟ้า (MEA/PEA)"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "tg-10kw",
+      "name": "Solar Rooftop 10 kW (3 เฟส บ้านใหญ่/ออฟฟิศ)",
+      "nameEn": "10 kW 3-Phase Solar System",
+      "subtitle": "ประหยัดค่าไฟเฉลี่ย 5,000–6,500 บ./เดือน คืนทุนใน 3.5–4 ปี",
+      "priceWeekday": 235000,
+      "priceWeekend": 235000,
+      "maxGuests": 1,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "รองรับไฟบ้าน 3 เฟสและชาร์จรถไฟฟ้า EV ช่วงกลางวัน",
+        "ฟรีสำรวจหน้างานและออกแบบ 3D Layout",
+        "รับประกันงานติดตั้ง 5 ปีเต็ม"
+      ],
+      "recommended": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "สำรวจหน้างานและประเมินความคุ้มค่ามีค่าใช้จ่ายไหม?",
+      "a": "ประเมินเบื้องต้นจากบิลค่าไฟฟรีครับ ส่งรายละเอียดเข้า LINE เพื่อให้ทีมวิศวกรคำนวณจุดคุ้มทุนได้ทันที"
+    },
+    {
+      "q": "ติดตั้งใช้เวลากี่วัน?",
+      "a": "สำหรับขนาดบ้านพักอาศัย 5–10 kW ทีมงานติดตั้งเสร็จพร้อมใช้งานภายใน 1–2 วันครับ"
+    }
+  ]
+}

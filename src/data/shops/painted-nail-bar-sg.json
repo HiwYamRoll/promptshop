@@ -1,0 +1,69 @@
+{
+  "slug": "painted-nail-bar-sg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Painted Nail Bar Singapore",
+  "nameEn": "Painted Nail Bar — River Valley SG",
+  "tagline": "Boutique gel manicure, Japanese nail art & luxury spa pedicure in River Valley — pick your service & slot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Boutique Nail Salon • Singapore",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "River Valley, Singapore",
+  "district": "River Valley • Singapore",
+  "openHours": "Daily 10:30 – 20:30",
+  "phone": "+65 8749 9420",
+  "whatsappNumber": "+6587499420",
+  "contactEmail": "paintednailbar.sg@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "11:00 – 12:30",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "18:00 – 19:30"
+  ],
+  "highlights": [
+    "Transparent SGD Treatment Menu",
+    "30-Sec WhatsApp Slot Booking",
+    "No Monthly Fresha/Mindbody Fees"
+  ],
+  "items": [
+    {
+      "id": "pnb-1",
+      "category": "Manicure",
+      "name": "Classic Gel Manicure (Japanese/Korean Gel)",
+      "price": 48,
+      "durationMinutes": 60,
+      "description": "Detailed cuticle care, shaping, and long-lasting glossy Japanese gel polish.",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pnb-2",
+      "category": "Nail Art",
+      "name": "Bespoke Soft-Gel Art Set (Ombré / Cat-Eye / Chrome)",
+      "price": 78,
+      "durationMinutes": 90,
+      "description": "Tailored modern minimalist or floral nail art crafted by senior technicians.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pnb-3",
+      "category": "Pedicure",
+      "name": "Luxury Spa Gel Pedicure + Callus Care",
+      "price": 68,
+      "durationMinutes": 75,
+      "description": "Relaxing soak, exfoliating scrub, heel smoothing & gel color finish.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

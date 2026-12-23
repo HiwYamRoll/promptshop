@@ -1,0 +1,79 @@
+{
+  "slug": "healthme-clinic-cnx",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "Health Me Clinic เชียงใหม่",
+  "nameEn": "Health Me Skin & Laser Clinic Chiang Mai",
+  "tagline": "คลินิกผิวพรรณ โบท็อกซ์ ฟิลเลอร์ ร้อยไหม และเลเซอร์ • จองโปรโมชันเข้า LINE ทันที",
+  "taglineEn": "Skin Rejuvenation, Botox, Filler & Laser Clinic in Chiang Mai",
+  "categoryLabel": "Skin & Beauty Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "อำเภอเมือง จังหวัดเชียงใหม่",
+  "district": "เมืองเชียงใหม่",
+  "openHours": "เปิดบริการทุกวัน 11:00 – 20:00 น.",
+  "lineUrl": "https://lin.ee/2lkPi8t",
+  "contactEmail": "Healthmegroup@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Health Me Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "11:00 – 12:30",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "17:30 – 19:30"
+  ],
+  "highlights": [
+    "โชว์โปรโบท็อกซ์/ฟิลเลอร์/เลเซอร์ชัดเจน",
+    "กดเลือกโปรแล้วส่งจองคิวเข้า LINE ทันที",
+    "แก้ราคาโปรเองได้ผ่าน Google Sheets"
+  ],
+  "items": [
+    {
+      "id": "hm-1",
+      "category": "ปรับรูปหน้า",
+      "categoryEn": "Contouring",
+      "name": "โปรแกรมโบท็อกซ์ลดกราม + ลิฟต์กรอบหน้า",
+      "nameEn": "Jawline Slimming & Lifting Program",
+      "price": 3590,
+      "originalPrice": 4900,
+      "durationMinutes": 30,
+      "description": "ประเมินโดสโดยแพทย์ แกะกล่องให้ตรวจสอบต่อหน้าทุกเคส",
+      "badge": "ขายดี",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hm-2",
+      "category": "ฟิลเลอร์",
+      "categoryEn": "Filler",
+      "name": "ฟิลเลอร์เติมเต็มร่องแก้ม / ใต้ตา / ปาก (1 cc)",
+      "nameEn": "Hyaluronic Dermal Filler (1 cc)",
+      "price": 7900,
+      "originalPrice": 9900,
+      "durationMinutes": 45,
+      "description": "ปรับมิติใบหน้าให้ดูละมุนอ่อนเยาว์เป็นธรรมชาติ",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hm-3",
+      "category": "เลเซอร์ผิว",
+      "categoryEn": "Laser",
+      "name": "เลเซอร์หน้าใสลดรอยสิว + มาส์กทองคำ",
+      "nameEn": "Brightening Laser + Gold Mask",
+      "price": 1490,
+      "durationMinutes": 45,
+      "description": "ลดรอยแดงรอยดำ กระตุ้นคอลลาเจนผิวหน้า",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

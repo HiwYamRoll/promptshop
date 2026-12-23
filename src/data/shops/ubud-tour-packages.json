@@ -1,0 +1,66 @@
+{
+  "slug": "ubud-tour-packages",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "day",
+  "name": "Ubud Tour Packages Bali",
+  "nameEn": "Ubud Tour Packages — Private Drivers & Custom Day Trips",
+  "tagline": "Private air-conditioned Bali tours with English-speaking local drivers — Tegalalang Rice Terrace, Waterfalls, Uluwatu & Nusa Penida.",
+  "categoryLabel": "Private Bali Tours • Ubud",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ubud, Gianyar, Bali, Indonesia (Island-wide hotel pickup)",
+  "district": "Ubud • Bali",
+  "openHours": "Daily 06:00 – 22:00",
+  "phone": "+62 881 0379 22120",
+  "whatsappNumber": "+62881037922120",
+  "contactEmail": "ubudtourpackages@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "0% Broker Markup Direct Driver Rate",
+    "Fuel, Parking & AC Car Included",
+    "Instant WhatsApp Custom Itinerary",
+    "Pay on Arrival or Deposit"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "utp-full",
+      "name": "Private Full-Day Bali Car & Driver (10 Hours)",
+      "subtitle": "Up to 4 guests per car (+$10 per extra guest in minivan)",
+      "priceWeekday": 55,
+      "priceWeekend": 55,
+      "maxGuests": 4,
+      "extraGuestFee": 10,
+      "depositPercent": 20,
+      "highlights": [
+        "100% custom itinerary: Waterfalls, Temples, Rice Terraces & Coffee",
+        "Friendly English-speaking licensed driver",
+        "Fuel, bottled water & hotel pickup included"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "utp-allin",
+      "name": "Best of Ubud All-Inclusive Tour (Per Group of 2)",
+      "subtitle": "Includes tickets for Monkey Forest, Tegalalang, Tirta Empul & Waterfall",
+      "priceWeekday": 95,
+      "priceWeekend": 95,
+      "maxGuests": 2,
+      "extraGuestFee": 35,
+      "depositPercent": 20,
+      "highlights": [
+        "All entrance tickets + scenic lunch spot arranged",
+        "Private photographer-friendly driver",
+        "Zero hidden fees"
+      ],
+      "recommended": false
+    }
+  ]
+}

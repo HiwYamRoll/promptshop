@@ -1,0 +1,79 @@
+{
+  "slug": "sevenplus-clinic",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "Seven Plus Clinic ผิวหนัง-ผม-ความงาม",
+  "nameEn": "Seven Plus Aesthetic & Hair Clinic",
+  "tagline": "คลินิกผิวพรรณ เลเซอร์ ดูแลเส้นผมและปรับรูปหน้า • ดูโปรและจองคิวเข้า LINE ทันที",
+  "taglineEn": "Skin, Laser & Hair Aesthetic Clinic in Bangkok",
+  "categoryLabel": "Skin & Aesthetic Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "กรุงเทพมหานคร (สามารถปรับระบุสาขาและลิงก์แผนที่ได้ทันที)",
+  "district": "กรุงเทพมหานคร",
+  "openHours": "เปิดบริการทุกวัน 11:00 – 20:00 น.",
+  "lineOaId": "@sevenplusclinic",
+  "contactEmail": "sevenplusclinic@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Seven Plus Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "11:00 – 12:30",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "18:00 – 19:30"
+  ],
+  "highlights": [
+    "โชว์โปรโมชันชัดเจน ปิดการขายไว",
+    "แก้ราคาโปรเองผ่าน Google Sheet",
+    "จองคิวพร้อม QR มัดจำคิวในหน้าเดียว"
+  ],
+  "items": [
+    {
+      "id": "sp-1",
+      "category": "ผิวหน้า & เลเซอร์",
+      "categoryEn": "Laser & Skin",
+      "name": "Pico Bright Laser ลดฝ้า กระ รอยสิว หน้าใส",
+      "nameEn": "Pico Brightening Laser",
+      "price": 2990,
+      "originalPrice": 4500,
+      "durationMinutes": 45,
+      "description": "ปรับสีผิวสม่ำเสมอ กระชับรูขุมขน พร้อมมาส์กปลอบประโลมผิวหลังทำ",
+      "badge": "ฮิตสุด",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sp-2",
+      "category": "ปรับรูปหน้า",
+      "categoryEn": "Lifting",
+      "name": "โปรแกรมยกกระชับกรอบหน้า Ultraformer / HIFU",
+      "nameEn": "Facial Lifting HIFU Program",
+      "price": 5900,
+      "originalPrice": 8900,
+      "durationMinutes": 60,
+      "description": "เก็บกรอบหน้า ลดเหนียง ไม่ต้องพักฟื้น เห็นความกระชับทันที",
+      "badge": "คุ้มสุด",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sp-3",
+      "category": "ดูแลเส้นผม",
+      "categoryEn": "Hair Care",
+      "name": "โปรแกรมกระตุ้นรากผม Meso Hair",
+      "nameEn": "Meso Hair Nourishment",
+      "price": 2500,
+      "durationMinutes": 30,
+      "description": "เติมวิตามินบำรุงรากผมโดยตรง ลดปัญหาผมบางและขาดร่วง",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

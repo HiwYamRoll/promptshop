@@ -1,0 +1,69 @@
+{
+  "slug": "phuket-dive-provider",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "trip",
+  "unitLabelTh": "ทริป",
+  "name": "Phuket Dive Provider",
+  "nameEn": "Phuket Dive Provider — Rawai & Chalong",
+  "tagline": "PADI Dive Center in Rawai & Chalong — Phi Phi, Racha Noi, King Cruiser Wreck & Similan liveaboard bookings directly on WhatsApp.",
+  "categoryLabel": "PADI Dive Center • Rawai",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Rawai / Chalong Pier Area, Phuket, Thailand",
+  "district": "Rawai • Chalong • Phuket",
+  "openHours": "Daily 08:00 – 19:30",
+  "phone": "+66 61 912 1415",
+  "whatsappNumber": "+66619121415",
+  "contactEmail": "phuket.dive.provider@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Phuket Dive Provider (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Direct Booking — Save vs OTA Apps",
+    "Instant Trip Cost & Group Calculator",
+    "1-Tap WhatsApp Confirmation",
+    "Supports PromptPay QR Deposits"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pdp-pp",
+      "name": "Phi Phi Islands & Shark Point (3 Dives)",
+      "subtitle": "Bida Nok, Bida Nai & Shark Point — leopard sharks & vibrant reefs",
+      "priceWeekday": 4400,
+      "priceWeekend": 4400,
+      "maxGuests": 1,
+      "extraGuestFee": 4400,
+      "depositPercent": 30,
+      "highlights": [
+        "3 guided dives on spacious dive boat",
+        "Breakfast, hot Thai lunch & soft drinks included",
+        "Small groups matched by experience level"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pdp-racha",
+      "name": "Racha Yai & Racha Noi (3 Dives)",
+      "subtitle": "Crystal-clear visibility & gentle currents ideal for all levels",
+      "priceWeekday": 4200,
+      "priceWeekend": 4200,
+      "maxGuests": 1,
+      "extraGuestFee": 4200,
+      "depositPercent": 30,
+      "highlights": [
+        "3 ocean dives with PADI Pro guide",
+        "Equipment rental add-on available",
+        "Direct Chalong Pier departure"
+      ],
+      "recommended": false
+    }
+  ]
+}

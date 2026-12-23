@@ -1,0 +1,66 @@
+{
+  "slug": "ubud-jungle-adventures",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Ubud Jungle Adventures",
+  "nameEn": "Ubud Jungle Adventures — ATV, Rafting & Mt. Batur",
+  "tagline": "Private ATV quad biking, Ayung River rafting & Mount Batur sunrise jeep tours in Bali — calculate group price & book direct on WhatsApp.",
+  "categoryLabel": "Adventure Tours • Ubud Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ubud, Bali, Indonesia",
+  "district": "Ubud • Bali",
+  "openHours": "Daily 05:00 – 21:00",
+  "phone": "+62 887 3119 863",
+  "whatsappNumber": "+628873119863",
+  "contactEmail": "ubudjungleadventure@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Direct Local Operator Pricing",
+    "Private Hotel Transfers Included",
+    "Instant Group Cost Estimator",
+    "Book Fast on WhatsApp"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "uja-combo",
+      "name": "Ubud Jungle ATV + Ayung River Rafting Combo",
+      "subtitle": "Full adventure day with lunch, showers & private hotel pickup",
+      "priceWeekday": 69,
+      "priceWeekend": 69,
+      "maxGuests": 1,
+      "extraGuestFee": 69,
+      "depositPercent": 20,
+      "highlights": [
+        "90-min jungle, cave & waterfall ATV ride",
+        "2-hour scenic Ayung River rafting + buffet lunch",
+        "Safety gear, towels & lockers included"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "uja-batur",
+      "name": "Mount Batur Sunrise 4WD Jeep & Hot Spring",
+      "subtitle": "No hiking needed — reach the volcanic sunrise viewpoint by 4x4 Jeep",
+      "priceWeekday": 65,
+      "priceWeekend": 65,
+      "maxGuests": 1,
+      "extraGuestFee": 65,
+      "depositPercent": 20,
+      "highlights": [
+        "Private 4WD sunrise jeep + breakfast on lava fields",
+        "Natural volcanic hot springs soak included",
+        "Round-trip Ubud/Canggu hotel transfer"
+      ],
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "slug": "phuket-diving-club",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "day",
+  "unitLabelTh": "วัน",
+  "name": "Phuket Diving Club",
+  "nameEn": "Phuket Diving Club — Karon Beach",
+  "tagline": "Small-group PADI scuba diving day trips & courses to Racha, Phi Phi & Shark Point — direct WhatsApp booking, 0% OTA markup.",
+  "categoryLabel": "PADI Scuba Diving • Phuket",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Karon Beach, Phuket, Thailand (Free hotel transfers from Kata, Karon & Patong)",
+  "district": "Karon Beach • Phuket",
+  "openHours": "Daily 07:30 – 20:00 (Boat departs Chalong Pier 08:15)",
+  "phone": "+66 82 945 6391",
+  "whatsappNumber": "+66829456391",
+  "contactEmail": "phuketdivingclub@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Phuket Diving Club (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Prices",
+    "Instant WhatsApp Booking & Quote",
+    "Instant Thai PromptPay QR Deposit",
+    "Edit Trip Prices via Google Sheets"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pdc-fun",
+      "name": "Racha Yai & Coral Island — 2 Fun Dives",
+      "subtitle": "Full-day dive boat with breakfast, hot lunch, fruits & PADI Divemaster",
+      "priceWeekday": 3600,
+      "priceWeekend": 3600,
+      "maxGuests": 1,
+      "extraGuestFee": 3600,
+      "depositPercent": 30,
+      "highlights": [
+        "Max 4 divers per PADI guide",
+        "Free transfer from Kata / Karon / Patong",
+        "Tanks, weights, breakfast & buffet lunch included"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pdc-dsd",
+      "name": "Discover Scuba Diving (Beginners — 2 Dives)",
+      "subtitle": "No license needed! Shallow bay briefing + 2 guided coral reef dives",
+      "priceWeekday": 4200,
+      "priceWeekend": 4200,
+      "maxGuests": 1,
+      "extraGuestFee": 4200,
+      "depositPercent": 30,
+      "highlights": [
+        "1-on-2 PADI Instructor ratio",
+        "Full scuba equipment included",
+        "Underwater photo option available"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "pdc-ow",
+      "name": "PADI Open Water Diver Course (3 Days)",
+      "subtitle": "Worldwide lifetime scuba certification up to 18 meters",
+      "priceWeekday": 14900,
+      "priceWeekend": 14900,
+      "maxGuests": 1,
+      "extraGuestFee": 14900,
+      "depositPercent": 30,
+      "highlights": [
+        "Pool training + 4 ocean dives at Racha Islands",
+        "PADI eLearning & certification fee included",
+        "Small group personal coaching"
+      ],
+      "recommended": false
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Are hotel pickups and gear included?",
+      "a": "Yes! Complimentary air-con minivan pickup from Kata, Karon, Patong & Chalong is included on all dive trips."
+    },
+    {
+      "q": "How do I lock my seat?",
+      "a": "Tap Send Quote via WhatsApp to confirm boat availability — you can lock your spot directly via PromptPay or pay at the shop."
+    }
+  ]
+}

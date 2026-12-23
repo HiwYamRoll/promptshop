@@ -1,0 +1,81 @@
+{
+  "slug": "melbourne-coffee-roasting",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "AUD",
+  "name": "Melbourne Coffee Roasting Co.",
+  "nameEn": "Melbourne Coffee Roasting Co. — Specialty Roaster",
+  "tagline": "Small-batch Melbourne specialty beans roasted fresh to order — instant wholesale & retail mobile catalog with zero monthly Shopify fees.",
+  "categoryLabel": "Specialty Coffee Roaster • Melbourne",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Melbourne, Victoria, Australia",
+  "district": "Melbourne • VIC Australia",
+  "openHours": "Mon–Sat 07:00 – 16:00",
+  "contactEmail": "melbournecoffeeroastingco@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Roasted Fresh Weekly in Melbourne",
+    "0% Monthly Storefront Fees",
+    "Manage Bean Stock via Google Sheets"
+  ],
+  "items": [
+    {
+      "id": "mcr-1",
+      "category": "Espresso Blends",
+      "name": "Signature Melbourne House Blend (1 kg)",
+      "price": 48,
+      "description": "Rich milk-chocolate body, toasted almond & velvety crema built for flat whites and lattes.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "Grind",
+          "required": true,
+          "choices": [
+            {
+              "label": "Whole Beans",
+              "priceDelta": 0
+            },
+            {
+              "label": "Espresso",
+              "priceDelta": 0
+            },
+            {
+              "label": "Plunger / Filter",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mcr-2",
+      "category": "Single Origin",
+      "name": "Colombia Huila Washed (250g)",
+      "price": 21,
+      "description": "Red apple, caramel sweetness & clean citrus finish for filter or black espresso.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Fresh Crop",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mcr-3",
+      "category": "Wholesale Sample",
+      "name": "Café Wholesale Tasting Pack (3 × 250g)",
+      "price": 45,
+      "description": "Sample our 3 flagship blends for your Melbourne café or office espresso bar.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

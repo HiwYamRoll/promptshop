@@ -1,0 +1,60 @@
+{
+  "slug": "blue-owl-cafe-sg",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "SGD",
+  "name": "Blue Owl Café Singapore",
+  "nameEn": "Blue Owl Café — Yew Tee",
+  "tagline": "Warm neighborhood café serving all-day brunch, specialty coffee & handcrafted desserts — scan to order with zero app fees.",
+  "categoryLabel": "Neighborhood Café • Singapore",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Yew Tee, Singapore",
+  "district": "Yew Tee • Singapore",
+  "openHours": "Daily 09:00 – 21:00",
+  "contactEmail": "blueowlcafe.sg@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Instant Mobile QR Menu",
+    "Zero Monthly Subscription Fees",
+    "Edit Seasonal Menu via Phone"
+  ],
+  "items": [
+    {
+      "id": "bo-1",
+      "category": "All-Day Brunch",
+      "name": "Truffle Scrambled Eggs on Sourdough",
+      "price": 16,
+      "description": "Creamy free-range eggs, shaved truffle oil & buttered country sourdough.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Chef Pick",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bo-2",
+      "category": "Coffee",
+      "name": "Signature Dirty Espresso",
+      "price": 7,
+      "description": "Rich double shot pulled directly over chilled creamy milk.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bo-3",
+      "category": "Waffles & Desserts",
+      "name": "Crispy Buttermilk Waffle + Gelato",
+      "price": 13,
+      "description": "Served warm with handcrafted single scoop gelato and maple drizzle.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

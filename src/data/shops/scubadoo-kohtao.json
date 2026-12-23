@@ -1,0 +1,69 @@
+{
+  "slug": "scubadoo-kohtao",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "course",
+  "unitLabelTh": "คอร์ส",
+  "name": "Scubadoo Koh Tao",
+  "nameEn": "Scubadoo Diving Koh Tao",
+  "tagline": "Boutique scuba diving school on Koh Tao — Open Water, Advanced & Fun Dives at Sail Rock and Chumphon Pinnacle.",
+  "categoryLabel": "Boutique Dive School • Koh Tao",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Tao, Surat Thani, Thailand",
+  "district": "Koh Tao • Gulf of Thailand",
+  "openHours": "Daily 07:30 – 19:00",
+  "phone": "+66 96 694 0171",
+  "whatsappNumber": "+66966940171",
+  "contactEmail": "scubadoo.kohtao@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Scubadoo Koh Tao (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Small-Group Personal Instruction",
+    "Direct WhatsApp Course Booking",
+    "Transparent THB Course Packages",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sdk-ow",
+      "name": "Open Water Diver Course (3–4 Days)",
+      "subtitle": "Includes 4 ocean dives, full rental equipment & digital certification",
+      "priceWeekday": 11000,
+      "priceWeekend": 11000,
+      "maxGuests": 1,
+      "extraGuestFee": 11000,
+      "depositPercent": 25,
+      "highlights": [
+        "Max 4 students per instructor",
+        "All dive gear & boat fees included",
+        "Flexible start dates every week"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sdk-fun",
+      "name": "2-Dive Fun Dive Package",
+      "subtitle": "Explore Chumphon Pinnacle, Southwest Pinnacle or HTMS Sattakut Wreck",
+      "priceWeekday": 2000,
+      "priceWeekend": 2000,
+      "maxGuests": 1,
+      "extraGuestFee": 2000,
+      "depositPercent": 30,
+      "highlights": [
+        "Full gear + dive computer included",
+        "Morning or afternoon boat departures",
+        "Discounted multi-dive packs available"
+      ],
+      "recommended": false
+    }
+  ]
+}
