@@ -1,0 +1,72 @@
+{
+  "slug": "crystal-bay-beachclub-samui",
+  "template": "cafe-menu",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "booking",
+  "name": "Crystal Bay Beach Club Samui",
+  "nameEn": "Crystal Bay Beach Club Samui",
+  "tagline": "Smart QR Food/Cocktail Menu & Direct Daybed Booking on Silver Beach",
+  "taglineEn": "Smart QR Food/Cocktail Menu & Direct Daybed Booking on Silver Beach",
+  "categoryLabel": "Beach Club & Dining",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Silver Beach, Koh Samui",
+  "district": "Silver Beach, Koh Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "yc@crystalbaysamui.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Crystal Bay Beach Club Samui (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "crystal-bay-beachclub-samui-m-1",
+      "category": "Beach Menu",
+      "categoryEn": "Beach Menu",
+      "name": "Beachfront Daybed Minimum Spend",
+      "nameEn": "Beachfront Daybed Minimum Spend",
+      "description": "Direct reservation on Silver Beach",
+      "descriptionEn": "Direct reservation on Silver Beach",
+      "price": 1500,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "crystal-bay-beachclub-samui-m-2",
+      "category": "Beach Menu",
+      "categoryEn": "Beach Menu",
+      "name": "Seafood Platter for Two",
+      "nameEn": "Seafood Platter for Two",
+      "description": "Fresh Samui grilled catch & dips",
+      "descriptionEn": "Fresh Samui grilled catch & dips",
+      "price": 1290,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "crystal-bay-beachclub-samui-m-3",
+      "category": "Beach Menu",
+      "categoryEn": "Beach Menu",
+      "name": "Sunset Craft Cocktail",
+      "nameEn": "Sunset Craft Cocktail",
+      "description": "Tropical signature bar pour",
+      "descriptionEn": "Tropical signature bar pour",
+      "price": 320,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

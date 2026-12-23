@@ -1,0 +1,70 @@
+{
+  "slug": "khaolak-dive-resort",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "package",
+  "name": "Khaolak Dive Resort",
+  "nameEn": "Khaolak Dive Resort",
+  "tagline": "Similan & Surin Diving + Beachfront Stay — 0% OTA Commission",
+  "taglineEn": "Similan & Surin Diving + Beachfront Stay — 0% OTA Commission",
+  "categoryLabel": "Similan Dive Resort",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Khao Lak, Phang Nga",
+  "district": "Khao Lak, Phang Nga",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66819781882",
+  "contactEmail": "khaolakdiveresort@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Khaolak Dive Resort (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "khaolak-dive-resort-p-1",
+      "name": "Similan Islands 2-Dive Day Trip",
+      "nameEn": "Similan Islands 2-Dive Day Trip",
+      "subtitle": "Fast boat, gear, lunch & marine guide",
+      "priceWeekday": 4900,
+      "priceWeekend": 5200,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Fast boat, gear, lunch & marine guide",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "khaolak-dive-resort-p-2",
+      "name": "3-Night Dive & Stay Package",
+      "nameEn": "3-Night Dive & Stay Package",
+      "subtitle": "Beachfront room + 2 days diving",
+      "priceWeekday": 15900,
+      "priceWeekend": 17900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Beachfront room + 2 days diving",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

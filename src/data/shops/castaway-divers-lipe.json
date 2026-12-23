@@ -1,0 +1,69 @@
+{
+  "slug": "castaway-divers-lipe",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "package",
+  "name": "Castaway Divers & Resort Lipe",
+  "nameEn": "Castaway Divers & Resort Lipe",
+  "tagline": "Eco-Boutique Bungalows + Tarutao Diving — 0% Agoda/Viator Commission",
+  "taglineEn": "Eco-Boutique Bungalows + Tarutao Diving — 0% Agoda/Viator Commission",
+  "categoryLabel": "Koh Lipe Dive Bungalows",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Lipe, Satun",
+  "district": "Koh Lipe, Satun",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "lipe-divers@castaway-resorts.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Castaway Divers & Resort Lipe (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "castaway-divers-lipe-p-1",
+      "name": "2-Dive Tarutao Fun Dive Trip",
+      "nameEn": "2-Dive Tarutao Fun Dive Trip",
+      "subtitle": "Small groups + full scuba gear",
+      "priceWeekday": 3200,
+      "priceWeekend": 3400,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Small groups + full scuba gear",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "castaway-divers-lipe-p-2",
+      "name": "Beachfront Bungalow + Dive Bundle",
+      "nameEn": "Beachfront Bungalow + Dive Bundle",
+      "subtitle": "Direct island escape rate",
+      "priceWeekday": 7500,
+      "priceWeekend": 8900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct island escape rate",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "monkey-dive-khaolak",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "diver",
+  "name": "Monkey Dive Thailand Khao Lak",
+  "nameEn": "Monkey Dive Thailand Khao Lak",
+  "tagline": "PADI/SSI Courses & Similan Liveaboards — Direct WhatsApp Booking",
+  "taglineEn": "PADI/SSI Courses & Similan Liveaboards — Direct WhatsApp Booking",
+  "categoryLabel": "Similan Liveaboards & Courses",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Khao Lak, Phang Nga",
+  "district": "Khao Lak, Phang Nga",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66878033011",
+  "contactEmail": "monkeydivethailand@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Monkey Dive Thailand Khao Lak (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "monkey-dive-khaolak-p-1",
+      "name": "Similan / Richelieu Rock Day Trip",
+      "nameEn": "Similan / Richelieu Rock Day Trip",
+      "subtitle": "Full equipment, breakfast & lunch",
+      "priceWeekday": 5200,
+      "priceWeekend": 5500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full equipment, breakfast & lunch",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "monkey-dive-khaolak-p-2",
+      "name": "3D2N Similan Liveaboard Deposit",
+      "nameEn": "3D2N Similan Liveaboard Deposit",
+      "subtitle": "Direct rate saves 15–20% agency markup",
+      "priceWeekday": 7900,
+      "priceWeekend": 8500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct rate saves 15–20% agency markup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

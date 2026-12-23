@@ -1,0 +1,71 @@
+{
+  "slug": "hertitude-medical-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "booking",
+  "name": "Medical Wellness by Hertitude",
+  "nameEn": "Medical Wellness by Hertitude",
+  "tagline": "Facial Procedures, IV Drips & Anti-Aging — Book via WhatsApp in 30 Sec",
+  "taglineEn": "Facial Procedures, IV Drips & Anti-Aging — Book via WhatsApp in 30 Sec",
+  "categoryLabel": "Anti-Aging & IV Wellness",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Pathum Wan, Bangkok",
+  "district": "Pathum Wan, Bangkok",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66661544856",
+  "contactEmail": "hertitudemedicalwellness@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Medical Wellness by Hertitude (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "hertitude-medical-bkk-s-1",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Signature Glow IV Drip",
+      "nameEn": "Signature Glow IV Drip",
+      "description": "Doctor-formulated vitamin hydration",
+      "descriptionEn": "Doctor-formulated vitamin hydration",
+      "price": 2900,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "hertitude-medical-bkk-s-2",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Facial Rejuvenation Consult",
+      "nameEn": "Facial Rejuvenation Consult",
+      "description": "Bespoke anti-aging plan",
+      "descriptionEn": "Bespoke anti-aging plan",
+      "price": 1200,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#D6457C",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

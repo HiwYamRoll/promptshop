@@ -1,0 +1,70 @@
+{
+  "slug": "peace-clinic-pattaya",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "booking",
+  "name": "Peace Aesthetic Clinic Pattaya",
+  "nameEn": "Peace Aesthetic Clinic Pattaya",
+  "tagline": "Bilingual Aesthetic Treatment Menu & Direct Appointment Booking",
+  "taglineEn": "Bilingual Aesthetic Treatment Menu & Direct Appointment Booking",
+  "categoryLabel": "Pattaya Botox & Skin Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Pattaya, Chonburi",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "peaceaestheticclinic@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Peace Aesthetic Clinic Pattaya (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "peace-clinic-pattaya-s-1",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Botox Wrinkle Refresh (50U)",
+      "nameEn": "Botox Wrinkle Refresh (50U)",
+      "description": "Performed by licensed aesthetic doctor",
+      "descriptionEn": "Performed by licensed aesthetic doctor",
+      "price": 5900,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "peace-clinic-pattaya-s-2",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Hydra-Glow Skin Booster",
+      "nameEn": "Hydra-Glow Skin Booster",
+      "description": "Deep dermal hydration treatment",
+      "descriptionEn": "Deep dermal hydration treatment",
+      "price": 4500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#D6457C",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

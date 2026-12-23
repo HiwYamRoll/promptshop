@@ -1,0 +1,69 @@
+{
+  "slug": "anda-resort-lipe",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "night",
+  "name": "Anda Resort Koh Lipe",
+  "nameEn": "Anda Resort Koh Lipe",
+  "tagline": "Peaceful Sunrise Beach Stays & Snorkel Tours — Instant Direct Quote",
+  "taglineEn": "Peaceful Sunrise Beach Stays & Snorkel Tours — Instant Direct Quote",
+  "categoryLabel": "Sunrise Beach Bungalows",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Sunrise Beach, Koh Lipe",
+  "district": "Sunrise Beach, Koh Lipe",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "andaresorts@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Anda Resort Koh Lipe (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "anda-resort-lipe-p-1",
+      "name": "Sea View Bungalow (Sunrise Beach)",
+      "nameEn": "Sea View Bungalow (Sunrise Beach)",
+      "subtitle": "Direct booking skips OTA fees",
+      "priceWeekday": 4500,
+      "priceWeekend": 5900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct booking skips OTA fees",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "anda-resort-lipe-p-2",
+      "name": "Private Longtail Snorkeling Charter",
+      "nameEn": "Private Longtail Snorkeling Charter",
+      "subtitle": "Inner & outer reef highlights",
+      "priceWeekday": 2800,
+      "priceWeekend": 3200,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Inner & outer reef highlights",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "bb-divers-kohchang",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "diver",
+  "name": "BB Divers Koh Chang",
+  "nameEn": "BB Divers Koh Chang",
+  "tagline": "HTMS Chang Wreck & Reef Dives from Bang Bao Pier — Book Direct",
+  "taglineEn": "HTMS Chang Wreck & Reef Dives from Bang Bao Pier — Book Direct",
+  "categoryLabel": "Koh Chang Scuba Center",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Bang Bao Pier, Koh Chang",
+  "district": "Bang Bao Pier, Koh Chang",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66968415951",
+  "contactEmail": "info@bbdivers.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "BB Divers Koh Chang (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "bb-divers-kohchang-p-1",
+      "name": "2-Dive Fun Dive Trip (HTMS Chang)",
+      "nameEn": "2-Dive Fun Dive Trip (HTMS Chang)",
+      "subtitle": "Dedicated dive boat + lunch + gear",
+      "priceWeekday": 3500,
+      "priceWeekend": 3500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Dedicated dive boat + lunch + gear",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "bb-divers-kohchang-p-2",
+      "name": "Try Scuba / Discover Diving Day",
+      "nameEn": "Try Scuba / Discover Diving Day",
+      "subtitle": "Beginner friendly 1-on-1 instructor",
+      "priceWeekday": 3900,
+      "priceWeekend": 3900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Beginner friendly 1-on-1 instructor",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

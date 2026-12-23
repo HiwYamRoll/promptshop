@@ -1,0 +1,70 @@
+{
+  "slug": "samed-villa-resort",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "night",
+  "name": "Samed Villa Resort",
+  "nameEn": "Samed Villa Resort",
+  "tagline": "Ao Phai Beachfront Resort — Direct Best Rate + PromptPay Deposit",
+  "taglineEn": "Ao Phai Beachfront Resort — Direct Best Rate + PromptPay Deposit",
+  "categoryLabel": "Koh Samet Boutique Resort",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Ao Phai Beach, Koh Samet",
+  "district": "Ao Phai Beach, Koh Samet",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66817615578",
+  "contactEmail": "info@samedvilla.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Samed Villa Resort (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "samed-villa-resort-p-1",
+      "name": "Deluxe Garden Room",
+      "nameEn": "Deluxe Garden Room",
+      "subtitle": "Direct rate + breakfast buffet",
+      "priceWeekday": 3900,
+      "priceWeekend": 5200,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct rate + breakfast buffet",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "samed-villa-resort-p-2",
+      "name": "Beachfront Family Suite",
+      "nameEn": "Beachfront Family Suite",
+      "subtitle": "Steps from Ao Phai white sand",
+      "priceWeekday": 7500,
+      "priceWeekend": 9500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Steps from Ao Phai white sand",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

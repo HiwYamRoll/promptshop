@@ -1,0 +1,70 @@
+{
+  "slug": "me-diving-khaolak",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "diver",
+  "name": "ME Diving Khao Lak",
+  "nameEn": "ME Diving Khao Lak",
+  "tagline": "Small-Group Similan & Surin Diving from Tap Lamu — Book Direct",
+  "taglineEn": "Small-Group Similan & Surin Diving from Tap Lamu — Book Direct",
+  "categoryLabel": "Khao Lak Scuba Trips",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Tap Lamu Pier, Khao Lak",
+  "district": "Tap Lamu Pier, Khao Lak",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66986628623",
+  "contactEmail": "contact@medivingkhaolak.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "ME Diving Khao Lak (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "me-diving-khaolak-p-1",
+      "name": "Full-Day Similan 2-Dive Trip",
+      "nameEn": "Full-Day Similan 2-Dive Trip",
+      "subtitle": "English/German instructors + gear",
+      "priceWeekday": 4800,
+      "priceWeekend": 5100,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "English/German instructors + gear",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "me-diving-khaolak-p-2",
+      "name": "Open Water Diver Course (3 Days)",
+      "nameEn": "Open Water Diver Course (3 Days)",
+      "subtitle": "Certification, materials & boat dives",
+      "priceWeekday": 14900,
+      "priceWeekend": 15900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Certification, materials & boat dives",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "vsquare-clinic-thonglor",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "booking",
+  "name": "V Square Clinic",
+  "nameEn": "V Square Clinic",
+  "tagline": "Transparent Injectable Menu & Instant Slot Booking — Zero Monthly Fees",
+  "taglineEn": "Transparent Injectable Menu & Instant Slot Booking — Zero Monthly Fees",
+  "categoryLabel": "Botox, Filler & Contouring",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Thonglor & Bangkok Branches",
+  "district": "Thonglor & Bangkok Branches",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "vsquarecallcenter@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "V Square Clinic (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "vsquare-clinic-thonglor-s-1",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Doctor Facial Design Consult",
+      "nameEn": "Doctor Facial Design Consult",
+      "description": "Complimentary aesthetic assessment",
+      "descriptionEn": "Complimentary aesthetic assessment",
+      "price": 500,
+      "durationMinutes": 30,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "vsquare-clinic-thonglor-s-2",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Premium Dermal Filler (1cc)",
+      "nameEn": "Premium Dermal Filler (1cc)",
+      "description": "Authentic FDA-registered filler",
+      "descriptionEn": "Authentic FDA-registered filler",
+      "price": 11900,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#D6457C",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

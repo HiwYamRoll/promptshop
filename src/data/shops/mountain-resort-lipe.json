@@ -1,0 +1,69 @@
+{
+  "slug": "mountain-resort-lipe",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "night",
+  "name": "Mountain Resort Koh Lipe",
+  "nameEn": "Mountain Resort Koh Lipe",
+  "tagline": "Panoramic Cliffside & Beachfront Villas — Best Direct Rate Guarantee",
+  "taglineEn": "Panoramic Cliffside & Beachfront Villas — Best Direct Rate Guarantee",
+  "categoryLabel": "Koh Lipe Beach Resort",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Sunset View, Koh Lipe",
+  "district": "Sunset View, Koh Lipe",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "rsvn@mountainresortlipe.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Mountain Resort Koh Lipe (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mountain-resort-lipe-p-1",
+      "name": "Deluxe Garden / Sea View Villa",
+      "nameEn": "Deluxe Garden / Sea View Villa",
+      "subtitle": "Direct rate + breakfast for 2",
+      "priceWeekday": 5200,
+      "priceWeekend": 6900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct rate + breakfast for 2",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mountain-resort-lipe-p-2",
+      "name": "Beachfront Pool Villa",
+      "nameEn": "Beachfront Pool Villa",
+      "subtitle": "Steps to Andaman turquoise sand",
+      "priceWeekday": 11900,
+      "priceWeekend": 14500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Steps to Andaman turquoise sand",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

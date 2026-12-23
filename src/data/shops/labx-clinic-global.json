@@ -1,0 +1,70 @@
+{
+  "slug": "labx-clinic-global",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "booking",
+  "name": "L.A.B. X Clinic",
+  "nameEn": "L.A.B. X Clinic",
+  "tagline": "International Patient Laser & Aesthetics Menu — Instant Booking",
+  "taglineEn": "International Patient Laser & Aesthetics Menu — Instant Booking",
+  "categoryLabel": "Skin Lasers, Botox & Fillers",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Bangkok & Thailand Branches",
+  "district": "Bangkok & Thailand Branches",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "Labx.global@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "L.A.B. X Clinic (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [
+    {
+      "id": "labx-clinic-global-s-1",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Laser Skin Brightening Session",
+      "nameEn": "Laser Skin Brightening Session",
+      "description": "Gentle radiance protocol",
+      "descriptionEn": "Gentle radiance protocol",
+      "price": 3900,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "labx-clinic-global-s-2",
+      "category": "Treatments",
+      "categoryEn": "Treatments",
+      "name": "Thread Lift / Lifting Consult",
+      "nameEn": "Thread Lift / Lifting Consult",
+      "description": "Non-surgical contour specialist",
+      "descriptionEn": "Non-surgical contour specialist",
+      "price": 1000,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#D6457C",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

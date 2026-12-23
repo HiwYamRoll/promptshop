@@ -1,0 +1,70 @@
+{
+  "slug": "kohchang-divers",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "diver",
+  "name": "Koh Chang Divers",
+  "nameEn": "Koh Chang Divers",
+  "tagline": "Mu Ko Chang Scuba Courses & Trips — Instant WhatsApp Booking",
+  "taglineEn": "Mu Ko Chang Scuba Courses & Trips — Instant WhatsApp Booking",
+  "categoryLabel": "Wreck & Reef Diving",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Chang, Trat",
+  "district": "Koh Chang, Trat",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66955053875",
+  "contactEmail": "dive@kohchangdivers.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Koh Chang Divers (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "kohchang-divers-p-1",
+      "name": "2-Dive Wreck & Coral Trip",
+      "nameEn": "2-Dive Wreck & Coral Trip",
+      "subtitle": "Equipment, fruit, coffee & lunch",
+      "priceWeekday": 3400,
+      "priceWeekend": 3600,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Equipment, fruit, coffee & lunch",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "kohchang-divers-p-2",
+      "name": "PADI Open Water Course (3 Days)",
+      "nameEn": "PADI Open Water Course (3 Days)",
+      "subtitle": "Complete certification package",
+      "priceWeekday": 13900,
+      "priceWeekend": 14900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Complete certification package",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

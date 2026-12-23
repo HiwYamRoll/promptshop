@@ -1,0 +1,69 @@
+{
+  "slug": "ananya-lipe-resort",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "night",
+  "name": "Ananya Lipe Resort",
+  "nameEn": "Ananya Lipe Resort",
+  "tagline": "Direct Pool Access Suites & Private Speedboat Packages on Koh Lipe",
+  "taglineEn": "Direct Pool Access Suites & Private Speedboat Packages on Koh Lipe",
+  "categoryLabel": "Luxury Beachfront Resort",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Pattaya Beach, Koh Lipe",
+  "district": "Pattaya Beach, Koh Lipe",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "rsvn@ananyalipe.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Ananya Lipe Resort (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & LINE Orders",
+    "Thai PromptPay QR Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ananya-lipe-resort-p-1",
+      "name": "Pool Access Luxury Room",
+      "nameEn": "Pool Access Luxury Room",
+      "subtitle": "Includes breakfast + welcome drink",
+      "priceWeekday": 6900,
+      "priceWeekend": 8900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Includes breakfast + welcome drink",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "ananya-lipe-resort-p-2",
+      "name": "3D2N Paradise Escape + Transfers",
+      "nameEn": "3D2N Paradise Escape + Transfers",
+      "subtitle": "Direct booking VIP perks",
+      "priceWeekday": 18900,
+      "priceWeekend": 22900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct booking VIP perks",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}
