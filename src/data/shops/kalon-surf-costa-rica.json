@@ -1,0 +1,67 @@
+{
+  "slug": "kalon-surf-costa-rica",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "week",
+  "name": "Kalon Surf Luxury Resort",
+  "nameEn": "Kalon Surf Luxury Resort",
+  "tagline": "All-Inclusive Boutique Surf Coaching & Gourmet Estate in Costa Rica",
+  "taglineEn": "All-Inclusive Boutique Surf Coaching & Gourmet Estate in Costa Rica",
+  "categoryLabel": "Luxury Surf & Wellness",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Alturas, Dominical, Puntarenas, Costa Rica",
+  "district": "Dominical, Costa Rica",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "13057864498",
+  "contactEmail": "Hello@KalonSurf.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "kalon-surf-costa-rica-pkg-1",
+      "name": "7-Night All-Inclusive Surf & Wellness Week",
+      "nameEn": "7-Night All-Inclusive Surf & Wellness Week",
+      "subtitle": "Video-analyzed surf coaching, gourmet chef, massage & transfers",
+      "priceWeekday": 3290,
+      "priceWeekend": 3590,
+      "maxGuests": 2,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Video-analyzed surf coaching, gourmet chef, massage & transfers",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "kalon-surf-costa-rica-pkg-2",
+      "name": "Private Ocean-View Villa Group Buyout",
+      "nameEn": "Private Ocean-View Villa Group Buyout",
+      "subtitle": "Exclusive boutique mansion for 8-12 guests",
+      "priceWeekday": 14500,
+      "priceWeekend": 16500,
+      "maxGuests": 10,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Exclusive boutique mansion for 8-12 guests",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

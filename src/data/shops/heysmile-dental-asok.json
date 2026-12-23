@@ -1,0 +1,81 @@
+{
+  "slug": "heysmile-dental-asok",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "HeySmile Dental Clinic Asok",
+  "nameEn": "HeySmile Dental Clinic Asok",
+  "tagline": "Modern Cosmetic & General Dentistry in Asok — Book Online in 30 Seconds",
+  "taglineEn": "Modern Cosmetic & General Dentistry in Asok — Book Online in 30 Seconds",
+  "categoryLabel": "Asok Cosmetic Dentistry",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Asok Sukhumvit, Bangkok, Thailand",
+  "district": "Asok, Sukhumvit, Bangkok",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "contactEmail": "heysmiledental@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "HeySmile Dental Clinic Asok (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "heysmile-dental-asok-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "AirFlow Deep Clean & Exam",
+      "nameEn": "AirFlow Deep Clean & Exam",
+      "description": "Removes coffee & wine stains painlessly",
+      "descriptionEn": "Removes coffee & wine stains painlessly",
+      "price": 1600,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "heysmile-dental-asok-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Zoom Whitening Express",
+      "nameEn": "Zoom Whitening Express",
+      "description": "45-minute whitening for busy travelers",
+      "descriptionEn": "45-minute whitening for busy travelers",
+      "price": 8500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "heysmile-dental-asok-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Composite Bonding / Veneers",
+      "nameEn": "Composite Bonding / Veneers",
+      "description": "Natural smile makeover consultation",
+      "descriptionEn": "Natural smile makeover consultation",
+      "price": 1200,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

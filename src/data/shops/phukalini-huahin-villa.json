@@ -1,0 +1,87 @@
+{
+  "slug": "phukalini-huahin-villa",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Phukalini Luxury Pool Villa & Onsen",
+  "nameEn": "Phukalini Luxury Pool Villa & Onsen",
+  "tagline": "Direct Villa & Private Onsen Booking — 0% Agoda/Airbnb Markup",
+  "taglineEn": "Direct Villa & Private Onsen Booking — 0% Agoda/Airbnb Markup",
+  "categoryLabel": "Luxury Pool Villa & Onsen",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Hua Hin Soi 112, Prachuap Khiri Khan, Thailand",
+  "district": "Hua Hin, Prachuap Khiri Khan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "095-481-2222",
+  "whatsappNumber": "66954812222",
+  "contactEmail": "info@phukalinihuahin.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Phukalini Luxury Pool Villa & Onsen (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "phukalini-huahin-villa-pkg-1",
+      "name": "2BR Private Onsen Pool Villa",
+      "nameEn": "2BR Private Onsen Pool Villa",
+      "subtitle": "Private mineral onsen + saltwater pool (up to 4 guests)",
+      "priceWeekday": 8900,
+      "priceWeekend": 11900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private mineral onsen + saltwater pool (up to 4 guests)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "phukalini-huahin-villa-pkg-2",
+      "name": "3BR Grand Pool Villa & Garden",
+      "nameEn": "3BR Grand Pool Villa & Garden",
+      "subtitle": "Floating breakfast + BBQ terrace (up to 8 guests)",
+      "priceWeekday": 13900,
+      "priceWeekend": 17500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Floating breakfast + BBQ terrace (up to 8 guests)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "phukalini-huahin-villa-pkg-3",
+      "name": "Honeymoon 2-Night Onsen Retreat",
+      "nameEn": "Honeymoon 2-Night Onsen Retreat",
+      "subtitle": "Direct VIP perks + airport transfer credit",
+      "priceWeekday": 16500,
+      "priceWeekend": 21000,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct VIP perks + airport transfer credit",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

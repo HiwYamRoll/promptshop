@@ -1,0 +1,83 @@
+{
+  "slug": "desert-safari-uae-dubai",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "ทริป",
+  "unitLabelEn": "charter",
+  "name": "Desert Safari UAE & Yachts",
+  "nameEn": "Desert Safari UAE & Yachts",
+  "tagline": "Private Red Dune Safaris, Buggy Rides & Marina Yacht Charters — 0% Viator Fee",
+  "taglineEn": "Private Red Dune Safaris, Buggy Rides & Marina Yacht Charters — 0% Viator Fee",
+  "categoryLabel": "Dubai VIP Desert & Yachts",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Dubai Marina & Lahbab Red Dunes, UAE",
+  "district": "Dubai, UAE",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "971554500223",
+  "contactEmail": "info@DesertSafariUAETours.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "desert-safari-uae-dubai-pkg-1",
+      "name": "Private VIP Land Cruiser Desert Safari (Up to 6)",
+      "nameEn": "Private VIP Land Cruiser Desert Safari (Up to 6)",
+      "subtitle": "Hotel pickup, dune bashing, sandboarding & BBQ lounge",
+      "priceWeekday": 295,
+      "priceWeekend": 340,
+      "maxGuests": 6,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Hotel pickup, dune bashing, sandboarding & BBQ lounge",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "desert-safari-uae-dubai-pkg-2",
+      "name": "Private 55ft Dubai Marina Yacht (3 Hours)",
+      "nameEn": "Private 55ft Dubai Marina Yacht (3 Hours)",
+      "subtitle": "Captain, crew, soft drinks, Atlantis & Burj Al Arab route",
+      "priceWeekday": 590,
+      "priceWeekend": 690,
+      "maxGuests": 15,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, crew, soft drinks, Atlantis & Burj Al Arab route",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "desert-safari-uae-dubai-pkg-3",
+      "name": "Combo: VIP Desert Safari + Sunset Yacht",
+      "nameEn": "Combo: VIP Desert Safari + Sunset Yacht",
+      "subtitle": "Save 20% booking both direct via WhatsApp",
+      "priceWeekday": 790,
+      "priceWeekend": 890,
+      "maxGuests": 6,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Save 20% booking both direct via WhatsApp",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1F16",
+    "accent": "#D97706",
+    "surface": "#FFFBEB",
+    "ink": "#1C1917"
+  }
+}

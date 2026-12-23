@@ -1,0 +1,87 @@
+{
+  "slug": "love-u-poolvilla-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Love U Pool Villa Hua Hin",
+  "nameEn": "Love U Pool Villa Hua Hin",
+  "tagline": "พูลวิลล่าส่วนตัวหัวหิน สระใหญ่ คาราโอเกะ ปิ้งย่างครบ จองตรงราคาดีที่สุด",
+  "taglineEn": "Private Group Pool Villas in Hua Hin — Best Direct Rates",
+  "categoryLabel": "พูลวิลล่าหัวหิน จองตรง",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Hua Hin, Prachuap Khiri Khan, Thailand",
+  "district": "Hua Hin, Thailand",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "063-659-9893",
+  "whatsappNumber": "66636599893",
+  "contactEmail": "info@loveupoolvillahuahin.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Love U Pool Villa Hua Hin (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "love-u-poolvilla-huahin-pkg-1",
+      "name": "พูลวิลล่า 3 ห้องนอน (สูงสุด 10 ท่าน)",
+      "nameEn": "พูลวิลล่า 3 ห้องนอน (สูงสุด 10 ท่าน)",
+      "subtitle": "สระส่วนตัว สไลเดอร์ คาราโอเกะ โต๊ะพูล เตา BBQ",
+      "priceWeekday": 5900,
+      "priceWeekend": 8900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "สระส่วนตัว สไลเดอร์ คาราโอเกะ โต๊ะพูล เตา BBQ",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "love-u-poolvilla-huahin-pkg-2",
+      "name": "พูลวิลล่า 5 ห้องนอน (สูงสุด 15 ท่าน)",
+      "nameEn": "พูลวิลล่า 5 ห้องนอน (สูงสุด 15 ท่าน)",
+      "subtitle": "บ้านใหญ่ใกล้ทะเลหัวหิน ฟรีน้ำแข็งและถ่านปิ้งย่าง",
+      "priceWeekday": 9500,
+      "priceWeekend": 13900,
+      "maxGuests": 15,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "บ้านใหญ่ใกล้ทะเลหัวหิน ฟรีน้ำแข็งและถ่านปิ้งย่าง",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "love-u-poolvilla-huahin-pkg-3",
+      "name": "แพ็กเกจเหมา 2 คืน สุดคุ้ม",
+      "nameEn": "แพ็กเกจเหมา 2 คืน สุดคุ้ม",
+      "subtitle": "ลดพิเศษเมื่อจองตรง พร้อมเช็กอินก่อนเวลา",
+      "priceWeekday": 11000,
+      "priceWeekend": 16500,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "ลดพิเศษเมื่อจองตรง พร้อมเช็กอินก่อนเวลา",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

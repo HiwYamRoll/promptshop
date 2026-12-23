@@ -1,0 +1,81 @@
+{
+  "slug": "livingroom-dental-phuket",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "The Living Room Dental Clinic",
+  "nameEn": "The Living Room Dental Clinic",
+  "tagline": "Warm, Modern Dental Care in Chalong — Book Your Slot in 30 Seconds",
+  "taglineEn": "Warm, Modern Dental Care in Chalong — Book Your Slot in 30 Seconds",
+  "categoryLabel": "Chalong Dental Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Chalong, Muang, Phuket, Thailand",
+  "district": "Chalong, Phuket",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "contactEmail": "livingroomclinic@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The Living Room Dental Clinic (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "livingroom-dental-phuket-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Routine Exam & Scaling",
+      "nameEn": "Routine Exam & Scaling",
+      "description": "Gentle expat-friendly cleaning",
+      "descriptionEn": "Gentle expat-friendly cleaning",
+      "price": 1200,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "livingroom-dental-phuket-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Teeth Whitening Package",
+      "nameEn": "Teeth Whitening Package",
+      "description": "Brighten your smile safely in 1 hour",
+      "descriptionEn": "Brighten your smile safely in 1 hour",
+      "price": 6500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "livingroom-dental-phuket-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Orthodontics & Clear Aligners",
+      "nameEn": "Orthodontics & Clear Aligners",
+      "description": "Custom alignment planning",
+      "descriptionEn": "Custom alignment planning",
+      "price": 1000,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

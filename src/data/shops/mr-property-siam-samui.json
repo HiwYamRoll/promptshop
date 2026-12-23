@@ -1,0 +1,71 @@
+{
+  "slug": "mr-property-siam-samui",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Mr Property Siam Villas",
+  "nameEn": "Mr Property Siam Villas",
+  "tagline": "Direct Koh Samui Private Pool Villas — Zero Platform Fees",
+  "taglineEn": "Direct Koh Samui Private Pool Villas — Zero Platform Fees",
+  "categoryLabel": "Koh Samui Villa Rentals",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Bophut & Chaweng Noi, Koh Samui, Thailand",
+  "district": "Koh Samui, Surat Thani",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "081-515-4578",
+  "whatsappNumber": "66815154578",
+  "contactEmail": "info@mrpropertysiam.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Mr Property Siam Villas (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mr-property-siam-samui-pkg-1",
+      "name": "3BR Bophut Panoramic Pool Villa",
+      "nameEn": "3BR Bophut Panoramic Pool Villa",
+      "subtitle": "Sea views + minutes to Fisherman Village",
+      "priceWeekday": 9900,
+      "priceWeekend": 13500,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Sea views + minutes to Fisherman Village",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mr-property-siam-samui-pkg-2",
+      "name": "4BR Chaweng Noi Luxury Villa",
+      "nameEn": "4BR Chaweng Noi Luxury Villa",
+      "subtitle": "Infinity pool + daily maid & concierge",
+      "priceWeekday": 15900,
+      "priceWeekend": 21500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Infinity pool + daily maid & concierge",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

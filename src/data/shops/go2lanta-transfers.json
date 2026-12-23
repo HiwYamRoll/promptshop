@@ -1,0 +1,71 @@
+{
+  "slug": "go2lanta-transfers",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "เที่ยว",
+  "unitLabelEn": "transfer",
+  "name": "Go 2 Lanta Speedboats & Transfers",
+  "nameEn": "Go 2 Lanta Speedboats & Transfers",
+  "tagline": "Direct Koh Lanta Airport Transfers, Speedboat Tickets & Private Charters",
+  "taglineEn": "Direct Koh Lanta Airport Transfers, Speedboat Tickets & Private Charters",
+  "categoryLabel": "Speedboats & Private Vans",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Saladan Pier, Koh Lanta, Krabi, Thailand",
+  "district": "Koh Lanta, Krabi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "093-794-5809",
+  "whatsappNumber": "66937945809",
+  "contactEmail": "info@go2lanta.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Go 2 Lanta Speedboats & Transfers (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "go2lanta-transfers-pkg-1",
+      "name": "VIP Private Van (KBV Airport → Hotel)",
+      "nameEn": "VIP Private Van (KBV Airport → Hotel)",
+      "subtitle": "Fast direct transfer including ferry fees",
+      "priceWeekday": 2600,
+      "priceWeekend": 2800,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Fast direct transfer including ferry fees",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "go2lanta-transfers-pkg-2",
+      "name": "Private Speedboat Transfer (Krabi / Phi Phi)",
+      "nameEn": "Private Speedboat Transfer (Krabi / Phi Phi)",
+      "subtitle": "Skip ferry queues — arrive directly at resort beach",
+      "priceWeekday": 12900,
+      "priceWeekend": 14500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Skip ferry queues — arrive directly at resort beach",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

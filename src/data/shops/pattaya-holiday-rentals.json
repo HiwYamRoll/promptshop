@@ -1,0 +1,69 @@
+{
+  "slug": "pattaya-holiday-rentals",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Pattaya Holiday Rentals",
+  "nameEn": "Pattaya Holiday Rentals",
+  "tagline": "Upscale Private Pool Villas & Homes in Pattaya — Instant Direct Quote",
+  "taglineEn": "Upscale Private Pool Villas & Homes in Pattaya — Instant Direct Quote",
+  "categoryLabel": "Luxury Villa Rentals",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Zensiri & Jomtien Luxury Residences, Pattaya, Thailand",
+  "district": "Jomtien, Pattaya",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "pattayavacations@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Pattaya Holiday Rentals (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pattaya-holiday-rentals-pkg-1",
+      "name": "3BR Zensiri Modern Pool Villa",
+      "nameEn": "3BR Zensiri Modern Pool Villa",
+      "subtitle": "Designer interiors + heated jacuzzi pool",
+      "priceWeekday": 7500,
+      "priceWeekend": 10500,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Designer interiors + heated jacuzzi pool",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pattaya-holiday-rentals-pkg-2",
+      "name": "4BR Beachside Family Villa",
+      "nameEn": "4BR Beachside Family Villa",
+      "subtitle": "Private garden + full Western kitchen",
+      "priceWeekday": 10900,
+      "priceWeekend": 14500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private garden + full Western kitchen",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "slug": "lanta-adam-tour",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คัน/ทริป",
+  "unitLabelEn": "trip",
+  "name": "Lanta Adam Tour & Transfers",
+  "nameEn": "Lanta Adam Tour & Transfers",
+  "tagline": "Private Krabi Airport Minivan Transfers & Koh Rok / 4-Islands Tours — Instant Quote",
+  "taglineEn": "Private Krabi Airport Minivan Transfers & Koh Rok / 4-Islands Tours — Instant Quote",
+  "categoryLabel": "Private Transfers & Island Tours",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Lanta Yai, Krabi, Thailand",
+  "district": "Koh Lanta, Krabi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "094-802-7086",
+  "whatsappNumber": "66948027086",
+  "contactEmail": "nada7873.nada@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Lanta Adam Tour & Transfers (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "lanta-adam-tour-pkg-1",
+      "name": "Private Minivan: Krabi Airport ⇄ Koh Lanta",
+      "nameEn": "Private Minivan: Krabi Airport ⇄ Koh Lanta",
+      "subtitle": "Door-to-door A/C VIP van (1-8 passengers)",
+      "priceWeekday": 2500,
+      "priceWeekend": 2700,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Door-to-door A/C VIP van (1-8 passengers)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "lanta-adam-tour-pkg-2",
+      "name": "Private Taxi: Phuket Airport ⇄ Koh Lanta",
+      "nameEn": "Private Taxi: Phuket Airport ⇄ Koh Lanta",
+      "subtitle": "Direct private car/van with flight tracking",
+      "priceWeekday": 4500,
+      "priceWeekend": 4800,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct private car/van with flight tracking",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "lanta-adam-tour-pkg-3",
+      "name": "Koh Rok & Koh Haa Private Longtail/Speedboat",
+      "nameEn": "Koh Rok & Koh Haa Private Longtail/Speedboat",
+      "subtitle": "Snorkeling, beach lunch & national park guidance",
+      "priceWeekday": 14500,
+      "priceWeekend": 15900,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Snorkeling, beach lunch & national park guidance",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

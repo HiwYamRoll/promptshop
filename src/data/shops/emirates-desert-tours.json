@@ -1,0 +1,67 @@
+{
+  "slug": "emirates-desert-tours",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "ทริป",
+  "unitLabelEn": "tour",
+  "name": "Emirates Desert Tours Dubai",
+  "nameEn": "Emirates Desert Tours Dubai",
+  "tagline": "Private Luxury Desert Safaris & Overnight Glamping in Dubai — Direct WhatsApp",
+  "taglineEn": "Private Luxury Desert Safaris & Overnight Glamping in Dubai — Direct WhatsApp",
+  "categoryLabel": "VIP Desert Expeditions",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Dubai, United Arab Emirates",
+  "district": "Dubai, UAE",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "971541447273",
+  "contactEmail": "book@emiratesdeserttours.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "emirates-desert-tours-pkg-1",
+      "name": "Private Morning Dune Bashing & Camel Trek",
+      "nameEn": "Private Morning Dune Bashing & Camel Trek",
+      "subtitle": "Private 4x4 hotel pickup + sandboarding (1-6 pax)",
+      "priceWeekday": 240,
+      "priceWeekend": 280,
+      "maxGuests": 6,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Private 4x4 hotel pickup + sandboarding (1-6 pax)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "emirates-desert-tours-pkg-2",
+      "name": "VIP Evening Safari + Gourmet Arabian Dinner",
+      "nameEn": "VIP Evening Safari + Gourmet Arabian Dinner",
+      "subtitle": "Private majlis seating & live fire show",
+      "priceWeekday": 350,
+      "priceWeekend": 395,
+      "maxGuests": 6,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Private majlis seating & live fire show",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1F16",
+    "accent": "#D97706",
+    "surface": "#FFFBEB",
+    "ink": "#1C1917"
+  }
+}

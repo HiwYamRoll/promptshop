@@ -1,0 +1,67 @@
+{
+  "slug": "holistika-tulum-retreat",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Holistika Tulum Jungle Retreat",
+  "nameEn": "Holistika Tulum Jungle Retreat",
+  "tagline": "Tulum Jungle Sanctuary, Daily Classes & Group Retreat Hosting — Direct Booking",
+  "taglineEn": "Tulum Jungle Sanctuary, Daily Classes & Group Retreat Hosting — Direct Booking",
+  "categoryLabel": "Jungle Wellness & Yoga",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "La Veleta, Tulum, Quintana Roo, Mexico",
+  "district": "Tulum, Mexico",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "529842804128",
+  "contactEmail": "reservations@holistikatulum.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "holistika-tulum-retreat-pkg-1",
+      "name": "Jungle Boutique Suite (Direct Best Rate)",
+      "nameEn": "Jungle Boutique Suite (Direct Best Rate)",
+      "subtitle": "Pool access + complimentary morning yoga class",
+      "priceWeekday": 210,
+      "priceWeekend": 265,
+      "maxGuests": 2,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Pool access + complimentary morning yoga class",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "holistika-tulum-retreat-pkg-2",
+      "name": "Full Retreat Group Hosting Deposit Quote",
+      "nameEn": "Full Retreat Group Hosting Deposit Quote",
+      "subtitle": "Shalas, plant-based dining & 12+ guest rooms",
+      "priceWeekday": 1950,
+      "priceWeekend": 2350,
+      "maxGuests": 12,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Shalas, plant-based dining & 12+ guest rooms",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

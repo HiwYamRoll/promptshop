@@ -1,0 +1,83 @@
+{
+  "slug": "nbs-niseko-ski",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "วัน",
+  "unitLabelEn": "day",
+  "name": "Niseko Base Snowsports (NBS)",
+  "nameEn": "Niseko Base Snowsports (NBS)",
+  "tagline": "Private Ski & Snowboard Lessons, Rentals & Resort Transfers in Niseko",
+  "taglineEn": "Private Ski & Snowboard Lessons, Rentals & Resort Transfers in Niseko",
+  "categoryLabel": "Niseko Private Ski School",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Hirafu, Niseko, Hokkaido, Japan",
+  "district": "Niseko, Hokkaido, Japan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "81136215050",
+  "contactEmail": "info@nbsjapan.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "nbs-niseko-ski-pkg-1",
+      "name": "Full-Day Private Ski / Snowboard Lesson",
+      "nameEn": "Full-Day Private Ski / Snowboard Lesson",
+      "subtitle": "Up to 5 guests • certified English-speaking instructor",
+      "priceWeekday": 620,
+      "priceWeekend": 690,
+      "maxGuests": 5,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Up to 5 guests • certified English-speaking instructor",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "nbs-niseko-ski-pkg-2",
+      "name": "Half-Day Powder Guiding (3 Hours)",
+      "nameEn": "Half-Day Powder Guiding (3 Hours)",
+      "subtitle": "Explore Hirafu & Hanazono secret powder stashes",
+      "priceWeekday": 390,
+      "priceWeekend": 440,
+      "maxGuests": 4,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Explore Hirafu & Hanazono secret powder stashes",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "nbs-niseko-ski-pkg-3",
+      "name": "VIP Lesson + Premium Ski Rental Bundle",
+      "nameEn": "VIP Lesson + Premium Ski Rental Bundle",
+      "subtitle": "Door-to-door chalet fitting included",
+      "priceWeekday": 740,
+      "priceWeekend": 820,
+      "maxGuests": 4,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Door-to-door chalet fitting included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#172554",
+    "accent": "#2563EB",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

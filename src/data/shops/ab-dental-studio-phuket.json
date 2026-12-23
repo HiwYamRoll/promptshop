@@ -1,0 +1,83 @@
+{
+  "slug": "ab-dental-studio-phuket",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "AB Dental Studio Phuket",
+  "nameEn": "AB Dental Studio Phuket",
+  "tagline": "Phuket Town & Boat Avenue Dental Specialists — Instant WhatsApp Booking",
+  "taglineEn": "Phuket Town & Boat Avenue Dental Specialists — Instant WhatsApp Booking",
+  "categoryLabel": "Implants, Veneers & Ortho",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Phuket Town & Choeng Thale (Boat Avenue), Phuket",
+  "district": "Phuket Town & Boat Avenue",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "083-954-6566",
+  "whatsappNumber": "66839546566",
+  "contactEmail": "ab.dental2@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "AB Dental Studio Phuket (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "ab-dental-studio-phuket-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Check-up + Digital Panoramic X-Ray",
+      "nameEn": "Check-up + Digital Panoramic X-Ray",
+      "description": "Full treatment plan in English/Thai",
+      "descriptionEn": "Full treatment plan in English/Thai",
+      "price": 1000,
+      "durationMinutes": 40,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ab-dental-studio-phuket-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Swiss AirFlow Cleaning",
+      "nameEn": "Swiss AirFlow Cleaning",
+      "description": "Deep plaque & coffee stain removal",
+      "descriptionEn": "Deep plaque & coffee stain removal",
+      "price": 1600,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "ab-dental-studio-phuket-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Veneers / Implants Consultation",
+      "nameEn": "Veneers / Implants Consultation",
+      "description": "Specialist cosmetic & restorative assessment",
+      "descriptionEn": "Specialist cosmetic & restorative assessment",
+      "price": 1200,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

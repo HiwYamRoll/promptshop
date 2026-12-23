@@ -1,0 +1,83 @@
+{
+  "slug": "dental-select-pattaya",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Dental Select Pattaya",
+  "nameEn": "Dental Select Pattaya",
+  "tagline": "Check-ups, Implants, Aligners & Emergency Care — Book via WhatsApp",
+  "taglineEn": "Check-ups, Implants, Aligners & Emergency Care — Book via WhatsApp",
+  "categoryLabel": "Pattaya Dental & Aligners",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Pattaya, Chonburi, Thailand",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "080-954-4640",
+  "whatsappNumber": "66809544640",
+  "contactEmail": "contact@dental-select.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Dental Select Pattaya (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "dental-select-pattaya-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Consultation & Ultrasonic Cleaning",
+      "nameEn": "Consultation & Ultrasonic Cleaning",
+      "description": "English-speaking dentists in central Pattaya",
+      "descriptionEn": "English-speaking dentists in central Pattaya",
+      "price": 1300,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dental-select-pattaya-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Same-Day Emergency Relief",
+      "nameEn": "Same-Day Emergency Relief",
+      "description": "Urgent filling, repair, or toothache care",
+      "descriptionEn": "Urgent filling, repair, or toothache care",
+      "price": 1500,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "dental-select-pattaya-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Dental Implants & Crown Package",
+      "nameEn": "Dental Implants & Crown Package",
+      "description": "Free initial digital quote + clear timeline",
+      "descriptionEn": "Free initial digital quote + clear timeline",
+      "price": 1000,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

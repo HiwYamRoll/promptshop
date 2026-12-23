@@ -2,16 +2,30 @@ import { useCallback, useEffect, useState } from 'react';
 import { getShopBySlugSync, loadShopBySlug } from './data/shops';
 import type { ShopConfig } from './lib/site-schema';
 import { AgencyHome } from './pages/AgencyHome';
-import { VerticalLanding } from './pages/VerticalLanding';
+import { LiveSandboxPage } from './pages/LiveSandboxPage';
+import { VerticalLanding, type VerticalKind } from './pages/VerticalLanding';
 import { SalesDeckPage } from './pages/SalesDeckPage';
 import { CafeMenuTemplate } from './templates/CafeMenuTemplate';
 import { ClinicSalonTemplate } from './templates/ClinicSalonTemplate';
 import { SalePageTemplate } from './templates/SalePageTemplate';
+import { FreeQrStandeePage } from './tools/FreeQrStandeePage';
 import { QrPosterPage } from './tools/QrPosterPage';
 import { InvoiceGenerator } from './tools/InvoiceGenerator';
 
 function parseHashRoute(hash: string): {
-  route: 'home' | 'home-en' | 'tourism' | 'restaurant' | 'deck' | 'shop' | 'poster' | 'invoice';
+  route:
+    | 'home'
+    | 'home-en'
+    | 'tourism'
+    | 'restaurant'
+    | 'villa'
+    | 'clinic'
+    | 'try'
+    | 'free-qr'
+    | 'deck'
+    | 'shop'
+    | 'poster'
+    | 'invoice';
   slug?: string;
 } {
   const clean = hash.replace(/^#\/?/, '').split('?')[0].replace(/\/$/, '');
@@ -19,6 +33,10 @@ function parseHashRoute(hash: string): {
   if (clean === 'en' || clean === 'global') return { route: 'home-en' };
   if (clean === 'tourism' || clean === 'expat') return { route: 'tourism' };
   if (clean === 'restaurant' || clean === 'cafe') return { route: 'restaurant' };
+  if (clean === 'villa' || clean === 'resort' || clean === 'villas') return { route: 'villa' };
+  if (clean === 'clinic' || clean === 'salon' || clean === 'spa') return { route: 'clinic' };
+  if (clean === 'try' || clean === 'builder' || clean === 'sandbox') return { route: 'try' };
+  if (clean === 'free-qr' || clean === 'qr' || clean === 'standee') return { route: 'free-qr' };
   if (clean === 'deck' || clean === 'brochure') return { route: 'deck' };
   if (clean === 'invoice') return { route: 'invoice' };
   if (clean.startsWith('s/')) {
@@ -94,8 +112,27 @@ export function App() {
     return <InvoiceGenerator onNavigate={navigate} />;
   }
 
-  if (parsed.route === 'tourism' || parsed.route === 'restaurant') {
-    return <VerticalLanding key={parsed.route} vertical={parsed.route} onNavigate={navigate} />;
+  if (parsed.route === 'free-qr') {
+    return <FreeQrStandeePage onNavigate={navigate} />;
+  }
+
+  if (parsed.route === 'try') {
+    return <LiveSandboxPage onNavigate={navigate} />;
+  }
+
+  if (
+    parsed.route === 'tourism' ||
+    parsed.route === 'restaurant' ||
+    parsed.route === 'villa' ||
+    parsed.route === 'clinic'
+  ) {
+    return (
+      <VerticalLanding
+        key={parsed.route}
+        vertical={parsed.route as VerticalKind}
+        onNavigate={navigate}
+      />
+    );
   }
 
   if (parsed.route === 'deck') {

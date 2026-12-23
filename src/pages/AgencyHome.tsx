@@ -12,7 +12,6 @@ import {
   Printer,
   QrCode,
   ShieldCheck,
-  Smartphone,
   Sparkles,
   Zap,
 } from 'lucide-react';
@@ -265,18 +264,26 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             </div>
           </div>
 
-          <div className="hidden items-center gap-6 text-xs font-semibold text-slate-600 md:flex">
+          <div className="hidden items-center gap-5 text-xs font-semibold text-slate-600 md:flex">
             <a href="#live-demos" className="hover:text-[#0B2923]">
               {isEn ? 'Live Demos' : 'ทดลองเล่นเดโม'}
             </a>
-            <a href="#roi-compare" className="hover:text-[#0B2923]">
-              {isEn ? 'Savings' : 'เทียบความคุ้มค่า'}
-            </a>
+            <button
+              type="button"
+              onClick={() => onNavigate('#/try')}
+              className="font-bold text-[#059669] hover:text-[#047857]"
+            >
+              {isEn ? '✨ 30s Live Builder' : '✨ ลองสร้างเว็บเอง (30 วิ)'}
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('#/free-qr')}
+              className="hover:text-[#0B2923]"
+            >
+              {isEn ? 'Free QR Standee' : 'แจกฟรี: ป้าย QR พร้อมเพย์'}
+            </button>
             <a href="#pricing" className="hover:text-[#0B2923]">
               {isEn ? 'Pricing' : 'แพ็กเกจราคา'}
-            </a>
-            <a href="#faq" className="hover:text-[#0B2923]">
-              {isEn ? 'FAQ' : 'คำถามที่พบบ่อย'}
             </a>
           </div>
 
@@ -359,13 +366,22 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3">
-              <a
-                href="#live-demos"
-                className="inline-flex items-center gap-2 rounded-2xl bg-[#0B2923] px-6 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#134238]"
+              <button
+                type="button"
+                onClick={() => onNavigate('#/try')}
+                className="inline-flex items-center gap-2 rounded-2xl bg-[#0B2923] px-5 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-[#134238]"
               >
-                <Smartphone className="h-4 w-4 text-emerald-300" />
-                {isEn ? 'Try 3 Interactive Demos' : 'กดทดลองเล่น 3 เว็บตัวอย่างจริง'}
-              </a>
+                <Sparkles className="h-4 w-4 text-emerald-300" />
+                {isEn ? 'Build Your Live Preview (30s)' : 'ลองพิมพ์ชื่อร้านสร้างเว็บสด (ฟรี!)'}
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate('#/free-qr')}
+                className="inline-flex items-center gap-2 rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3.5 text-xs font-bold text-emerald-900 transition hover:bg-emerald-100 sm:text-sm"
+              >
+                <QrCode className="h-4 w-4 text-[#059669]" />
+                {isEn ? 'Free QR Standee' : 'ทำป้าย QR พร้อมเพย์ฟรี'}
+              </button>
 
               {isEn ? (
                 <>
@@ -1132,10 +1148,42 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
         <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">
           <button
             type="button"
+            onClick={() => onNavigate('#/try')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? '30s Interactive Builder' : 'ลองสร้างเว็บเอง (30 วิ)'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/free-qr')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'Free PromptPay QR Standee' : 'ทำป้าย QR พร้อมเพย์ฟรี'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/villa')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'Pool Villas & Resorts' : 'พูลวิลล่า / รีสอร์ต'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/clinic')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'Clinics & Salons' : 'คลินิก / ร้านทำเล็บ / สปา'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
             onClick={() => onNavigate('#/tourism')}
             className="underline hover:text-emerald-600"
           >
-            {isEn ? 'Tourism & Expat Direct Booking' : 'โซลูชันธุรกิจท่องเที่ยว / พูลวิลล่า'}
+            {isEn ? 'Tourism & Expat' : 'ทัวร์ / ดำน้ำ / เรือยอชต์'}
           </button>
           <span>•</span>
           <button
@@ -1143,7 +1191,7 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             onClick={() => onNavigate('#/restaurant')}
             className="underline hover:text-emerald-600"
           >
-            {isEn ? 'Restaurant & Café QR Menus' : 'โซลูชันร้านอาหาร / คาเฟ่'}
+            {isEn ? 'Restaurant & Café' : 'ร้านอาหาร / คาเฟ่'}
           </button>
           <span>•</span>
           <button
@@ -1151,7 +1199,7 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             onClick={() => onNavigate('#/deck')}
             className="underline hover:text-emerald-600"
           >
-            {isEn ? '1-Page PDF Brochure' : 'โบรชัวร์ราคา PDF 1 หน้า'}
+            {isEn ? '1-Page PDF Brochure' : 'โบรชัวร์ PDF'}
           </button>
         </p>
         <p className="mt-2 flex flex-wrap items-center justify-center gap-3 font-semibold text-emerald-800">

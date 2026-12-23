@@ -1,0 +1,66 @@
+{
+  "slug": "snow-instructors-niseko",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "วัน",
+  "unitLabelEn": "day",
+  "name": "Snow Instructors Niseko",
+  "nameEn": "Snow Instructors Niseko",
+  "tagline": "Bespoke Private Ski & Snowboard Coaching in Niseko — Direct WhatsApp Booking",
+  "taglineEn": "Bespoke Private Ski & Snowboard Coaching in Niseko — Direct WhatsApp Booking",
+  "categoryLabel": "Private Ski Coaching",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Niseko United, Hokkaido, Japan",
+  "district": "Niseko, Japan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@snowinstructorsniseko.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "snow-instructors-niseko-pkg-1",
+      "name": "Private Full-Day Coaching (6 Hours)",
+      "nameEn": "Private Full-Day Coaching (6 Hours)",
+      "subtitle": "Custom technique & off-piste progression (1-4 pax)",
+      "priceWeekday": 590,
+      "priceWeekend": 660,
+      "maxGuests": 4,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom technique & off-piste progression (1-4 pax)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "snow-instructors-niseko-pkg-2",
+      "name": "3-Day Family Progression Package",
+      "nameEn": "3-Day Family Progression Package",
+      "subtitle": "Dedicated instructor all 3 days • flexible start",
+      "priceWeekday": 1650,
+      "priceWeekend": 1850,
+      "maxGuests": 5,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Dedicated instructor all 3 days • flexible start",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#172554",
+    "accent": "#2563EB",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

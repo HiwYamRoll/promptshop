@@ -75,7 +75,7 @@ const html = `<!doctype html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PromptShop Studio — Revenue & 153-Lead Command Center (Private)</title>
+  <title>PromptShop Studio — Revenue &amp; ${rows.length}-Lead Command Center (Private)</title>
   <style>
     :root { --bg:#f4f7f6; --card:#fff; --ink:#0b2923; --muted:#5a6c68; --accent:#059669; --border:#dce4e1; }
     * { box-sizing:border-box; }
@@ -118,8 +118,12 @@ const html = `<!doctype html>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <a class="btn green" href="${BASE_URL}/" target="_blank">เว็บไทย</a>
-        <a class="btn green" href="${BASE_URL}/#/en" target="_blank">เว็บ EN / Global</a>
-        <a class="btn" href="${BASE_URL}/#/invoice" target="_blank">ออกใบเสนอราคา / QR มัดจำ</a>
+        <a class="btn green" href="${BASE_URL}/#/en" target="_blank">เว็บ EN</a>
+        <a class="btn" href="${BASE_URL}/#/try" target="_blank">30s Builder</a>
+        <a class="btn" href="${BASE_URL}/#/free-qr" target="_blank">Free QR Tool</a>
+        <a class="btn" href="${BASE_URL}/#/villa" target="_blank">Villas</a>
+        <a class="btn" href="${BASE_URL}/#/clinic" target="_blank">Clinics</a>
+        <a class="btn" href="${BASE_URL}/#/invoice" target="_blank">ใบเสนอราคา / QR มัดจำ</a>
       </div>
     </div>
 

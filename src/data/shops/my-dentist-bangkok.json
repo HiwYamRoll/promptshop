@@ -1,0 +1,96 @@
+{
+  "slug": "my-dentist-bangkok",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "My Dentist Bangkok",
+  "nameEn": "My Dentist Bangkok",
+  "tagline": "Sukhumvit 13 Premium Dental Care — Transparent Rates & Instant WhatsApp Booking",
+  "taglineEn": "Sukhumvit 13 Premium Dental Care — Transparent Rates & Instant WhatsApp Booking",
+  "categoryLabel": "Sukhumvit Dental Specialist",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sukhumvit 13, Watthana, Bangkok, Thailand",
+  "district": "Sukhumvit 13, Bangkok",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "081-981-5411",
+  "whatsappNumber": "66819815411",
+  "contactEmail": "dr.wanneemydentist@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "My Dentist Bangkok (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "my-dentist-bangkok-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Check-up & Scaling / Polishing",
+      "nameEn": "Check-up & Scaling / Polishing",
+      "description": "Thorough oral exam + ultrasonic cleaning",
+      "descriptionEn": "Thorough oral exam + ultrasonic cleaning",
+      "price": 1400,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "my-dentist-bangkok-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Laser Teeth Whitening",
+      "nameEn": "Laser Teeth Whitening",
+      "description": "Low-sensitivity whitening treatment",
+      "descriptionEn": "Low-sensitivity whitening treatment",
+      "price": 7900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "my-dentist-bangkok-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Dental Implant Assessment",
+      "nameEn": "Dental Implant Assessment",
+      "description": "3D CT scan evaluation + full treatment plan",
+      "descriptionEn": "3D CT scan evaluation + full treatment plan",
+      "price": 1500,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "my-dentist-bangkok-svc-4",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Invisalign Clear Aligner Consult",
+      "nameEn": "Invisalign Clear Aligner Consult",
+      "description": "iTero 3D scan simulation",
+      "descriptionEn": "iTero 3D scan simulation",
+      "price": 1000,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

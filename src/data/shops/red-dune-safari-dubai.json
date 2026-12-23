@@ -1,0 +1,67 @@
+{
+  "slug": "red-dune-safari-dubai",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "ทริป",
+  "unitLabelEn": "booking",
+  "name": "Red Dune Safari & Luxury Cruises",
+  "nameEn": "Red Dune Safari & Luxury Cruises",
+  "tagline": "Direct Red Dune Desert Adventures & Private Luxury Marina Cruises",
+  "taglineEn": "Direct Red Dune Desert Adventures & Private Luxury Marina Cruises",
+  "categoryLabel": "Dubai Desert & Cruises",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Dubai Marina & Red Dunes, UAE",
+  "district": "Dubai, UAE",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "971507487827",
+  "contactEmail": "info@reddunesafari.ae",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "red-dune-safari-dubai-pkg-1",
+      "name": "Private Sunset Red Dune & Quad Bike VIP",
+      "nameEn": "Private Sunset Red Dune & Quad Bike VIP",
+      "subtitle": "4x4 private pickup + 30-min dune buggy + VIP camp",
+      "priceWeekday": 320,
+      "priceWeekend": 360,
+      "maxGuests": 6,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "4x4 private pickup + 30-min dune buggy + VIP camp",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "red-dune-safari-dubai-pkg-2",
+      "name": "Private 2-Hour Luxury Marina Yacht Cruise",
+      "nameEn": "Private 2-Hour Luxury Marina Yacht Cruise",
+      "subtitle": "Bring your playlist • Burj Al Arab photo stop",
+      "priceWeekday": 420,
+      "priceWeekend": 490,
+      "maxGuests": 12,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Bring your playlist • Burj Al Arab photo stop",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1F16",
+    "accent": "#D97706",
+    "surface": "#FFFBEB",
+    "ink": "#1C1917"
+  }
+}

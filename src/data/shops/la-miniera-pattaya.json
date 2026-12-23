@@ -1,0 +1,71 @@
+{
+  "slug": "la-miniera-pattaya",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "La Miniera Pool Villas Pattaya",
+  "nameEn": "La Miniera Pool Villas Pattaya",
+  "tagline": "5-Star Temperature-Controlled Ozone Pool Villas — Book Direct",
+  "taglineEn": "5-Star Temperature-Controlled Ozone Pool Villas — Book Direct",
+  "categoryLabel": "5-Star Ozone Pool Villas",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Nong Prue, Pattaya, Chonburi, Thailand",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "094-446-6491",
+  "whatsappNumber": "66944466491",
+  "contactEmail": "rsvn@laminierapattaya.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "La Miniera Pool Villas Pattaya (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "la-miniera-pattaya-pkg-1",
+      "name": "Pool Villa with Smart Heated Ozone Pool",
+      "nameEn": "Pool Villa with Smart Heated Ozone Pool",
+      "subtitle": "2-4 guests + gourmet breakfast included",
+      "priceWeekday": 8500,
+      "priceWeekend": 11500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "2-4 guests + gourmet breakfast included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "la-miniera-pattaya-pkg-2",
+      "name": "Pool Villa Topaz 2-Bedroom Suite",
+      "nameEn": "Pool Villa Topaz 2-Bedroom Suite",
+      "subtitle": "Family luxury pool villa + kids perks",
+      "priceWeekday": 14900,
+      "priceWeekend": 18900,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Family luxury pool villa + kids perks",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

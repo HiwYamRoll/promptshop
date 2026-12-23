@@ -1,0 +1,87 @@
+{
+  "slug": "the-divers-boat-kohtao",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "ท่าน",
+  "unitLabelEn": "diver",
+  "name": "The Divers Boat Koh Tao & Phangan",
+  "nameEn": "The Divers Boat Koh Tao & Phangan",
+  "tagline": "Sail Rock & Koh Tao Small-Group Fun Dives & Courses — 0% OTA Commission",
+  "taglineEn": "Sail Rock & Koh Tao Small-Group Fun Dives & Courses — 0% OTA Commission",
+  "categoryLabel": "Scuba Diving & Sail Rock",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Tao & Koh Phangan, Surat Thani, Thailand",
+  "district": "Koh Tao & Koh Phangan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "082-814-9282",
+  "whatsappNumber": "66828149282",
+  "contactEmail": "contact@thediversboat.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The Divers Boat Koh Tao & Phangan (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "the-divers-boat-kohtao-pkg-1",
+      "name": "Sail Rock Full-Day 2-Dive Trip",
+      "nameEn": "Sail Rock Full-Day 2-Dive Trip",
+      "subtitle": "Full equipment, lunch, fruit & small dive groups",
+      "priceWeekday": 3800,
+      "priceWeekend": 3800,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full equipment, lunch, fruit & small dive groups",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "the-divers-boat-kohtao-pkg-2",
+      "name": "PADI / SSI Open Water Certification (3 Days)",
+      "nameEn": "PADI / SSI Open Water Certification (3 Days)",
+      "subtitle": "All materials, gear & boat dives included",
+      "priceWeekday": 11000,
+      "priceWeekend": 11000,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "All materials, gear & boat dives included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "the-divers-boat-kohtao-pkg-3",
+      "name": "Private Boat Dive Charter (Up to 6 Divers)",
+      "nameEn": "Private Boat Dive Charter (Up to 6 Divers)",
+      "subtitle": "Custom dive sites & private divemaster",
+      "priceWeekday": 24000,
+      "priceWeekend": 26000,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom dive sites & private divemaster",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

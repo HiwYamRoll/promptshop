@@ -1,0 +1,94 @@
+{
+  "slug": "lushwood-clinic-phuket",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Lushwood Aesthetic Clinic Phuket",
+  "nameEn": "Lushwood Aesthetic Clinic Phuket",
+  "tagline": "Fillers, Botox, Skin Boosters & Anti-Aging in Phuket — Book in 30 Sec",
+  "taglineEn": "Fillers, Botox, Skin Boosters & Anti-Aging in Phuket — Book in 30 Sec",
+  "categoryLabel": "Aesthetic & Anti-Aging Clinic",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Muang Phuket, Thailand",
+  "district": "Muang, Phuket",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "contactEmail": "lushwoodclinic12@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Lushwood Aesthetic Clinic Phuket (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "lushwood-clinic-phuket-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Doctor Skin Assessment & Glass-Skin Facial",
+      "nameEn": "Doctor Skin Assessment & Glass-Skin Facial",
+      "description": "Personalized aesthetic consultation + glow facial",
+      "descriptionEn": "Personalized aesthetic consultation + glow facial",
+      "price": 1990,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "lushwood-clinic-phuket-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Premium Anti-Wrinkle Botox (50U)",
+      "nameEn": "Premium Anti-Wrinkle Botox (50U)",
+      "description": "Authentic FDA-approved product by doctor",
+      "descriptionEn": "Authentic FDA-approved product by doctor",
+      "price": 5900,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "lushwood-clinic-phuket-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Rejuran / Skin Booster Glow",
+      "nameEn": "Rejuran / Skin Booster Glow",
+      "description": "Deep collagen regeneration treatment",
+      "descriptionEn": "Deep collagen regeneration treatment",
+      "price": 8900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "lushwood-clinic-phuket-svc-4",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Ultraformer Lifting Package",
+      "nameEn": "Ultraformer Lifting Package",
+      "description": "Non-surgical face contour lifting",
+      "descriptionEn": "Non-surgical face contour lifting",
+      "price": 9900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#4A1D33",
+    "accent": "#D6457C",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "the-one-poolvilla-khaoyai",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "The One Pool Villa Khao Yai",
+  "nameEn": "The One Pool Villa Khao Yai",
+  "tagline": "พูลวิลล่าวิวภูเขาเขาใหญ่ สระส่วนตัว คาราโอเกะ ปิ้งย่าง จองตรงไม่มีบวกเพิ่ม",
+  "taglineEn": "Mountain-View Private Pool Villas in Khao Yai — Direct Rates",
+  "categoryLabel": "พูลวิลล่าเขาใหญ่",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Pak Chong, Nakhon Ratchasima, Thailand",
+  "district": "Pak Chong, Khao Yai",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "099-545-9691",
+  "whatsappNumber": "66995459691",
+  "contactEmail": "theonepoolvillakhaoyai@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The One Pool Villa Khao Yai (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "the-one-poolvilla-khaoyai-pkg-1",
+      "name": "พูลวิลล่า 3 ห้องนอน วิวเขา (8-10 ท่าน)",
+      "nameEn": "พูลวิลล่า 3 ห้องนอน วิวเขา (8-10 ท่าน)",
+      "subtitle": "สระน้ำเกลือระบบอุ่น คาราโอเกะ โต๊ะพูล ลาน BBQ",
+      "priceWeekday": 6900,
+      "priceWeekend": 9900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "สระน้ำเกลือระบบอุ่น คาราโอเกะ โต๊ะพูล ลาน BBQ",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "the-one-poolvilla-khaoyai-pkg-2",
+      "name": "พูลวิลล่า 5 ห้องนอน แฟมิลี่ (15 ท่าน)",
+      "nameEn": "พูลวิลล่า 5 ห้องนอน แฟมิลี่ (15 ท่าน)",
+      "subtitle": "รองรับจัดปาร์ตี้ครอบครัว & Outing บริษัท",
+      "priceWeekday": 11900,
+      "priceWeekend": 15900,
+      "maxGuests": 15,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "รองรับจัดปาร์ตี้ครอบครัว & Outing บริษัท",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

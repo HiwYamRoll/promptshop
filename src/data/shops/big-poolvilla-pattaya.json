@@ -1,0 +1,71 @@
+{
+  "slug": "big-poolvilla-pattaya",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "BIG Pool Villa Pattaya",
+  "nameEn": "BIG Pool Villa Pattaya",
+  "tagline": "Private DJ Lounge, Karaoke, Sauna & Jacuzzi Pool Villa — Direct Rate",
+  "taglineEn": "Private DJ Lounge, Karaoke, Sauna & Jacuzzi Pool Villa — Direct Rate",
+  "categoryLabel": "Party & Luxury Pool Villa",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Central Pattaya, near Walking Street, Thailand",
+  "district": "Central Pattaya, Chonburi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "095-291-9327",
+  "whatsappNumber": "66952919327",
+  "contactEmail": "book@bigpoolvillapattaya.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "BIG Pool Villa Pattaya (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "big-poolvilla-pattaya-pkg-1",
+      "name": "Whole Luxury Party Villa (Up to 14 Guests)",
+      "nameEn": "Whole Luxury Party Villa (Up to 14 Guests)",
+      "subtitle": "Private pool, DJ booth, karaoke lounge, sauna & jacuzzi",
+      "priceWeekday": 18900,
+      "priceWeekend": 24900,
+      "maxGuests": 14,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private pool, DJ booth, karaoke lounge, sauna & jacuzzi",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "big-poolvilla-pattaya-pkg-2",
+      "name": "VIP Weekend 2-Night Celebration Pack",
+      "nameEn": "VIP Weekend 2-Night Celebration Pack",
+      "subtitle": "Late checkout + VIP concierge & BBQ chef option",
+      "priceWeekday": 35900,
+      "priceWeekend": 46900,
+      "maxGuests": 16,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Late checkout + VIP concierge & BBQ chef option",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

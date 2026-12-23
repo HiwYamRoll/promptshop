@@ -1,0 +1,83 @@
+{
+  "slug": "royal-physio-pattaya",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Royal Physiotherapy Clinic Pattaya",
+  "nameEn": "Royal Physiotherapy Clinic Pattaya",
+  "tagline": "Sports Injury Rehab, Spine Alignment & Pain Relief — Instant Slot Booking",
+  "taglineEn": "Sports Injury Rehab, Spine Alignment & Pain Relief — Instant Slot Booking",
+  "categoryLabel": "Physiotherapy & Sports Rehab",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "3rd Road, South Pattaya, Thailand",
+  "district": "South Pattaya, Chonburi",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "091-242-2382",
+  "whatsappNumber": "66912422382",
+  "contactEmail": "physiotherapypattaya@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Royal Physiotherapy Clinic Pattaya (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "royal-physio-pattaya-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Initial Assessment & Manual Therapy (60m)",
+      "nameEn": "Initial Assessment & Manual Therapy (60m)",
+      "description": "Licensed physical therapist evaluation + targeted relief",
+      "descriptionEn": "Licensed physical therapist evaluation + targeted relief",
+      "price": 1500,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "royal-physio-pattaya-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Sports Injury & Dry Needling Session",
+      "nameEn": "Sports Injury & Dry Needling Session",
+      "description": "Fast recovery for Muay Thai, golf & runners",
+      "descriptionEn": "Fast recovery for Muay Thai, golf & runners",
+      "price": 1800,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "royal-physio-pattaya-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "5-Session Rehab Recovery Bundle",
+      "nameEn": "5-Session Rehab Recovery Bundle",
+      "description": "Save 15% on structured back/neck rehab",
+      "descriptionEn": "Save 15% on structured back/neck rehab",
+      "price": 6900,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

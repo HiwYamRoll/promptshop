@@ -1,0 +1,87 @@
+{
+  "slug": "railay-eco-tour-krabi",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "ลำ",
+  "unitLabelEn": "charter",
+  "name": "Railay Eco Tour & Boat Charters",
+  "nameEn": "Railay Eco Tour & Boat Charters",
+  "tagline": "Private Speedboat & Luxury Longtail Charters in Railay, Hong & Phi Phi — 0% Viator Fee",
+  "taglineEn": "Private Speedboat & Luxury Longtail Charters in Railay, Hong & Phi Phi — 0% Viator Fee",
+  "categoryLabel": "Krabi Private Boat Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Railay Beach & Ao Nam Mao, Krabi, Thailand",
+  "district": "Railay & Ao Nang, Krabi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "092-824-2825",
+  "whatsappNumber": "66928242825",
+  "contactEmail": "info@railayecotour.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Railay Eco Tour & Boat Charters (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "railay-eco-tour-krabi-pkg-1",
+      "name": "Private Hong Islands Luxury Longtail (4-6 Pax)",
+      "nameEn": "Private Hong Islands Luxury Longtail (4-6 Pax)",
+      "subtitle": "Beat the crowds early morning + sunset option",
+      "priceWeekday": 5500,
+      "priceWeekend": 6200,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Beat the crowds early morning + sunset option",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "railay-eco-tour-krabi-pkg-2",
+      "name": "Private Phi Phi & Bamboo Speedboat Charter",
+      "nameEn": "Private Phi Phi & Bamboo Speedboat Charter",
+      "subtitle": "Full day captain, snorkel gear, fruit & drinks",
+      "priceWeekday": 16900,
+      "priceWeekend": 18900,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full day captain, snorkel gear, fruit & drinks",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "railay-eco-tour-krabi-pkg-3",
+      "name": "Private Speedboat Transfer: Krabi ⇄ Koh Lanta",
+      "nameEn": "Private Speedboat Transfer: Krabi ⇄ Koh Lanta",
+      "subtitle": "Direct 60-min island hopping transfer",
+      "priceWeekday": 11500,
+      "priceWeekend": 12900,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct 60-min island hopping transfer",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

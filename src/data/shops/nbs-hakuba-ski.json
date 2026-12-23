@@ -1,0 +1,67 @@
+{
+  "slug": "nbs-hakuba-ski",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "วัน",
+  "unitLabelEn": "day",
+  "name": "NBS Hakuba Snowsports",
+  "nameEn": "NBS Hakuba Snowsports",
+  "tagline": "Private English Ski Lessons & Equipment Delivery in Hakuba Valley",
+  "taglineEn": "Private English Ski Lessons & Equipment Delivery in Hakuba Valley",
+  "categoryLabel": "Hakuba Ski & Rentals",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Happo-One & Echoland, Hakuba, Japan",
+  "district": "Hakuba Valley, Nagano, Japan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "819068238163",
+  "contactEmail": "hakuba@nbsjapan.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "nbs-hakuba-ski-pkg-1",
+      "name": "Full-Day Private Hakuba Lesson (1-5 Pax)",
+      "nameEn": "Full-Day Private Hakuba Lesson (1-5 Pax)",
+      "subtitle": "Happo-One, Goryu, or Cortina powder coaching",
+      "priceWeekday": 580,
+      "priceWeekend": 640,
+      "maxGuests": 5,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Happo-One, Goryu, or Cortina powder coaching",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "nbs-hakuba-ski-pkg-2",
+      "name": "Half-Day Morning First-Tracks Lesson",
+      "nameEn": "Half-Day Morning First-Tracks Lesson",
+      "subtitle": "Maximize fresh morning groomers & snow",
+      "priceWeekday": 360,
+      "priceWeekend": 410,
+      "maxGuests": 4,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Maximize fresh morning groomers & snow",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#172554",
+    "accent": "#2563EB",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

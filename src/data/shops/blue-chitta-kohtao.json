@@ -1,0 +1,87 @@
+{
+  "slug": "blue-chitta-kohtao",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "ท่าน",
+  "unitLabelEn": "guest",
+  "name": "Blue Chitta Koh Tao",
+  "nameEn": "Blue Chitta Koh Tao",
+  "tagline": "Sunrise Yoga, Breathwork & Freediving Immersions on Koh Tao — Book Direct",
+  "taglineEn": "Sunrise Yoga, Breathwork & Freediving Immersions on Koh Tao — Book Direct",
+  "categoryLabel": "Freediving & Yoga Retreat",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Chalok Baan Kao, Koh Tao, Thailand",
+  "district": "Koh Tao, Surat Thani",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "093-310-2619",
+  "whatsappNumber": "66933102619",
+  "contactEmail": "bluechittakohtao@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Blue Chitta Koh Tao (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "blue-chitta-kohtao-pkg-1",
+      "name": "2-Day Level 1 Freediving Course",
+      "nameEn": "2-Day Level 1 Freediving Course",
+      "subtitle": "Breathwork, pool session + open water dives",
+      "priceWeekday": 7500,
+      "priceWeekend": 7500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Breathwork, pool session + open water dives",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "blue-chitta-kohtao-pkg-2",
+      "name": "5-Day Yoga & Freediving Immersion",
+      "nameEn": "5-Day Yoga & Freediving Immersion",
+      "subtitle": "Daily yoga, meditation, breathwork & sea dives",
+      "priceWeekday": 14900,
+      "priceWeekend": 15900,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Daily yoga, meditation, breathwork & sea dives",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "blue-chitta-kohtao-pkg-3",
+      "name": "Private Breathwork & Ice Bath Session",
+      "nameEn": "Private Breathwork & Ice Bath Session",
+      "subtitle": "Tailored 1-on-1 nervous system reset",
+      "priceWeekday": 2500,
+      "priceWeekend": 2900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Tailored 1-on-1 nervous system reset",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

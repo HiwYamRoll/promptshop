@@ -1,0 +1,71 @@
+{
+  "slug": "staylar-phuket-samui",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Staylar Luxury Villas",
+  "nameEn": "Staylar Luxury Villas",
+  "tagline": "Private Phuket & Koh Samui Villas + Chef & Yacht Concierge — Direct Rates",
+  "taglineEn": "Private Phuket & Koh Samui Villas + Chef & Yacht Concierge — Direct Rates",
+  "categoryLabel": "Island Villa Concierge",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket & Koh Samui, Thailand",
+  "district": "Phuket & Koh Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "081-521-2885",
+  "whatsappNumber": "66815212885",
+  "contactEmail": "info@staylar.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Staylar Luxury Villas (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "staylar-phuket-samui-pkg-1",
+      "name": "3BR Sea-View Pool Villa (Samui / Phuket)",
+      "nameEn": "3BR Sea-View Pool Villa (Samui / Phuket)",
+      "subtitle": "Private infinity pool + airport pickup",
+      "priceWeekday": 12900,
+      "priceWeekend": 16900,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private infinity pool + airport pickup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "staylar-phuket-samui-pkg-2",
+      "name": "5BR Luxury Cliffside Villa + Private Chef",
+      "nameEn": "5BR Luxury Cliffside Villa + Private Chef",
+      "subtitle": "Full concierge for yachts, chefs & wellness",
+      "priceWeekday": 28900,
+      "priceWeekend": 36900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full concierge for yachts, chefs & wellness",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

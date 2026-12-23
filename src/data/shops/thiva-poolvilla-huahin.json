@@ -1,0 +1,71 @@
+{
+  "slug": "thiva-poolvilla-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Thiva Pool Villa Hua Hin",
+  "nameEn": "Thiva Pool Villa Hua Hin",
+  "tagline": "พูลวิลล่ามินิมอลหัวหิน จองตรงรับราคาพิเศษ + มัดจำพร้อมเพย์ทันที",
+  "taglineEn": "Minimalist Private Pool Villas in Hua Hin — Direct Booking",
+  "categoryLabel": "พูลวิลล่าหัวหิน",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Hua Hin, Prachuap Khiri Khan, Thailand",
+  "district": "Hua Hin, Thailand",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "098-280-7101",
+  "whatsappNumber": "66982807101",
+  "contactEmail": "booking@thivapoolvilla.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Thiva Pool Villa Hua Hin (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "thiva-poolvilla-huahin-pkg-1",
+      "name": "3 ห้องนอน มินิมอลพูลวิลล่า (8 ท่าน)",
+      "nameEn": "3 ห้องนอน มินิมอลพูลวิลล่า (8 ท่าน)",
+      "subtitle": "สระเกลือส่วนตัว ห้องนั่งเล่นกว้าง คาราโอเกะครบ",
+      "priceWeekday": 5500,
+      "priceWeekend": 8500,
+      "maxGuests": 8,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "สระเกลือส่วนตัว ห้องนั่งเล่นกว้าง คาราโอเกะครบ",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "thiva-poolvilla-huahin-pkg-2",
+      "name": "4 ห้องนอน กรุ๊ปใหญ่ (12 ท่าน)",
+      "nameEn": "4 ห้องนอน กรุ๊ปใหญ่ (12 ท่าน)",
+      "subtitle": "ครัวอุปกรณ์ครบ เตาปิ้งย่าง โต๊ะพูล ที่จอดรถในบ้าน",
+      "priceWeekday": 7900,
+      "priceWeekend": 11500,
+      "maxGuests": 12,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "ครัวอุปกรณ์ครบ เตาปิ้งย่าง โต๊ะพูล ที่จอดรถในบ้าน",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

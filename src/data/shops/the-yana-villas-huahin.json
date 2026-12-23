@@ -1,0 +1,86 @@
+{
+  "slug": "the-yana-villas-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "The Yana Villas Hua Hin",
+  "nameEn": "The Yana Villas Hua Hin",
+  "tagline": "Khao Takiab Beachfront Private Pool Suites — Book Direct & Save",
+  "taglineEn": "Khao Takiab Beachfront Private Pool Suites — Book Direct & Save",
+  "categoryLabel": "Boutique Beach Villas",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Khao Takiab Beach, Hua Hin, Thailand",
+  "district": "Khao Takiab, Hua Hin",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "032-655-234",
+  "contactEmail": "booking@theyanavillas.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The Yana Villas Hua Hin (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "the-yana-villas-huahin-pkg-1",
+      "name": "Duplex Jacuzzi Pool Suite",
+      "nameEn": "Duplex Jacuzzi Pool Suite",
+      "subtitle": "Modern coastal design + breakfast included",
+      "priceWeekday": 6500,
+      "priceWeekend": 8900,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Modern coastal design + breakfast included",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "the-yana-villas-huahin-pkg-2",
+      "name": "Private Pool Villa 1BR",
+      "nameEn": "Private Pool Villa 1BR",
+      "subtitle": "Secluded pool courtyard + beach club access",
+      "priceWeekday": 9200,
+      "priceWeekend": 12500,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Secluded pool courtyard + beach club access",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "the-yana-villas-huahin-pkg-3",
+      "name": "Beachfront Signature Pool Villa",
+      "nameEn": "Beachfront Signature Pool Villa",
+      "subtitle": "Direct sea views + sunset welcome drinks",
+      "priceWeekday": 14900,
+      "priceWeekend": 18900,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Direct sea views + sunset welcome drinks",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

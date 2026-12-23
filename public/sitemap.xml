@@ -9,6 +9,22 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/try</loc>
+    <priority>0.98</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/free-qr</loc>
+    <priority>0.98</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/villa</loc>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/clinic</loc>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://hiwyamroll.github.io/promptshop/#/tourism</loc>
     <priority>0.95</priority>
   </url>

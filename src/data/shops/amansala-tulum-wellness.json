@@ -1,0 +1,67 @@
+{
+  "slug": "amansala-tulum-wellness",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "stay",
+  "name": "Amansala Tulum Wellness Resort",
+  "nameEn": "Amansala Tulum Wellness Resort",
+  "tagline": "Iconic Tulum Beachfront Yoga, Bikini Bootcamp & Wellness Escapes — Book Direct",
+  "taglineEn": "Iconic Tulum Beachfront Yoga, Bikini Bootcamp & Wellness Escapes — Book Direct",
+  "categoryLabel": "Beachfront Wellness Retreat",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Tulum Beach Road, Quintana Roo, Mexico",
+  "district": "Tulum Beach, Mexico",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "529848795999",
+  "contactEmail": "amansalahotels@gmail.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "amansala-tulum-wellness-pkg-1",
+      "name": "5-Night Restore & Renew Wellness Retreat",
+      "nameEn": "5-Night Restore & Renew Wellness Retreat",
+      "subtitle": "Beachfront room, daily yoga, Mayan clay & healthy meals",
+      "priceWeekday": 2450,
+      "priceWeekend": 2750,
+      "maxGuests": 2,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Beachfront room, daily yoga, Mayan clay & healthy meals",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "amansala-tulum-wellness-pkg-2",
+      "name": "Private Beachfront Suite (Direct Rate)",
+      "nameEn": "Private Beachfront Suite (Direct Rate)",
+      "subtitle": "Zero OTA fee • includes morning yoga & breakfast",
+      "priceWeekday": 420,
+      "priceWeekend": 520,
+      "maxGuests": 2,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Zero OTA fee • includes morning yoga & breakfast",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

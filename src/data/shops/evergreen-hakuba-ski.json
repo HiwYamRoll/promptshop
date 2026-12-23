@@ -1,0 +1,66 @@
+{
+  "slug": "evergreen-hakuba-ski",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "วัน",
+  "unitLabelEn": "day",
+  "name": "Evergreen International Ski School",
+  "nameEn": "Evergreen International Ski School",
+  "tagline": "Private Ski Lessons, Kids Academy & Backcountry Guiding in Hakuba",
+  "taglineEn": "Private Ski Lessons, Kids Academy & Backcountry Guiding in Hakuba",
+  "categoryLabel": "Hakuba Ski & Backcountry",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Happo-One Gondola Base, Hakuba, Japan",
+  "district": "Hakuba, Japan",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@evergreen-hakuba.com",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA Commission Direct Booking",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate Updates"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "evergreen-hakuba-ski-pkg-1",
+      "name": "Private Ski / Snowboard Full Day",
+      "nameEn": "Private Ski / Snowboard Full Day",
+      "subtitle": "Tailored instruction across Hakuba resorts",
+      "priceWeekday": 590,
+      "priceWeekend": 650,
+      "maxGuests": 5,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Tailored instruction across Hakuba resorts",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "evergreen-hakuba-ski-pkg-2",
+      "name": "Guided Hakuba Backcountry Tour",
+      "nameEn": "Guided Hakuba Backcountry Tour",
+      "subtitle": "Safety briefing, beacon gear & deep powder runs",
+      "priceWeekday": 290,
+      "priceWeekend": 320,
+      "maxGuests": 4,
+      "extraGuestFee": 40,
+      "depositPercent": 50,
+      "highlights": [
+        "Safety briefing, beacon gear & deep powder runs",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#172554",
+    "accent": "#2563EB",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  }
+}

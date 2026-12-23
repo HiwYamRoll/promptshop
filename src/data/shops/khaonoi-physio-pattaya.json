@@ -1,0 +1,83 @@
+{
+  "slug": "khaonoi-physio-pattaya",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Khao Noi Physiotherapy Clinic",
+  "nameEn": "Khao Noi Physiotherapy Clinic",
+  "tagline": "Spinal Alignment, Post-Op Rehab & Home-Visit Physio in Pattaya",
+  "taglineEn": "Spinal Alignment, Post-Op Rehab & Home-Visit Physio in Pattaya",
+  "categoryLabel": "Physiotherapy & Home Rehab",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Soi Khao Noi, Pattaya, Thailand",
+  "district": "Khao Noi, Pattaya",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "081-619-7684",
+  "whatsappNumber": "66816197684",
+  "contactEmail": "siripornongjam@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Khao Noi Physiotherapy Clinic (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "khaonoi-physio-pattaya-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Office Syndrome & Neck/Back Therapy (60m)",
+      "nameEn": "Office Syndrome & Neck/Back Therapy (60m)",
+      "description": "Ultrasound + manual release + posture plan",
+      "descriptionEn": "Ultrasound + manual release + posture plan",
+      "price": 1200,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "khaonoi-physio-pattaya-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Post-Surgical Rehabilitation (75m)",
+      "nameEn": "Post-Surgical Rehabilitation (75m)",
+      "description": "Dedicated 1-on-1 licensed therapist",
+      "descriptionEn": "Dedicated 1-on-1 licensed therapist",
+      "price": 1600,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "khaonoi-physio-pattaya-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Home-Visit Physiotherapy (Pattaya)",
+      "nameEn": "Home-Visit Physiotherapy (Pattaya)",
+      "description": "Therapist comes to your villa or condo",
+      "descriptionEn": "Therapist comes to your villa or condo",
+      "price": 2200,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

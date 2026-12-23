@@ -1,0 +1,83 @@
+{
+  "slug": "nis-dental-image-phuket",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "NIS Dental Image Phuket",
+  "nameEn": "NIS Dental Image Phuket",
+  "tagline": "Modern Dental Treatments in Patong — Fast WhatsApp Slot Reservation",
+  "taglineEn": "Modern Dental Treatments in Patong — Fast WhatsApp Slot Reservation",
+  "categoryLabel": "Phuket Dental Studio",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Patong, Kathu, Phuket, Thailand",
+  "district": "Patong, Phuket",
+  "openHours": "Open Daily 10:00 – 20:00",
+  "phone": "061-595-4928",
+  "whatsappNumber": "66615954928",
+  "contactEmail": "nisdentalimage@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "NIS Dental Image Phuket (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "10:00",
+    "11:30",
+    "13:30",
+    "15:00",
+    "16:30",
+    "18:00"
+  ],
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [
+    {
+      "id": "nis-dental-image-phuket-svc-1",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Dental Check-up & AirFlow Clean",
+      "nameEn": "Dental Check-up & AirFlow Clean",
+      "description": "Gentle hygiene treatment",
+      "descriptionEn": "Gentle hygiene treatment",
+      "price": 1500,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "nis-dental-image-phuket-svc-2",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Philips Zoom! Whitening",
+      "nameEn": "Philips Zoom! Whitening",
+      "description": "Professional shade lift in 1 session",
+      "descriptionEn": "Professional shade lift in 1 session",
+      "price": 8500,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "nis-dental-image-phuket-svc-3",
+      "category": "Popular Treatments",
+      "categoryEn": "Popular Treatments",
+      "name": "Emergency Toothache / Filling",
+      "nameEn": "Emergency Toothache / Filling",
+      "description": "Same-day tourist dental appointments",
+      "descriptionEn": "Same-day tourist dental appointments",
+      "price": 1200,
+      "durationMinutes": 45,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B3B3C",
+    "accent": "#0D9488",
+    "surface": "#F4FBF9",
+    "ink": "#0F172A"
+  }
+}

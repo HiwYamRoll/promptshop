@@ -1,0 +1,71 @@
+{
+  "slug": "kanna-poolvilla-chiangmai",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Kanna Pool Villa Chiang Mai",
+  "nameEn": "Kanna Pool Villa Chiang Mai",
+  "tagline": "Private Chiang Mai Pool Villas with Floating Breakfast & BBQ — Book Direct",
+  "taglineEn": "Private Chiang Mai Pool Villas with Floating Breakfast & BBQ — Book Direct",
+  "categoryLabel": "Chiang Mai Pool Villa",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Chiang Mai, Thailand",
+  "district": "Chiang Mai, Thailand",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "094-609-7111",
+  "whatsappNumber": "66946097111",
+  "contactEmail": "info@kannavilla.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Kanna Pool Villa Chiang Mai (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "kanna-poolvilla-chiangmai-pkg-1",
+      "name": "3BR Private Garden Pool Villa",
+      "nameEn": "3BR Private Garden Pool Villa",
+      "subtitle": "Floating breakfast option + peaceful mountain air",
+      "priceWeekday": 6500,
+      "priceWeekend": 8900,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Floating breakfast option + peaceful mountain air",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "kanna-poolvilla-chiangmai-pkg-2",
+      "name": "4BR Grand Family Pool Villa + BBQ Set",
+      "nameEn": "4BR Grand Family Pool Villa + BBQ Set",
+      "subtitle": "Ideal for winter retreats in Chiang Mai",
+      "priceWeekday": 9500,
+      "priceWeekend": 12900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for winter retreats in Chiang Mai",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

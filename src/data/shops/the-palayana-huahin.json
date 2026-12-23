@@ -1,0 +1,87 @@
+{
+  "slug": "the-palayana-huahin",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "The Palayana Hua Hin Pool Villas",
+  "nameEn": "The Palayana Hua Hin Pool Villas",
+  "tagline": "Beachfront Luxury Pool Villas — Direct Best-Rate Guarantee",
+  "taglineEn": "Beachfront Luxury Pool Villas — Direct Best-Rate Guarantee",
+  "categoryLabel": "Beachfront Pool Villas",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Beachfront Cha-am - Hua Hin, Thailand",
+  "district": "Cha-am / Hua Hin Beachfront",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "063-212-2535",
+  "whatsappNumber": "66632122535",
+  "contactEmail": "booking@thepalayana.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The Palayana Hua Hin Pool Villas (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "the-palayana-huahin-pkg-1",
+      "name": "1BR Private Beach Pool Villa",
+      "nameEn": "1BR Private Beach Pool Villa",
+      "subtitle": "Steps to the sand + buffet breakfast for 2",
+      "priceWeekday": 7500,
+      "priceWeekend": 9800,
+      "maxGuests": 2,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Steps to the sand + buffet breakfast for 2",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "the-palayana-huahin-pkg-2",
+      "name": "2BR Family Pool Villa Suite",
+      "nameEn": "2BR Family Pool Villa Suite",
+      "subtitle": "Private plunge pool + beachfront dining credit",
+      "priceWeekday": 12900,
+      "priceWeekend": 16500,
+      "maxGuests": 4,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private plunge pool + beachfront dining credit",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "the-palayana-huahin-pkg-3",
+      "name": "3BR Grand Residence Villa",
+      "nameEn": "3BR Grand Residence Villa",
+      "subtitle": "Ideal for luxury family escapes (up to 6 guests)",
+      "priceWeekday": 19500,
+      "priceWeekend": 24900,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for luxury family escapes (up to 6 guests)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

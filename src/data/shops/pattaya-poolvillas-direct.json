@@ -1,0 +1,87 @@
+{
+  "slug": "pattaya-poolvillas-direct",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "คืน",
+  "unitLabelEn": "night",
+  "name": "Pattaya Pool Villas Direct",
+  "nameEn": "Pattaya Pool Villas Direct",
+  "tagline": "Curated Luxury Pool Villas in Jomtien & Pratumnak — 0% OTA Markup",
+  "taglineEn": "Curated Luxury Pool Villas in Jomtien & Pratumnak — 0% OTA Markup",
+  "categoryLabel": "Curated Pattaya Villas",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Jomtien & Pratumnak Hill, Pattaya, Thailand",
+  "district": "Jomtien & Pratumnak, Pattaya",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "phone": "086-543-2345",
+  "whatsappNumber": "66865432345",
+  "contactEmail": "booking@pattaya-poolvillas.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Pattaya Pool Villas Direct (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "Direct 0%-Commission Rate",
+    "Instant WhatsApp / LINE Booking",
+    "PromptPay QR Deposit Supported"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pattaya-poolvillas-direct-pkg-1",
+      "name": "3BR Pratumnak Boutique Pool Villa",
+      "nameEn": "3BR Pratumnak Boutique Pool Villa",
+      "subtitle": "Walk to beach & cafés — ideal for families",
+      "priceWeekday": 6900,
+      "priceWeekend": 9500,
+      "maxGuests": 6,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Walk to beach & cafés — ideal for families",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pattaya-poolvillas-direct-pkg-2",
+      "name": "5BR Jomtien Executive Pool Villa",
+      "nameEn": "5BR Jomtien Executive Pool Villa",
+      "subtitle": "Huge private pool + daily housekeeping",
+      "priceWeekday": 12900,
+      "priceWeekend": 16900,
+      "maxGuests": 10,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Huge private pool + daily housekeeping",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "pattaya-poolvillas-direct-pkg-3",
+      "name": "7BR Grand Group Estate",
+      "nameEn": "7BR Grand Group Estate",
+      "subtitle": "Corporate retreats & reunions (up to 14 guests)",
+      "priceWeekday": 19900,
+      "priceWeekend": 25900,
+      "maxGuests": 14,
+      "extraGuestFee": 500,
+      "depositPercent": 50,
+      "highlights": [
+        "Corporate retreats & reunions (up to 14 guests)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}
