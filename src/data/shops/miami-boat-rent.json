@@ -1,0 +1,64 @@
+{
+  "slug": "miami-boat-rent",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "charter",
+  "name": "Miami Boat Rent Charters",
+  "nameEn": "Miami Boat Rent — Private Yacht & Sandbar Charters",
+  "tagline": "Private luxury yachts, Biscayne Bay sunset cruises & Haulover Sandbar charters in Miami — live group quote directly on WhatsApp.",
+  "categoryLabel": "Private Yacht Charter • Miami FL",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Miami Beach / Biscayne Bay Marina, Miami, Florida, USA",
+  "district": "Miami Beach • Florida USA",
+  "openHours": "Daily 08:00 – 21:00 EST",
+  "contactEmail": "info@miamiboatrent.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Direct Marina Pricing (0% Broker Cut)",
+    "Licensed USCG Captain Included",
+    "Instant WhatsApp Charter Quote",
+    "Zero Monthly Website Cost"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mbr-4hr",
+      "name": "4-Hour Private Yacht & Sandbar Charter (Up to 10 Guests)",
+      "subtitle": "Cruise Star Island, Biscayne Bay & anchor at Haulover Sandbar",
+      "priceWeekday": 1290,
+      "priceWeekend": 1490,
+      "maxGuests": 10,
+      "extraGuestFee": 95,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system, floating lily pad & cooler with ice",
+        "USCG licensed captain & fuel options transparent upfront",
+        "Ideal for birthdays, bachelorettes & VIP sunset cruises"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mbr-full",
+      "name": "Full-Day 8-Hour Luxury Yacht Experience (Up to 12 Guests)",
+      "subtitle": "Explore Monument Island, Nixon Sandbar & Downtown Miami skyline",
+      "priceWeekday": 2390,
+      "priceWeekend": 2690,
+      "maxGuests": 12,
+      "extraGuestFee": 120,
+      "depositPercent": 30,
+      "highlights": [
+        "Extended itinerary with sunset skyline return",
+        "Water toys, ice, water & catering setup ready",
+        "Direct WhatsApp coordinator"
+      ],
+      "recommended": false
+    }
+  ]
+}

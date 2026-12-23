@@ -1,0 +1,66 @@
+{
+  "slug": "waves-surf-sydney",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelEn": "trip",
+  "name": "Waves Surf School Sydney",
+  "nameEn": "Waves Surf School — Sydney Surf & Yoga Escapes",
+  "tagline": "Adult beginner surf day trips & Weekend Surf + Yoga Escapes departing Sydney — calculate group price & book direct on WhatsApp.",
+  "categoryLabel": "Surf & Yoga Escapes • Sydney NSW",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Sydney / NSW South Coast & Northern Beaches, Australia",
+  "district": "Sydney • NSW Australia",
+  "openHours": "Daily 07:00 – 19:00 AEST",
+  "phone": "+61 403 808 352",
+  "whatsappNumber": "+61403808352",
+  "contactEmail": "info@wavessurfschool.com.au",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Departing Directly from Sydney",
+    "All Surf Gear, Meals & Yoga Included",
+    "Instant WhatsApp Group Booking",
+    "Zero Monthly Platform Fees"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "wss-day",
+      "name": "Sydney Beginner Adult Surf Day Trip",
+      "subtitle": "Per surfer — 2 coached ocean sessions, lunch & beach gear",
+      "priceWeekday": 165,
+      "priceWeekend": 185,
+      "maxGuests": 1,
+      "extraGuestFee": 165,
+      "depositPercent": 30,
+      "highlights": [
+        "Fun, supportive adult beginner atmosphere",
+        "Softboards, ripcurl wetsuits & coastal picnic included",
+        "Photos captured so you can relive your first waves"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "wss-wknd",
+      "name": "Weekend Surf & Yoga Coastal Escape (2 Days)",
+      "subtitle": "Per guest — 3 surf lessons, beachside yoga, accommodation & meals",
+      "priceWeekday": 495,
+      "priceWeekend": 525,
+      "maxGuests": 1,
+      "extraGuestFee": 495,
+      "depositPercent": 30,
+      "highlights": [
+        "Escape the city for uncrowded NSW waves & sunset yoga",
+        "Boutique coastal lodge stay + healthy group dinners",
+        "Solo travelers & friend groups welcome"
+      ],
+      "recommended": false
+    }
+  ]
+}

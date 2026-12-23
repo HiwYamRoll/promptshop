@@ -1,0 +1,63 @@
+{
+  "slug": "alone-together-bkk",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Alone Together Bangkok",
+  "nameEn": "Alone Together — Sukhumvit Jazz & Cocktail Bar",
+  "tagline": "Intimate vintage jazz lounge & craft cocktail bar in Sukhumvit — browse our cocktail menu & reserve your table on WhatsApp.",
+  "categoryLabel": "Jazz & Cocktail Lounge • Bangkok",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "Sukhumvit Area, Bangkok, Thailand",
+  "district": "Sukhumvit • Bangkok",
+  "openHours": "Tue–Sun 19:00 – 01:00 (Live Jazz from 21:00)",
+  "phone": "+66 82 569 8583",
+  "whatsappNumber": "+66825698583",
+  "contactEmail": "alonetogetherbangkok@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Alone Together BKK (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Mobile QR Cocktail Menu (Zero App)",
+    "1-Tap Table & Bottle Reservation",
+    "Edit Seasonal Menu via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "at-1",
+      "category": "Signature Cocktails",
+      "name": "Smoked Negroni / Barrel-Aged Old Fashioned",
+      "price": 420,
+      "description": "Crafted tableside with artisanal bitters and hand-carved crystal ice.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Signature",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "at-2",
+      "category": "Signature Cocktails",
+      "name": "Midnight Jazz Highball (Yuzu & Japanese Whisky)",
+      "price": 390,
+      "description": "Crisp effervescent highball layered with fragrant Japanese citrus.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "at-3",
+      "category": "Bar Bites",
+      "name": "Truffle Parmigiano Fries & Artisan Charcuterie",
+      "price": 360,
+      "description": "Perfect pairing for live saxophone and piano sets.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

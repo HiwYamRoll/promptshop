@@ -1,0 +1,57 @@
+{
+  "slug": "arun-thai-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Arun Thai Cooking",
+  "nameEn": "Arun Thai Cooking — Phuket & Bangkok",
+  "tagline": "Boutique Thai culinary classes in Phuket & Bangkok — small-group hands-on sessions with direct mobile slot booking.",
+  "categoryLabel": "Culinary School • Phuket & Bangkok",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Phuket & Bangkok Studios, Thailand",
+  "district": "Phuket • Bangkok",
+  "openHours": "Daily 09:00 – 20:00",
+  "contactEmail": "arunthaicooking@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Arun Thai Cooking (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "Morning Session (09:30)",
+    "Afternoon Session (13:30)",
+    "Evening Session (17:30)"
+  ],
+  "highlights": [
+    "Small-Group Chef Instruction",
+    "Take-Home Digital Recipe Book",
+    "Instant WhatsApp & PromptPay Lock"
+  ],
+  "items": [
+    {
+      "id": "atc-1",
+      "category": "Thai Cooking",
+      "name": "Half-Day Signature 4-Dish Class",
+      "price": 1650,
+      "durationMinutes": 210,
+      "description": "Fresh local ingredients, individual woks, and authentic balancing of sweet, sour, salty & spicy.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "atc-2",
+      "category": "Private Class",
+      "name": "Private Couple / Family Culinary Session (2 Guests)",
+      "price": 4500,
+      "durationMinutes": 240,
+      "description": "Customize your own menu of 5 dishes with a dedicated Thai chef.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

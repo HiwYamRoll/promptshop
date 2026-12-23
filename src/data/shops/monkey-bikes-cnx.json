@@ -1,0 +1,67 @@
+{
+  "slug": "monkey-bikes-cnx",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "day",
+  "unitLabelTh": "วัน",
+  "name": "Monkey Bikes Nimman",
+  "nameEn": "Monkey Bikes — Nimman Soi 15 Chiang Mai",
+  "tagline": "Expat-favorite scooter rentals & friendly local support on Nimman Soi 15 — reserve your bike in 30 seconds with zero hassle.",
+  "categoryLabel": "Expat Scooter Rental • Nimman CNX",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Nimmanhaemin Soi 15, Chiang Mai, Thailand",
+  "district": "Nimman Soi 15 • Chiang Mai",
+  "openHours": "Daily 09:00 – 19:00",
+  "contactEmail": "monkeybikescnx@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Monkey Bikes CNX (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Heart of Nimman Digital Nomad Hub",
+    "Cash Deposit Option (Keep Passport)",
+    "Instant Multi-Day Price Estimator",
+    "Fast WhatsApp & PromptPay Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mb-125",
+      "name": "Honda Click 125i / Yamaha Grand Filano (Per Day)",
+      "subtitle": "Stylish, light & fuel-efficient for Nimman & Old City",
+      "priceWeekday": 250,
+      "priceWeekend": 250,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "Clean helmets + phone holder included",
+        "Monthly nomad packages from 3,000 THB",
+        "Friendly English-speaking shop team"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mb-160",
+      "name": "Honda ADV 160 / Yamaha NMAX 155 (Per Day)",
+      "subtitle": "Touring comfort for Sticky Waterfalls & mountain roads",
+      "priceWeekday": 450,
+      "priceWeekend": 450,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "ABS brakes + large under-seat storage",
+        "Regularly inspected tires & brakes",
+        "Reserve fast via WhatsApp"
+      ],
+      "recommended": false
+    }
+  ]
+}

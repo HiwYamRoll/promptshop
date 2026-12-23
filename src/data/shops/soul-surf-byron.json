@@ -1,0 +1,67 @@
+{
+  "slug": "soul-surf-byron",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "AUD",
+  "name": "Soul Surf School Byron Bay",
+  "nameEn": "Soul Surf School — Byron Bay & Lennox Head",
+  "tagline": "Small-group & private beginner surf lessons and Surf & Stay packages in Byron Bay — transparent AUD rates & 30-second mobile booking.",
+  "categoryLabel": "Surf School • Byron Bay NSW",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Byron Bay & Lennox Head, NSW, Australia",
+  "district": "Byron Bay • NSW Australia",
+  "openHours": "Daily 07:00 – 17:30 AEST",
+  "contactEmail": "info@soulsurfschool.com.au",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Tide",
+    "10:30 Mid-Morning",
+    "13:30 Afternoon Glass"
+  ],
+  "highlights": [
+    "Surfing Australia Accredited Coaches",
+    "Softboard, Wetsuit & Sunscreen Included",
+    "0% Third-Party Booking Fees"
+  ],
+  "items": [
+    {
+      "id": "ssb-1",
+      "category": "Surf Lessons",
+      "name": "2-Hour Small-Group Beginner Lesson",
+      "price": 89,
+      "durationMinutes": 120,
+      "description": "Learn ocean safety, pop-up technique & catch real rolling Byron Bay waves.",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ssb-2",
+      "category": "Private Coaching",
+      "name": "Private 1-on-1 Byron Surf Lesson",
+      "price": 185,
+      "durationMinutes": 120,
+      "description": "Tailored coaching matched to your exact skill level and the day best sandbank.",
+      "badge": "Fast Progress",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ssb-3",
+      "category": "Multi-Day Packs",
+      "name": "3-Lesson Surf Progression Pack",
+      "price": 235,
+      "originalPrice": 267,
+      "durationMinutes": 360,
+      "description": "Build paddling stamina, wave timing & green-wave turning over 3 sessions.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

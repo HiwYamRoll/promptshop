@@ -1,0 +1,67 @@
+{
+  "slug": "chiangmai-elephant-care",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "tour",
+  "unitLabelTh": "ทริป",
+  "name": "Chiang Mai Elephant Care",
+  "nameEn": "Chiang Mai Elephant Care — Half & Full Day",
+  "tagline": "Small-group ethical elephant care experience in Chiang Mai highlands — direct transparent rates, instant WhatsApp booking.",
+  "categoryLabel": "Ethical Elephant Tour • Chiang Mai",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Chiang Mai Highlands (Free hotel transfer within Old City & Nimman)",
+  "district": "Chiang Mai • Thailand",
+  "openHours": "Daily 07:30 – 18:00",
+  "contactEmail": "chiangmaielephantcare@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Chiang Mai Elephant Care (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A1E",
+    "accent": "#2E7D32",
+    "surface": "#F5F8F5",
+    "ink": "#132A1E"
+  },
+  "highlights": [
+    "Direct Local Family Operator",
+    "Small Intimate Groups Only",
+    "Free HD Photos & Hotel Transfer",
+    "Instant PromptPay or Cash on Pickup"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cmec-half",
+      "name": "Half-Day Morning or Afternoon Elephant Care",
+      "subtitle": "Per guest — feed, forest walk & river observation",
+      "priceWeekday": 1800,
+      "priceWeekend": 1800,
+      "maxGuests": 1,
+      "extraGuestFee": 1800,
+      "depositPercent": 20,
+      "highlights": [
+        "Learn elephant behavior from local Karen caretakers",
+        "Freshly cooked northern Thai lunch included",
+        "Free round-trip hotel transfer"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "cmec-full",
+      "name": "Full-Day Mahout Immersion Experience",
+      "subtitle": "Per guest — full day in nature away from crowds",
+      "priceWeekday": 2500,
+      "priceWeekend": 2500,
+      "maxGuests": 1,
+      "extraGuestFee": 2500,
+      "depositPercent": 20,
+      "highlights": [
+        "Full-day jungle hike & waterfall stop",
+        "All snacks, drinking water & buffet lunch included",
+        "Complimentary photo gallery link"
+      ],
+      "recommended": false
+    }
+  ]
+}

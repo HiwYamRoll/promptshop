@@ -1,0 +1,71 @@
+{
+  "slug": "phuket-dental-plus",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Phuket Dental Plus Clinic",
+  "nameEn": "Phuket Dental Plus — Patong Dental Tourism",
+  "tagline": "Trusted English-speaking dentists in Patong Beach — teeth whitening, porcelain veneers & implants with instant WhatsApp booking.",
+  "categoryLabel": "Dental Tourism • Patong Phuket",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Patong Beach, Phuket, Thailand",
+  "district": "Patong • Phuket",
+  "openHours": "Daily 10:00 – 20:00",
+  "phone": "+66 91 039 6911",
+  "whatsappNumber": "+66910396911",
+  "contactEmail": "patongdentalplus@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Phuket Dental Plus (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "18:00 – 19:30"
+  ],
+  "highlights": [
+    "Save 60% vs AU / EU Dental Fees",
+    "Instant WhatsApp Smile Consult",
+    "PromptPay & International Cards"
+  ],
+  "items": [
+    {
+      "id": "pdp-1",
+      "category": "Cosmetic Dentistry",
+      "name": "Zoom / Laser Teeth Whitening (1-Hour)",
+      "price": 7900,
+      "durationMinutes": 60,
+      "description": "Brighten up to 6 shades in a single holiday visit with desensitizing gel included.",
+      "badge": "Tourist Favorite",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pdp-2",
+      "category": "Preventive Care",
+      "name": "Deep Scaling, Polishing & Full Oral Exam",
+      "price": 1500,
+      "durationMinutes": 45,
+      "description": "Thorough hygiene cleaning and digital checkup by English-speaking dentists.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pdp-3",
+      "category": "Veneers & Implants",
+      "name": "Porcelain Veneer / Dental Implant Free Quote",
+      "price": 0,
+      "durationMinutes": 30,
+      "description": "Send a smile photo or book an in-clinic X-ray for an exact multi-day Phuket treatment plan.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "south-florida-yacht",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "charter",
+  "name": "South Florida Yacht Charters",
+  "nameEn": "South Florida Yacht Charters — Miami & Ft. Lauderdale",
+  "tagline": "Bespoke private yacht charters across Miami, Fort Lauderdale & Florida Keys — fast mobile quote & direct booking inquiry.",
+  "categoryLabel": "Luxury Yachts • South Florida",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Miami River & Fort Lauderdale Marinas, Florida, USA",
+  "district": "South Florida • USA",
+  "openHours": "Daily 08:00 – 20:00 EST",
+  "contactEmail": "info@southfloridayachtcharters.org",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "Sub-Second Mobile Landing Page",
+    "Built for Instagram Bio & Google Ads",
+    "Live Group & Deposit Estimator",
+    "Edit Fleet Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sfy-half",
+      "name": "Half-Day 50ft Motor Yacht Charter (4 Hours)",
+      "subtitle": "Up to 10 guests — Miami skyline & bay cruising",
+      "priceWeekday": 1450,
+      "priceWeekend": 1650,
+      "maxGuests": 10,
+      "extraGuestFee": 100,
+      "depositPercent": 30,
+      "highlights": [
+        "Spacious sunpad bow, air-conditioned salon & premium audio",
+        "Captain, crew & floating water mat included",
+        "Instant direct inquiry — zero OTA fee"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sfy-sunset",
+      "name": "Golden Hour 3-Hour Miami Sunset Cruise",
+      "subtitle": "Up to 8 guests — champagne sunset along Brickell & Star Island",
+      "priceWeekday": 990,
+      "priceWeekend": 1150,
+      "maxGuests": 8,
+      "extraGuestFee": 90,
+      "depositPercent": 30,
+      "highlights": [
+        "Unforgettable Miami skyline night lights return",
+        "Flexible catering & DJ add-ons",
+        "1-tap WhatsApp & Email reservation"
+      ],
+      "recommended": false
+    }
+  ]
+}

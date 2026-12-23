@@ -1,0 +1,57 @@
+{
+  "slug": "byron-personalised-surfing",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "AUD",
+  "name": "Byron Bay Personalised Surfing",
+  "nameEn": "Byron Bay Personalised Surfing — 1-on-1 Coaching",
+  "tagline": "Tailored 1-on-1 & small family surf coaching in Byron Bay — escape crowded group lessons & book your exact tide slot fast.",
+  "categoryLabel": "Private Surf Coaching • Byron Bay",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Byron Bay, NSW, Australia",
+  "district": "Byron Bay • NSW Australia",
+  "openHours": "Daily 06:30 – 17:00 AEST",
+  "contactEmail": "byronbaypersonalisedsurfing@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "bookingTimeSlots": [
+    "07:00 Early Bird",
+    "09:30 Morning",
+    "13:00 Afternoon",
+    "15:30 Sunset"
+  ],
+  "highlights": [
+    "100% Private & Family-Friendly",
+    "All Premium Boards & Wetsuits Included",
+    "Direct WhatsApp & Email Slot Booking"
+  ],
+  "items": [
+    {
+      "id": "bps-1",
+      "category": "Private Sessions",
+      "name": "Private 1-on-1 Custom Coaching (2 Hours)",
+      "price": 195,
+      "durationMinutes": 120,
+      "description": "Personalized technique progression from first-timer to intermediate carve coaching.",
+      "badge": "Signature",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bps-2",
+      "category": "Family & Couples",
+      "name": "Private 2-Person Couple / Friends Lesson",
+      "price": 290,
+      "durationMinutes": 120,
+      "description": "Dedicated coach exclusively for the two of you on uncrowded Byron breaks.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

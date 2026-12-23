@@ -1,0 +1,58 @@
+{
+  "slug": "kata-thai-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Kata Thai Cooking Class",
+  "nameEn": "Kata Thai Cooking Class — Phuket",
+  "tagline": "Hands-on Thai cooking near Kata Beach — cook 4 or 5 authentic dishes with local market tour & instant WhatsApp/PromptPay booking.",
+  "categoryLabel": "Thai Cooking Class • Kata Phuket",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Kata Beach, Phuket, Thailand",
+  "district": "Kata Beach • Phuket",
+  "openHours": "Daily 09:30 – 20:00",
+  "contactEmail": "katathaicooking@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Kata Thai Cooking (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "Morning Market Class (09:30)",
+    "Afternoon Class (14:00)",
+    "Sunset Dinner Class (17:00)"
+  ],
+  "highlights": [
+    "Free Pickup Kata & Karon",
+    "Vegetarian / Vegan Options Always",
+    "Direct Booking — 0% OTA Fee"
+  ],
+  "items": [
+    {
+      "id": "ktc-1",
+      "category": "Group Classes",
+      "name": "4-Dish Classic Thai Cooking Class",
+      "price": 1800,
+      "durationMinutes": 210,
+      "description": "Cook Pad Thai, Green Curry, Tom Yum & Mango Sticky Rice at your own wok station.",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ktc-2",
+      "category": "Group Classes",
+      "name": "Market Tour + 5-Dish Complete Experience",
+      "price": 2300,
+      "durationMinutes": 270,
+      "description": "Explore local Phuket market ingredients, make curry paste from scratch & enjoy 5 dishes.",
+      "badge": "Top Rated",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

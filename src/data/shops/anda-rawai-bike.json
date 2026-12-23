@@ -1,0 +1,67 @@
+{
+  "slug": "anda-rawai-bike",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "day",
+  "unitLabelTh": "วัน",
+  "name": "Anda Rawai Motorbike Rentals",
+  "nameEn": "Anda Rawai — Phuket Scooter & Big Bike Rental",
+  "tagline": "Clean, serviced scooters delivered directly to Rawai, Nai Harn, Chalong, Kata & Karon — calculate exact day rate & book on WhatsApp.",
+  "categoryLabel": "Motorbike Rental • Rawai Phuket",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Rawai / Chalong / Kata / Karon, Phuket, Thailand",
+  "district": "Rawai • Chalong • Phuket",
+  "openHours": "Daily 08:00 – 20:00",
+  "contactEmail": "anda.rawai.bike@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Anda Rawai Bike (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Free Delivery to Rawai & Chalong",
+    "2 Clean Helmets + Phone Mount",
+    "Transparent Daily/Weekly Rates",
+    "Instant WhatsApp Delivery Pin"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "arb-click",
+      "name": "Honda Click 125i / 160i (Per Day)",
+      "subtitle": "Reliable daily commuter for Rawai, Nai Harn & Kata beaches",
+      "priceWeekday": 300,
+      "priceWeekend": 300,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "Freshly serviced engine & brakes",
+        "2 sanitized helmets + phone holder included",
+        "Discounted 7-day & 30-day expat rates"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "arb-pcx",
+      "name": "Honda PCX 160 / ADV 160 / NMAX (Per Day)",
+      "subtitle": "Maximum comfort for 2-up rides over Phuket coastal hills",
+      "priceWeekday": 450,
+      "priceWeekend": 450,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "Keyless start, ABS & huge under-seat storage",
+        "Direct villa or hotel delivery",
+        "Easy cash deposit + passport photo"
+      ],
+      "recommended": false
+    }
+  ]
+}

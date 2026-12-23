@@ -1,0 +1,85 @@
+{
+  "slug": "roastery-village-samui",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Roastery Village Koh Samui",
+  "nameEn": "Roastery Village — Bophut Specialty Coffee Roaster",
+  "tagline": "Freshly roasted Thai & international specialty coffee beans in Bophut, Koh Samui — order retail bags or café wholesale via WhatsApp.",
+  "categoryLabel": "Specialty Roastery • Koh Samui",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Bophut, Koh Samui, Surat Thani, Thailand",
+  "district": "Bophut • Koh Samui",
+  "openHours": "Mon–Sat 08:30 – 17:30",
+  "phone": "+66 98 425 4194",
+  "whatsappNumber": "+66984254194",
+  "contactEmail": "bd.roastery@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Roastery Village Samui (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Direct Bean Orders via WhatsApp",
+    "Instant PromptPay QR Checkout",
+    "Update Roast Stock via Google Sheets"
+  ],
+  "items": [
+    {
+      "id": "rv-1",
+      "category": "Roasted Beans",
+      "name": "Samui Signature Espresso Blend (500g)",
+      "price": 590,
+      "description": "Balanced dark chocolate, roasted almond & caramel sweetness — built for espresso & milk drinks.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true,
+      "optionGroups": [
+        {
+          "name": "Grind",
+          "required": true,
+          "choices": [
+            {
+              "label": "Whole Beans",
+              "priceDelta": 0
+            },
+            {
+              "label": "Espresso Fine",
+              "priceDelta": 0
+            },
+            {
+              "label": "Pour Over / Drip",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rv-2",
+      "category": "Single Origin",
+      "name": "Northern Thailand Doi Pangkhon Washed (250g)",
+      "price": 340,
+      "description": "Bright citrus, honey sweetness & crisp floral aroma roasted in Koh Samui.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Local Origin",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "rv-3",
+      "category": "Wholesale B2B",
+      "name": "Café / Resort Wholesale Trial Pack (3 kg)",
+      "price": 2490,
+      "description": "Fresh roasted wholesale beans with island delivery across Koh Samui & Phuket.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

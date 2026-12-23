@@ -1,0 +1,67 @@
+{
+  "slug": "mango-scooter-cnx",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "day",
+  "unitLabelTh": "วัน",
+  "name": "Mango Scooter Rental",
+  "nameEn": "Mango Scooter Rental — Chiang Mai",
+  "tagline": "Trusted Chiang Mai scooter rental for Old City, Doi Suthep & Samoeng Loop — transparent daily rates & instant WhatsApp booking.",
+  "categoryLabel": "Scooter Rental • Chiang Mai",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Chiang Mai City, Thailand",
+  "district": "Chiang Mai • Thailand",
+  "openHours": "Daily 08:30 – 19:00",
+  "contactEmail": "mangoscooterrental@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Mango Scooter CNX (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Well-Maintained Late-Model Fleet",
+    "Free Clean Helmets & Phone Mount",
+    "Great for Doi Suthep & Pai Trips",
+    "PromptPay & Cash Accepted"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "msc-scoopy",
+      "name": "Honda Scoopy / Click 125i (Per Day)",
+      "subtitle": "Easy city riding around Old City & Nimman",
+      "priceWeekday": 250,
+      "priceWeekend": 250,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "2 sanitized helmets + phone holder",
+        "Free basic roadside support in Chiang Mai",
+        "Weekly & monthly nomad deals"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "msc-adv",
+      "name": "Honda PCX 160 / ADV 160 (Per Day)",
+      "subtitle": "Extra torque & stability for mountain loops & Doi Inthanon",
+      "priceWeekday": 400,
+      "priceWeekend": 400,
+      "maxGuests": 2,
+      "extraGuestFee": 0,
+      "depositPercent": 20,
+      "highlights": [
+        "Strong hill-climbing power & ABS brakes",
+        "Spacious trunk for rain gear & daypacks",
+        "Quick WhatsApp reservation"
+      ],
+      "recommended": false
+    }
+  ]
+}

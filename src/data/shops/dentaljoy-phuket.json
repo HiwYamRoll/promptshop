@@ -1,0 +1,71 @@
+{
+  "slug": "dentaljoy-phuket",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "DentalJoy Phuket",
+  "nameEn": "DentalJoy — Patong Beach Dental Studio",
+  "tagline": "Gentle, transparent-pricing dental clinic for travelers & expats in Patong — book whitening, crowns, or checkups via WhatsApp.",
+  "categoryLabel": "Expat Dental Studio • Patong",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Patong Beach, Phuket, Thailand",
+  "district": "Patong Beach • Phuket",
+  "openHours": "Daily 10:00 – 19:30",
+  "phone": "+66 99 374 5562",
+  "whatsappNumber": "+66993745562",
+  "contactEmail": "dentaljoyphuket2016@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "DentalJoy Phuket (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:00 – 14:30",
+    "15:00 – 16:30",
+    "17:30 – 19:00"
+  ],
+  "highlights": [
+    "Transparent THB Rate Menu",
+    "Fast WhatsApp Appointment Slots",
+    "Bilingual EN / TH Ready"
+  ],
+  "items": [
+    {
+      "id": "dj-1",
+      "category": "Hygiene & Care",
+      "name": "Airflow Polishing + Ultrasonic Scaling",
+      "price": 1600,
+      "durationMinutes": 45,
+      "description": "Painless stain removal ideal before holiday photos.",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dj-2",
+      "category": "Whitening",
+      "name": "In-Clinic LED Teeth Whitening",
+      "price": 5900,
+      "durationMinutes": 60,
+      "description": "Fast, gentle whitening performed by licensed cosmetic dentists.",
+      "badge": "Holiday Deal",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dj-3",
+      "category": "Restorative",
+      "name": "Zirconia Crown / Composite Bonding Consult",
+      "price": 0,
+      "durationMinutes": 30,
+      "description": "Same-week turnaround options designed around your Phuket flight schedule.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

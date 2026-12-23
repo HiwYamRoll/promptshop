@@ -1,0 +1,69 @@
+{
+  "slug": "pattaya-elephant-sanctuary",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "tour",
+  "unitLabelTh": "ทริป",
+  "name": "Pattaya Elephant Sanctuary",
+  "nameEn": "Pattaya Elephant Sanctuary — Ethical Program",
+  "tagline": "Pattaya first ethical rescued elephant sanctuary — observe, feed & walk peacefully with retired elephants. Direct 0%-commission booking.",
+  "categoryLabel": "Ethical Sanctuary • Pattaya",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Pattaya, Chonburi (Complimentary pickup from Pattaya & Jomtien hotels)",
+  "district": "Pattaya • Chonburi",
+  "openHours": "Morning 08:30–12:30 • Afternoon 13:30–17:30",
+  "phone": "+66 98 145 5500",
+  "whatsappNumber": "+66981455500",
+  "contactEmail": "pattayaelephantsanctuary@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Pattaya Elephant Sanctuary (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A1E",
+    "accent": "#2E7D32",
+    "surface": "#F5F8F5",
+    "ink": "#132A1E"
+  },
+  "highlights": [
+    "100% Hands-Off / Ethical Standard",
+    "Free Pattaya & Jomtien Hotel Pickup",
+    "Live Family/Group Price Calculator",
+    "Instant WhatsApp Seat Confirmation"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pes-half",
+      "name": "Half-Day Ethical Sanctuary Visit (Adult)",
+      "subtitle": "Morning or Afternoon — welcome briefing, feeding & treetop walkway",
+      "priceWeekday": 2500,
+      "priceWeekend": 2500,
+      "maxGuests": 1,
+      "extraGuestFee": 2500,
+      "depositPercent": 30,
+      "highlights": [
+        "Observe rescued elephants roaming freely in forest habitat",
+        "Vegetarian Thai buffet lunch & tropical fruits included",
+        "Free round-trip Pattaya hotel transport"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pes-feed",
+      "name": "Feed & Observe Program (90 Minutes)",
+      "subtitle": "Ideal for families with young kids or tight schedules",
+      "priceWeekday": 1200,
+      "priceWeekend": 1200,
+      "maxGuests": 1,
+      "extraGuestFee": 1200,
+      "depositPercent": 30,
+      "highlights": [
+        "Prepare fresh fruit baskets & feed elephants safely",
+        "Educational guided walk with sanctuary team",
+        "Direct booking — zero third-party markup"
+      ],
+      "recommended": false
+    }
+  ]
+}
