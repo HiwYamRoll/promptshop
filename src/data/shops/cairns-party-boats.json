@@ -1,0 +1,67 @@
+{
+  "slug": "cairns-party-boats",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "cruise",
+  "name": "Cairns Party Boats",
+  "nameEn": "Cairns Party Boats",
+  "tagline": "Private Birthdays, Bucks/Hens & Corporate Harbour Cruises — Instant Quote",
+  "taglineEn": "Private Birthdays, Bucks/Hens & Corporate Harbour Cruises — Instant Quote",
+  "categoryLabel": "Private Party & Sunset Cruises",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cairns Inlet, QLD, AU",
+  "district": "Cairns Inlet, QLD, AU",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "61418184646",
+  "contactEmail": "info@cairnspartyboats.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cairns-party-boats-pkg-1",
+      "name": "3-Hour Private Harbour Sunset Cruise",
+      "nameEn": "3-Hour Private Harbour Sunset Cruise",
+      "subtitle": "Captain, stereo, Eskies & BBQ option (up to 25)",
+      "priceWeekday": 1190,
+      "priceWeekend": 1390,
+      "maxGuests": 25,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, stereo, Eskies & BBQ option (up to 25)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "cairns-party-boats-pkg-2",
+      "name": "4-Hour Deluxe Party Boat Hire",
+      "nameEn": "4-Hour Deluxe Party Boat Hire",
+      "subtitle": "Evening skyline route + custom beverage setup",
+      "priceWeekday": 1590,
+      "priceWeekend": 1850,
+      "maxGuests": 35,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Evening skyline route + custom beverage setup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

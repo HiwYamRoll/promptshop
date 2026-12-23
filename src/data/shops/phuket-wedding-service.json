@@ -1,0 +1,70 @@
+{
+  "slug": "phuket-wedding-service",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "package",
+  "name": "Phuket Wedding Service",
+  "nameEn": "Phuket Wedding Service",
+  "tagline": "Tailor-Made Beach & Resort Weddings — Direct Package Estimator",
+  "taglineEn": "Tailor-Made Beach & Resort Weddings — Direct Package Estimator",
+  "categoryLabel": "Island Weddings & Events",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket, Krabi & Samui",
+  "district": "Phuket, Krabi & Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66635968572",
+  "contactEmail": "info@phuketweddingservice.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Phuket Wedding Service (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "phuket-wedding-service-pkg-1",
+      "name": "Classic Beach Symbolic Ceremony",
+      "nameEn": "Classic Beach Symbolic Ceremony",
+      "subtitle": "Gazebo florals, bouquet, sound & coordinator",
+      "priceWeekday": 45000,
+      "priceWeekend": 52000,
+      "maxGuests": 20,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Gazebo florals, bouquet, sound & coordinator",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "phuket-wedding-service-pkg-2",
+      "name": "Luxury Resort Reception & Production",
+      "nameEn": "Luxury Resort Reception & Production",
+      "subtitle": "Full event planning, lighting & entertainment",
+      "priceWeekday": 129000,
+      "priceWeekend": 149000,
+      "maxGuests": 50,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full event planning, lighting & entertainment",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#4A1D33",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

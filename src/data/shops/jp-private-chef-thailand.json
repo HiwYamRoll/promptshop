@@ -1,0 +1,70 @@
+{
+  "slug": "jp-private-chef-thailand",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "event",
+  "name": "JP Private Chef Services",
+  "nameEn": "JP Private Chef Services",
+  "tagline": "Fine Dining, Villa BBQs & Weekly Meal Prep in Phuket, Samui & Bangkok",
+  "taglineEn": "Fine Dining, Villa BBQs & Weekly Meal Prep in Phuket, Samui & Bangkok",
+  "categoryLabel": "In-Villa Private Chef",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "Phuket, Koh Samui & Bangkok",
+  "district": "Phuket, Koh Samui & Bangkok",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "19177768203",
+  "contactEmail": "jpfinefoods@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "JP Private Chef Services (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "jp-private-chef-thailand-pkg-1",
+      "name": "Private Villa Seafood BBQ Dinner (Up to 8)",
+      "nameEn": "Private Villa Seafood BBQ Dinner (Up to 8)",
+      "subtitle": "Fresh local catch, chef team, setup & full cleanup",
+      "priceWeekday": 14900,
+      "priceWeekend": 17900,
+      "maxGuests": 8,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Fresh local catch, chef team, setup & full cleanup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "jp-private-chef-thailand-pkg-2",
+      "name": "5-Course Fine Dining Chef Experience (Up to 6)",
+      "nameEn": "5-Course Fine Dining Chef Experience (Up to 6)",
+      "subtitle": "Custom tasting menu cooked live in your villa",
+      "priceWeekday": 18500,
+      "priceWeekend": 21500,
+      "maxGuests": 6,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom tasting menu cooked live in your villa",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#C87D32",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

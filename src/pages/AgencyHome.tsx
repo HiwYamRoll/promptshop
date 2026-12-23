@@ -280,7 +280,14 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
               onClick={() => onNavigate('#/free-qr')}
               className="hover:text-[#0B2923]"
             >
-              {isEn ? 'Free QR Standee' : 'แจกฟรี: ป้าย QR พร้อมเพย์'}
+              {isEn ? 'Free QR Standee' : 'ป้าย QR ฟรี'}
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigate('#/gp-calc')}
+              className="hover:text-[#0B2923]"
+            >
+              {isEn ? 'GP Calculator' : 'คำนวณ GP ฟรี'}
             </button>
             <a href="#pricing" className="hover:text-[#0B2923]">
               {isEn ? 'Pricing' : 'แพ็กเกจราคา'}
@@ -1160,6 +1167,14 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
             className="underline hover:text-emerald-600"
           >
             {isEn ? 'Free PromptPay QR Standee' : 'ทำป้าย QR พร้อมเพย์ฟรี'}
+          </button>
+          <span>•</span>
+          <button
+            type="button"
+            onClick={() => onNavigate('#/gp-calc')}
+            className="underline hover:text-emerald-600"
+          >
+            {isEn ? 'GP & OTA Calculator' : 'คำนวณค่า GP / OTA ฟรี'}
           </button>
           <span>•</span>
           <button

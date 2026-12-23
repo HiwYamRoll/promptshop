@@ -1,0 +1,67 @@
+{
+  "slug": "beyond-africa-capetown",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "tour",
+  "name": "Private Tours Cape Town",
+  "nameEn": "Private Tours Cape Town",
+  "tagline": "Tailor-Made Cape Peninsula, Winelands & Luxury Safari Tours — Book Direct",
+  "taglineEn": "Tailor-Made Cape Peninsula, Winelands & Luxury Safari Tours — Book Direct",
+  "categoryLabel": "Cape Town Wine & Safari Tours",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cape Town, South Africa",
+  "district": "Cape Town, South Africa",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "27784714852",
+  "contactEmail": "res@privatetourscapetown.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "beyond-africa-capetown-pkg-1",
+      "name": "Private Cape Peninsula & Penguins Tour (1-6)",
+      "nameEn": "Private Cape Peninsula & Penguins Tour (1-6)",
+      "subtitle": "Chapmans Peak, Cape Point & Boulders Beach",
+      "priceWeekday": 320,
+      "priceWeekend": 360,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Chapmans Peak, Cape Point & Boulders Beach",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "beyond-africa-capetown-pkg-2",
+      "name": "Private Stellenbosch & Franschhoek Wine Day",
+      "nameEn": "Private Stellenbosch & Franschhoek Wine Day",
+      "subtitle": "3 boutique estates + cellar tasting guide",
+      "priceWeekday": 340,
+      "priceWeekend": 380,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "3 boutique estates + cellar tasting guide",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

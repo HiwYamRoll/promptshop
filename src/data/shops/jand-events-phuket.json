@@ -1,0 +1,69 @@
+{
+  "slug": "jand-events-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "event",
+  "name": "JAND Events Thailand",
+  "nameEn": "JAND Events Thailand",
+  "tagline": "Full-Scale Corporate Retreats, Private Parties & Event Catering in Phuket",
+  "taglineEn": "Full-Scale Corporate Retreats, Private Parties & Event Catering in Phuket",
+  "categoryLabel": "MICE, Corporate & Weddings",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket & Koh Samui",
+  "district": "Phuket & Koh Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@jandevents.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "JAND Events Thailand (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "jand-events-phuket-pkg-1",
+      "name": "Corporate Gala / Sound & Lighting Package",
+      "nameEn": "Corporate Gala / Sound & Lighting Package",
+      "subtitle": "AV production, stage design & event directors",
+      "priceWeekday": 95000,
+      "priceWeekend": 115000,
+      "maxGuests": 50,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "AV production, stage design & event directors",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "jand-events-phuket-pkg-2",
+      "name": "Bespoke Private Villa Party Production",
+      "nameEn": "Bespoke Private Villa Party Production",
+      "subtitle": "Catering, bars, DJ & custom lighting",
+      "priceWeekday": 79000,
+      "priceWeekend": 95000,
+      "maxGuests": 35,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Catering, bars, DJ & custom lighting",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "magic-day-samui",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "setup",
+  "name": "Magic Day Romantic Samui",
+  "nameEn": "Magic Day Romantic Samui",
+  "tagline": "Beach Proposals, Romantic Dinners & Villa Ceremonies — Direct WhatsApp Quote",
+  "taglineEn": "Beach Proposals, Romantic Dinners & Villa Ceremonies — Direct WhatsApp Quote",
+  "categoryLabel": "Proposals & Beach Weddings",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Koh Samui & Phuket",
+  "district": "Koh Samui & Phuket",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66943650301",
+  "contactEmail": "samui.magicday@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Magic Day Romantic Samui (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "magic-day-samui-pkg-1",
+      "name": "Sunset Beach Marriage Proposal Setup",
+      "nameEn": "Sunset Beach Marriage Proposal Setup",
+      "subtitle": "Floral heart, fairy lights, photographer & champagne",
+      "priceWeekday": 19500,
+      "priceWeekend": 22500,
+      "maxGuests": 2,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Floral heart, fairy lights, photographer & champagne",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "magic-day-samui-pkg-2",
+      "name": "Private Villa Ceremony & Dinner Package",
+      "nameEn": "Private Villa Ceremony & Dinner Package",
+      "subtitle": "Decor, celebrant, makeup & private chef dinner",
+      "priceWeekday": 69000,
+      "priceWeekend": 79000,
+      "maxGuests": 16,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Decor, celebrant, makeup & private chef dinner",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#4A1D33",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

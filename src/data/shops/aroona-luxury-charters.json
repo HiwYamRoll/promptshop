@@ -1,0 +1,66 @@
+{
+  "slug": "aroona-luxury-charters",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Aroona Luxury Boat Charters",
+  "nameEn": "Aroona Luxury Boat Charters",
+  "tagline": "Bespoke Private Yacht Expeditions on the Great Barrier Reef — Direct Quote",
+  "taglineEn": "Bespoke Private Yacht Expeditions on the Great Barrier Reef — Direct Quote",
+  "categoryLabel": "Superyacht Reef Expeditions",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cairns & Port Douglas, AU",
+  "district": "Cairns & Port Douglas, AU",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "carol@aroonalbc.com.au",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "aroona-luxury-charters-pkg-1",
+      "name": "Private Luxury Reef Day Expedition",
+      "nameEn": "Private Luxury Reef Day Expedition",
+      "subtitle": "Tailored diving, snorkeling & onboard chef",
+      "priceWeekday": 3900,
+      "priceWeekend": 4400,
+      "maxGuests": 8,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Tailored diving, snorkeling & onboard chef",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "aroona-luxury-charters-pkg-2",
+      "name": "Multi-Day Outer Reef Liveaboard Charter",
+      "nameEn": "Multi-Day Outer Reef Liveaboard Charter",
+      "subtitle": "Exclusive yacht buyout with full crew",
+      "priceWeekday": 12500,
+      "priceWeekend": 13900,
+      "maxGuests": 8,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Exclusive yacht buyout with full crew",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

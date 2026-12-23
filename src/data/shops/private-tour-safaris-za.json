@@ -1,0 +1,67 @@
+{
+  "slug": "private-tour-safaris-za",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "tour",
+  "name": "Private Tour Safaris Cape Town",
+  "nameEn": "Private Tour Safaris Cape Town",
+  "tagline": "Table Mountain, Exclusive Wine Estates & Big 5 Safari Extensions — Direct Quote",
+  "taglineEn": "Table Mountain, Exclusive Wine Estates & Big 5 Safari Extensions — Direct Quote",
+  "categoryLabel": "Private Safaris & Winelands",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cape Town, South Africa",
+  "district": "Cape Town, South Africa",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "27828492923",
+  "contactEmail": "info@privatetoursafaris.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "private-tour-safaris-za-pkg-1",
+      "name": "Full-Day Private Big 5 Safari Transfer & Drive",
+      "nameEn": "Full-Day Private Big 5 Safari Transfer & Drive",
+      "subtitle": "Door-to-door Cape Town pickup + game drive",
+      "priceWeekday": 490,
+      "priceWeekend": 550,
+      "maxGuests": 4,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Door-to-door Cape Town pickup + game drive",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "private-tour-safaris-za-pkg-2",
+      "name": "Private Table Mountain + Winelands Combo",
+      "nameEn": "Private Table Mountain + Winelands Combo",
+      "subtitle": "Custom pace with licensed South African guide",
+      "priceWeekday": 360,
+      "priceWeekend": 410,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom pace with licensed South African guide",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "wedding-boutique-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "package",
+  "name": "Wedding Boutique Phuket",
+  "nameEn": "Wedding Boutique Phuket",
+  "tagline": "Bespoke Beach & Luxury Villa Weddings in Phuket & Samui — Instant Consultation",
+  "taglineEn": "Bespoke Beach & Luxury Villa Weddings in Phuket & Samui — Instant Consultation",
+  "categoryLabel": "Destination Wedding Planner",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket & Koh Samui",
+  "district": "Phuket & Koh Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66621413979",
+  "contactEmail": "weddingboutiquephuket@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Wedding Boutique Phuket (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "wedding-boutique-phuket-pkg-1",
+      "name": "Intimate Beachfront Elopement Package",
+      "nameEn": "Intimate Beachfront Elopement Package",
+      "subtitle": "Floral arch, celebrant, photographer & bouquet",
+      "priceWeekday": 49000,
+      "priceWeekend": 59000,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Floral arch, celebrant, photographer & bouquet",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "wedding-boutique-phuket-pkg-2",
+      "name": "Full Villa Wedding Styling & Coordination",
+      "nameEn": "Full Villa Wedding Styling & Coordination",
+      "subtitle": "Planning, decor, catering & live music",
+      "priceWeekday": 149000,
+      "priceWeekend": 179000,
+      "maxGuests": 40,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Planning, decor, catering & live music",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#4A1D33",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

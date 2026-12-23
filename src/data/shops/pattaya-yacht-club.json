@@ -1,0 +1,70 @@
+{
+  "slug": "pattaya-yacht-club",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Pattaya Yacht Club",
+  "nameEn": "Pattaya Yacht Club",
+  "tagline": "Bespoke Sunset Yacht Cruises & Island Trips in Pattaya — Book Direct",
+  "taglineEn": "Bespoke Sunset Yacht Cruises & Island Trips in Pattaya — Book Direct",
+  "categoryLabel": "Private Yacht Club",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Pattaya, Chonburi",
+  "district": "Pattaya, Chonburi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66957898926",
+  "contactEmail": "pattayayachtclubth@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Pattaya Yacht Club (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pattaya-yacht-club-pkg-1",
+      "name": "4-Hour Sunset Cruise (Up to 10 Guests)",
+      "nameEn": "4-Hour Sunset Cruise (Up to 10 Guests)",
+      "subtitle": "Bluetooth audio, refreshments & snorkel gear",
+      "priceWeekday": 16500,
+      "priceWeekend": 19500,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Bluetooth audio, refreshments & snorkel gear",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pattaya-yacht-club-pkg-2",
+      "name": "Full-Day VIP Island Hopping Charter",
+      "nameEn": "Full-Day VIP Island Hopping Charter",
+      "subtitle": "Private marina pickup + custom BBQ catering option",
+      "priceWeekday": 28900,
+      "priceWeekend": 33900,
+      "maxGuests": 12,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private marina pickup + custom BBQ catering option",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

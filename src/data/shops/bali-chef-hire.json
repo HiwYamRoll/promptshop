@@ -1,0 +1,67 @@
+{
+  "slug": "bali-chef-hire",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "event",
+  "name": "Bali Chef & Bar Hire",
+  "nameEn": "Bali Chef & Bar Hire",
+  "tagline": "Seminyak Villa Private Chefs, Cocktail Bars & Milestone Celebrations — Direct Quote",
+  "taglineEn": "Seminyak Villa Private Chefs, Cocktail Bars & Milestone Celebrations — Direct Quote",
+  "categoryLabel": "Bali Events, Chef & Bar",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "Seminyak & Canggu, Bali",
+  "district": "Seminyak & Canggu, Bali",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "6281238566812",
+  "contactEmail": "info@balichefhire.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "bali-chef-hire-pkg-1",
+      "name": "Private Villa Chef + Waitstaff Dinner (Up to 10)",
+      "nameEn": "Private Villa Chef + Waitstaff Dinner (Up to 10)",
+      "subtitle": "Full service dinner setup for holiday villas",
+      "priceWeekday": 420,
+      "priceWeekend": 480,
+      "maxGuests": 10,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Full service dinner setup for holiday villas",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "bali-chef-hire-pkg-2",
+      "name": "Villa Cocktail Bartender & Canapes Night",
+      "nameEn": "Villa Cocktail Bartender & Canapes Night",
+      "subtitle": "Custom drink list, glassware & bar setup",
+      "priceWeekday": 350,
+      "priceWeekend": 410,
+      "maxGuests": 15,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom drink list, glassware & bar setup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#C87D32",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

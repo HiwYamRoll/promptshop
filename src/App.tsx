@@ -1,16 +1,50 @@
-import { useCallback, useEffect, useState } from 'react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
 import { getShopBySlugSync, loadShopBySlug } from './data/shops';
 import type { ShopConfig } from './lib/site-schema';
 import { AgencyHome } from './pages/AgencyHome';
-import { LiveSandboxPage } from './pages/LiveSandboxPage';
-import { VerticalLanding, type VerticalKind } from './pages/VerticalLanding';
-import { SalesDeckPage } from './pages/SalesDeckPage';
-import { CafeMenuTemplate } from './templates/CafeMenuTemplate';
-import { ClinicSalonTemplate } from './templates/ClinicSalonTemplate';
-import { SalePageTemplate } from './templates/SalePageTemplate';
-import { FreeQrStandeePage } from './tools/FreeQrStandeePage';
-import { QrPosterPage } from './tools/QrPosterPage';
-import { InvoiceGenerator } from './tools/InvoiceGenerator';
+import type { VerticalKind } from './pages/VerticalLanding';
+
+const LiveSandboxPage = lazy(() =>
+  import('./pages/LiveSandboxPage').then((m) => ({ default: m.LiveSandboxPage })),
+);
+const VerticalLanding = lazy(() =>
+  import('./pages/VerticalLanding').then((m) => ({ default: m.VerticalLanding })),
+);
+const SalesDeckPage = lazy(() =>
+  import('./pages/SalesDeckPage').then((m) => ({ default: m.SalesDeckPage })),
+);
+const CafeMenuTemplate = lazy(() =>
+  import('./templates/CafeMenuTemplate').then((m) => ({ default: m.CafeMenuTemplate })),
+);
+const ClinicSalonTemplate = lazy(() =>
+  import('./templates/ClinicSalonTemplate').then((m) => ({ default: m.ClinicSalonTemplate })),
+);
+const SalePageTemplate = lazy(() =>
+  import('./templates/SalePageTemplate').then((m) => ({ default: m.SalePageTemplate })),
+);
+const FreeQrStandeePage = lazy(() =>
+  import('./tools/FreeQrStandeePage').then((m) => ({ default: m.FreeQrStandeePage })),
+);
+const GpCalculatorPage = lazy(() =>
+  import('./tools/GpCalculatorPage').then((m) => ({ default: m.GpCalculatorPage })),
+);
+const QrPosterPage = lazy(() =>
+  import('./tools/QrPosterPage').then((m) => ({ default: m.QrPosterPage })),
+);
+const InvoiceGenerator = lazy(() =>
+  import('./tools/InvoiceGenerator').then((m) => ({ default: m.InvoiceGenerator })),
+);
+
+function RouteSpinner() {
+  return (
+    <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] text-[#0B2923]">
+      <div className="text-center">
+        <div className="mx-auto h-9 w-9 animate-spin rounded-full border-2 border-emerald-200 border-t-[#059669]" />
+        <p className="mt-3 text-xs font-semibold text-slate-500">Loading storefront...</p>
+      </div>
+    </div>
+  );
+}
 
 function parseHashRoute(hash: string): {
   route:
@@ -22,6 +56,7 @@ function parseHashRoute(hash: string): {
     | 'clinic'
     | 'try'
     | 'free-qr'
+    | 'gp-calc'
     | 'deck'
     | 'shop'
     | 'poster'
@@ -37,6 +72,7 @@ function parseHashRoute(hash: string): {
   if (clean === 'clinic' || clean === 'salon' || clean === 'spa') return { route: 'clinic' };
   if (clean === 'try' || clean === 'builder' || clean === 'sandbox') return { route: 'try' };
   if (clean === 'free-qr' || clean === 'qr' || clean === 'standee') return { route: 'free-qr' };
+  if (clean === 'gp-calc' || clean === 'gp' || clean === 'calculator') return { route: 'gp-calc' };
   if (clean === 'deck' || clean === 'brochure') return { route: 'deck' };
   if (clean === 'invoice') return { route: 'invoice' };
   if (clean.startsWith('s/')) {
@@ -109,15 +145,35 @@ export function App() {
   }, []);
 
   if (parsed.route === 'invoice') {
-    return <InvoiceGenerator onNavigate={navigate} />;
+    return (
+      <Suspense fallback={<RouteSpinner />}>
+        <InvoiceGenerator onNavigate={navigate} />
+      </Suspense>
+    );
   }
 
   if (parsed.route === 'free-qr') {
-    return <FreeQrStandeePage onNavigate={navigate} />;
+    return (
+      <Suspense fallback={<RouteSpinner />}>
+        <FreeQrStandeePage onNavigate={navigate} />
+      </Suspense>
+    );
+  }
+
+  if (parsed.route === 'gp-calc') {
+    return (
+      <Suspense fallback={<RouteSpinner />}>
+        <GpCalculatorPage onNavigate={navigate} />
+      </Suspense>
+    );
   }
 
   if (parsed.route === 'try') {
-    return <LiveSandboxPage onNavigate={navigate} />;
+    return (
+      <Suspense fallback={<RouteSpinner />}>
+        <LiveSandboxPage onNavigate={navigate} />
+      </Suspense>
+    );
   }
 
   if (
@@ -127,41 +183,43 @@ export function App() {
     parsed.route === 'clinic'
   ) {
     return (
-      <VerticalLanding
-        key={parsed.route}
-        vertical={parsed.route as VerticalKind}
-        onNavigate={navigate}
-      />
+      <Suspense fallback={<RouteSpinner />}>
+        <VerticalLanding
+          key={parsed.route}
+          vertical={parsed.route as VerticalKind}
+          onNavigate={navigate}
+        />
+      </Suspense>
     );
   }
 
   if (parsed.route === 'deck') {
-    return <SalesDeckPage onNavigate={navigate} />;
+    return (
+      <Suspense fallback={<RouteSpinner />}>
+        <SalesDeckPage onNavigate={navigate} />
+      </Suspense>
+    );
   }
 
   if ((parsed.route === 'poster' || parsed.route === 'shop') && slug) {
     if (loadingSlug === slug) {
-      return (
-        <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] text-[#0B2923]">
-          <div className="text-center">
-            <div className="mx-auto h-9 w-9 animate-spin rounded-full border-2 border-emerald-200 border-t-[#059669]" />
-            <p className="mt-3 text-xs font-semibold text-slate-500">Loading storefront...</p>
-          </div>
-        </div>
-      );
+      return <RouteSpinner />;
     }
 
     if (loadedShop && loadedShop.slug === slug) {
-      if (parsed.route === 'poster') {
-        return <QrPosterPage shop={loadedShop} onNavigate={navigate} />;
-      }
-      if (loadedShop.template === 'cafe-menu') {
-        return <CafeMenuTemplate shop={loadedShop} onNavigate={navigate} />;
-      }
-      if (loadedShop.template === 'clinic-salon') {
-        return <ClinicSalonTemplate shop={loadedShop} onNavigate={navigate} />;
-      }
-      return <SalePageTemplate shop={loadedShop} onNavigate={navigate} />;
+      return (
+        <Suspense fallback={<RouteSpinner />}>
+          {parsed.route === 'poster' ? (
+            <QrPosterPage shop={loadedShop} onNavigate={navigate} />
+          ) : loadedShop.template === 'cafe-menu' ? (
+            <CafeMenuTemplate shop={loadedShop} onNavigate={navigate} />
+          ) : loadedShop.template === 'clinic-salon' ? (
+            <ClinicSalonTemplate shop={loadedShop} onNavigate={navigate} />
+          ) : (
+            <SalePageTemplate shop={loadedShop} onNavigate={navigate} />
+          )}
+        </Suspense>
+      );
     }
   }
 

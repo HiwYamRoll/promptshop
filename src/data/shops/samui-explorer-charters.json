@@ -1,0 +1,70 @@
+{
+  "slug": "samui-explorer-charters",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Samui Explorer Boat Charters",
+  "nameEn": "Samui Explorer Boat Charters",
+  "tagline": "Private Power Catamarans, Yachts & Speedboats in Koh Samui — Book Direct",
+  "taglineEn": "Private Power Catamarans, Yachts & Speedboats in Koh Samui — Book Direct",
+  "categoryLabel": "Koh Samui Private Boats",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui, Surat Thani",
+  "district": "Koh Samui, Surat Thani",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66890273827",
+  "contactEmail": "info@samuiislandexplorer.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Samui Explorer Boat Charters (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "samui-explorer-charters-pkg-1",
+      "name": "Koh Madsum (Pig Island) Half-Day Private",
+      "nameEn": "Koh Madsum (Pig Island) Half-Day Private",
+      "subtitle": "Captain, snorkel equipment & refreshments (1-8 pax)",
+      "priceWeekday": 14900,
+      "priceWeekend": 17500,
+      "maxGuests": 8,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, snorkel equipment & refreshments (1-8 pax)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "samui-explorer-charters-pkg-2",
+      "name": "Full-Day Koh Tao & Nang Yuan Charter",
+      "nameEn": "Full-Day Koh Tao & Nang Yuan Charter",
+      "subtitle": "Private high-speed boat + lunch stop",
+      "priceWeekday": 32900,
+      "priceWeekend": 37900,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private high-speed boat + lunch stop",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

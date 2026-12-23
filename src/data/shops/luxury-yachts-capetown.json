@@ -1,0 +1,67 @@
+{
+  "slug": "luxury-yachts-capetown",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Luxury Yacht Charters Cape Town",
+  "nameEn": "Luxury Yacht Charters Cape Town",
+  "tagline": "Private Atlantic Seaboard Catamaran & Sunset Yacht Charters — Direct Booking",
+  "taglineEn": "Private Atlantic Seaboard Catamaran & Sunset Yacht Charters — Direct Booking",
+  "categoryLabel": "V&A Waterfront Yacht Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "V&A Waterfront, Cape Town",
+  "district": "V&A Waterfront, Cape Town",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "27213009557",
+  "contactEmail": "info@luxuryyachtcharters.co.za",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "luxury-yachts-capetown-pkg-1",
+      "name": "Private 2-Hour Sunset Clifton Yacht Cruise",
+      "nameEn": "Private 2-Hour Sunset Clifton Yacht Cruise",
+      "subtitle": "Table Mountain backdrop + crew & sparkling wine",
+      "priceWeekday": 450,
+      "priceWeekend": 520,
+      "maxGuests": 12,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Table Mountain backdrop + crew & sparkling wine",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "luxury-yachts-capetown-pkg-2",
+      "name": "Half-Day Luxury Atlantic Catamaran Charter",
+      "nameEn": "Half-Day Luxury Atlantic Catamaran Charter",
+      "subtitle": "Skippered yacht for events & group celebrations",
+      "priceWeekday": 890,
+      "priceWeekend": 1050,
+      "maxGuests": 20,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Skippered yacht for events & group celebrations",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

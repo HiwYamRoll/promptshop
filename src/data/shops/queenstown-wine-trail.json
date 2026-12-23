@@ -1,0 +1,67 @@
+{
+  "slug": "queenstown-wine-trail",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "tour",
+  "name": "Queenstown Wine Trail & Tours",
+  "nameEn": "Queenstown Wine Trail & Tours",
+  "tagline": "Bespoke Private Wine Tours & Luxury Driver Hire in Queenstown — 0% OTA Fee",
+  "taglineEn": "Bespoke Private Wine Tours & Luxury Driver Hire in Queenstown — 0% OTA Fee",
+  "categoryLabel": "Private Central Otago Wine Tours",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Queenstown, New Zealand",
+  "district": "Queenstown, New Zealand",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "6421858998",
+  "contactEmail": "info@queenstownwinetrail.co.nz",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "queenstown-wine-trail-pkg-1",
+      "name": "Private Boutique Wine Tour (Up to 6 Guests)",
+      "nameEn": "Private Boutique Wine Tour (Up to 6 Guests)",
+      "subtitle": "Gibbston & Bannockburn tastings + hotel pickup",
+      "priceWeekday": 690,
+      "priceWeekend": 790,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Gibbston & Bannockburn tastings + hotel pickup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "queenstown-wine-trail-pkg-2",
+      "name": "Private Full-Day Scenic & Winery Charter",
+      "nameEn": "Private Full-Day Scenic & Winery Charter",
+      "subtitle": "Dedicated luxury vehicle & local wine guide",
+      "priceWeekday": 980,
+      "priceWeekend": 1120,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Dedicated luxury vehicle & local wine guide",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#C87D32",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

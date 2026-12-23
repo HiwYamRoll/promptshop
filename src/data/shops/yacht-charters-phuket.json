@@ -1,0 +1,70 @@
+{
+  "slug": "yacht-charters-phuket",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Yacht Charters Co. Phuket",
+  "nameEn": "Yacht Charters Co. Phuket",
+  "tagline": "Private Motor Yachts & Sailing Catamarans from Ao Po Marina — 0% Broker Fee",
+  "taglineEn": "Private Motor Yachts & Sailing Catamarans from Ao Po Marina — 0% Broker Fee",
+  "categoryLabel": "Phuket Private Yacht Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ao Po Grand Marina, Phuket",
+  "district": "Ao Po Grand Marina, Phuket",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66653159096",
+  "contactEmail": "info@yacht-charters-phuket.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Yacht Charters Co. Phuket (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "yacht-charters-phuket-pkg-1",
+      "name": "Half-Day Phang Nga Bay Catamaran (Up to 10)",
+      "nameEn": "Half-Day Phang Nga Bay Catamaran (Up to 10)",
+      "subtitle": "Captain, crew, drinks, snorkel gear & kayak",
+      "priceWeekday": 24900,
+      "priceWeekend": 28900,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, crew, drinks, snorkel gear & kayak",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "yacht-charters-phuket-pkg-2",
+      "name": "Full-Day Phi Phi Private Yacht (Up to 12)",
+      "nameEn": "Full-Day Phi Phi Private Yacht (Up to 12)",
+      "subtitle": "Island hopping, gourmet lunch & sunset route",
+      "priceWeekday": 39900,
+      "priceWeekend": 46900,
+      "maxGuests": 12,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Island hopping, gourmet lunch & sunset route",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

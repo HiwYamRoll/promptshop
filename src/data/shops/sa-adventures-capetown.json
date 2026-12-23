@@ -1,0 +1,67 @@
+{
+  "slug": "sa-adventures-capetown",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "tour",
+  "name": "South African Adventures",
+  "nameEn": "South African Adventures",
+  "tagline": "Private Winelands, Ocean Experiences & Big 5 Safaris — Zero Broker Markup",
+  "taglineEn": "Private Winelands, Ocean Experiences & Big 5 Safaris — Zero Broker Markup",
+  "categoryLabel": "Private Adventure & Safaris",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cape Town, South Africa",
+  "district": "Cape Town, South Africa",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "447478051277",
+  "contactEmail": "info@southafricanadventures.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sa-adventures-capetown-pkg-1",
+      "name": "Private Winelands & Culinary Day Tour",
+      "nameEn": "Private Winelands & Culinary Day Tour",
+      "subtitle": "Hand-picked estates + artisanal cheese pairings",
+      "priceWeekday": 330,
+      "priceWeekend": 375,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Hand-picked estates + artisanal cheese pairings",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sa-adventures-capetown-pkg-2",
+      "name": "Private Ocean Wildlife & Peninsula Day",
+      "nameEn": "Private Ocean Wildlife & Peninsula Day",
+      "subtitle": "Flexible luxury SUV itinerary across the Cape",
+      "priceWeekday": 390,
+      "priceWeekend": 440,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Flexible luxury SUV itinerary across the Cape",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

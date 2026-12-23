@@ -1,0 +1,70 @@
+{
+  "slug": "bespoke-experiences-th",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "event",
+  "name": "Bespoke Experiences Thailand",
+  "nameEn": "Bespoke Experiences Thailand",
+  "tagline": "Luxury Destination Weddings, Private Parties & Event Catering Across Thailand",
+  "taglineEn": "Luxury Destination Weddings, Private Parties & Event Catering Across Thailand",
+  "categoryLabel": "Luxury Weddings & Catering",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket & Koh Samui",
+  "district": "Phuket & Koh Samui",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66939815001",
+  "contactEmail": "info@bespoke-experiences.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Bespoke Experiences Thailand (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "bespoke-experiences-th-pkg-1",
+      "name": "Private Villa Celebration Planning (Up to 30)",
+      "nameEn": "Private Villa Celebration Planning (Up to 30)",
+      "subtitle": "Styling, bartending, DJ & gourmet catering",
+      "priceWeekday": 85000,
+      "priceWeekend": 99000,
+      "maxGuests": 30,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Styling, bartending, DJ & gourmet catering",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "bespoke-experiences-th-pkg-2",
+      "name": "Full-Service Destination Wedding Design",
+      "nameEn": "Full-Service Destination Wedding Design",
+      "subtitle": "End-to-end luxury production in Phuket/Samui",
+      "priceWeekday": 189000,
+      "priceWeekend": 219000,
+      "maxGuests": 60,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "End-to-end luxury production in Phuket/Samui",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#4A1D33",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

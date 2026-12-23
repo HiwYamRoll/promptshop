@@ -1,0 +1,70 @@
+{
+  "slug": "phuket-yacht-cruise",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Phuket Yacht Cruise",
+  "nameEn": "Phuket Yacht Cruise",
+  "tagline": "Direct Phuket Yacht & Catamaran Cruises — Zero OTA Commission",
+  "taglineEn": "Direct Phuket Yacht & Catamaran Cruises — Zero OTA Commission",
+  "categoryLabel": "Luxury Boat Lagoon Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Boat Lagoon Marina, Phuket",
+  "district": "Boat Lagoon Marina, Phuket",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66954210904",
+  "contactEmail": "bookings@phuketyachtcruise.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Phuket Yacht Cruise (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "phuket-yacht-cruise-pkg-1",
+      "name": "Private Coral & Racha Island Day Cruise",
+      "nameEn": "Private Coral & Racha Island Day Cruise",
+      "subtitle": "Full crew, soft drinks, fruit & snorkels (up to 10)",
+      "priceWeekday": 22500,
+      "priceWeekend": 26500,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Full crew, soft drinks, fruit & snorkels (up to 10)",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "phuket-yacht-cruise-pkg-2",
+      "name": "Sunset Champagne Sail (4 Hours)",
+      "nameEn": "Sunset Champagne Sail (4 Hours)",
+      "subtitle": "Private route past Promthep Cape",
+      "priceWeekday": 18500,
+      "priceWeekend": 21900,
+      "maxGuests": 8,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Private route past Promthep Cape",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

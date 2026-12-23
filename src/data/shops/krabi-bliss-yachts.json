@@ -1,0 +1,70 @@
+{
+  "slug": "krabi-bliss-yachts",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Krabi Bliss Private Yachts",
+  "nameEn": "Krabi Bliss Private Yachts",
+  "tagline": "Sail Hong Islands & Railay in Total Privacy — 0% Viator Commission",
+  "taglineEn": "Sail Hong Islands & Railay in Total Privacy — 0% Viator Commission",
+  "categoryLabel": "Krabi Private Yacht Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ao Nang, Krabi",
+  "district": "Ao Nang, Krabi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66968473969",
+  "contactEmail": "reservations@krabibliss.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Krabi Bliss Private Yachts (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "krabi-bliss-yachts-pkg-1",
+      "name": "Hong Islands Lagoon Private Charter",
+      "nameEn": "Hong Islands Lagoon Private Charter",
+      "subtitle": "Captain, crew, snorkel masks & seasonal fruit",
+      "priceWeekday": 19900,
+      "priceWeekend": 23500,
+      "maxGuests": 8,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, crew, snorkel masks & seasonal fruit",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "krabi-bliss-yachts-pkg-2",
+      "name": "Private Sunset Sailing Escape",
+      "nameEn": "Private Sunset Sailing Escape",
+      "subtitle": "Watch Krabi limestone cliffs glow gold",
+      "priceWeekday": 15900,
+      "priceWeekend": 18900,
+      "maxGuests": 8,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Watch Krabi limestone cliffs glow gold",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

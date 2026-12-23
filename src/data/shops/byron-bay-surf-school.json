@@ -1,0 +1,66 @@
+{
+  "slug": "byron-bay-surf-school",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "session",
+  "name": "Byron Bay Surf School",
+  "nameEn": "Byron Bay Surf School",
+  "tagline": "Private & Group Surf Lessons in Byron Bay — Instant Direct Booking",
+  "taglineEn": "Private & Group Surf Lessons in Byron Bay — Instant Direct Booking",
+  "categoryLabel": "Surf Lessons & Camps",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Byron Bay, NSW, Australia",
+  "district": "Byron Bay, NSW, Australia",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@byronbaysurfschool.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "byron-bay-surf-school-pkg-1",
+      "name": "Private 1-on-1 / Couple Surf Lesson (2 hrs)",
+      "nameEn": "Private 1-on-1 / Couple Surf Lesson (2 hrs)",
+      "subtitle": "Wetsuit, board, photos & certified coach",
+      "priceWeekday": 220,
+      "priceWeekend": 250,
+      "maxGuests": 2,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Wetsuit, board, photos & certified coach",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "byron-bay-surf-school-pkg-2",
+      "name": "3-Day Surf Progression Camp",
+      "nameEn": "3-Day Surf Progression Camp",
+      "subtitle": "Daily guided surf sessions at best tides",
+      "priceWeekday": 490,
+      "priceWeekend": 540,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Daily guided surf sessions at best tides",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

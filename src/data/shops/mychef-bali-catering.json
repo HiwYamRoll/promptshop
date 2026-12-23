@@ -1,0 +1,67 @@
+{
+  "slug": "mychef-bali-catering",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "event",
+  "name": "myCHEF Bali Private Catering",
+  "nameEn": "myCHEF Bali Private Catering",
+  "tagline": "Fixed-Price Bali Villa Chefs, BBQs & Events — Zero Commission Direct Booking",
+  "taglineEn": "Fixed-Price Bali Villa Chefs, BBQs & Events — Zero Commission Direct Booking",
+  "categoryLabel": "Bali In-Villa Private Chef",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "Canggu, Seminyak & Ubud, Bali",
+  "district": "Canggu, Seminyak & Ubud, Bali",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "6289674072020",
+  "contactEmail": "bali@mychef.id",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mychef-bali-catering-pkg-1",
+      "name": "Private Bali Seafood & Grill BBQ (Up to 8)",
+      "nameEn": "Private Bali Seafood & Grill BBQ (Up to 8)",
+      "subtitle": "Groceries, chef team, setup & full kitchen cleanup",
+      "priceWeekday": 380,
+      "priceWeekend": 440,
+      "maxGuests": 8,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Groceries, chef team, setup & full kitchen cleanup",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mychef-bali-catering-pkg-2",
+      "name": "Multi-Course Fine Dining Villa Dinner (Up to 6)",
+      "nameEn": "Multi-Course Fine Dining Villa Dinner (Up to 6)",
+      "subtitle": "Custom Balinese or Western tasting menu",
+      "priceWeekday": 340,
+      "priceWeekend": 395,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Custom Balinese or Western tasting menu",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#2C1E18",
+    "accent": "#C87D32",
+    "surface": "#FAF7F2",
+    "ink": "#1F1612"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "gold-coast-luxury-boats",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "cruise",
+  "name": "Gold Coast Luxury Boat Charters",
+  "nameEn": "Gold Coast Luxury Boat Charters",
+  "tagline": "Private MV Bacchus Broadwater Yacht Cruises (Up to 45 Guests) — Book Direct",
+  "taglineEn": "Private MV Bacchus Broadwater Yacht Cruises (Up to 45 Guests) — Book Direct",
+  "categoryLabel": "Gold Coast Yacht Events",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Gold Coast Broadwater, AU",
+  "district": "Gold Coast Broadwater, AU",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "office@goldcoastluxuryboatcharters.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "gold-coast-luxury-boats-pkg-1",
+      "name": "3-Hour Private Broadwater Day Charter",
+      "nameEn": "3-Hour Private Broadwater Day Charter",
+      "subtitle": "Skipper, deckhand, sound & upper deck lounge",
+      "priceWeekday": 1950,
+      "priceWeekend": 2290,
+      "maxGuests": 25,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Skipper, deckhand, sound & upper deck lounge",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "gold-coast-luxury-boats-pkg-2",
+      "name": "4-Hour Executive Event / Party Charter",
+      "nameEn": "4-Hour Executive Event / Party Charter",
+      "subtitle": "Full event styling + catering partner menu",
+      "priceWeekday": 2690,
+      "priceWeekend": 3150,
+      "maxGuests": 45,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Full event styling + catering partner menu",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "serenity-charters-gc",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "cruise",
+  "name": "Serenity Charters Gold Coast",
+  "nameEn": "Serenity Charters Gold Coast",
+  "tagline": "Family Outings, Celebrations & Sunset Broadwater Cruises — Book via WhatsApp",
+  "taglineEn": "Family Outings, Celebrations & Sunset Broadwater Cruises — Book via WhatsApp",
+  "categoryLabel": "Tailored Private Boat Hire",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Gold Coast, QLD, Australia",
+  "district": "Gold Coast, QLD, Australia",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "61411115932",
+  "contactEmail": "info@serenitychartersgoldcoast.com.au",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "serenity-charters-gc-pkg-1",
+      "name": "Private Family Island & Swim Cruise (3 hrs)",
+      "nameEn": "Private Family Island & Swim Cruise (3 hrs)",
+      "subtitle": "Captain, float mats, music & shaded lounge",
+      "priceWeekday": 1290,
+      "priceWeekend": 1490,
+      "maxGuests": 16,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, float mats, music & shaded lounge",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "serenity-charters-gc-pkg-2",
+      "name": "Private Sunset Gold Coast Skyline Sail",
+      "nameEn": "Private Sunset Gold Coast Skyline Sail",
+      "subtitle": "BYO or catered platters for up to 20 guests",
+      "priceWeekday": 1490,
+      "priceWeekend": 1750,
+      "maxGuests": 20,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "BYO or catered platters for up to 20 guests",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "gc-boat-charters",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "cruise",
+  "name": "Gold Coast Boat Charters",
+  "nameEn": "Gold Coast Boat Charters",
+  "tagline": "Gold Coast Private Boat Hire & Corporate Cruising — Direct Rate Estimator",
+  "taglineEn": "Gold Coast Private Boat Hire & Corporate Cruising — Direct Rate Estimator",
+  "categoryLabel": "Private Harbour Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Gold Coast, QLD, Australia",
+  "district": "Gold Coast, QLD, Australia",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@gcboatcharters.com.au",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "gc-boat-charters-pkg-1",
+      "name": "3-Hour Private Broadwater Cruise",
+      "nameEn": "3-Hour Private Broadwater Cruise",
+      "subtitle": "Ideal for birthdays, hens/bucks & family groups",
+      "priceWeekday": 1350,
+      "priceWeekend": 1590,
+      "maxGuests": 24,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for birthdays, hens/bucks & family groups",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "gc-boat-charters-pkg-2",
+      "name": "Full-Day Wavebreak Island Escape",
+      "nameEn": "Full-Day Wavebreak Island Escape",
+      "subtitle": "Captain, water toys & BBQ cooking service",
+      "priceWeekday": 2250,
+      "priceWeekend": 2590,
+      "maxGuests": 28,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, water toys & BBQ cooking service",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

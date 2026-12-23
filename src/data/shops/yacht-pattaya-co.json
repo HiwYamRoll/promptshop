@@ -1,0 +1,70 @@
+{
+  "slug": "yacht-pattaya-co",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Yacht Charters Co. Pattaya",
+  "nameEn": "Yacht Charters Co. Pattaya",
+  "tagline": "Private Pattaya Island Yacht Charters — Direct WhatsApp & PromptPay Quote",
+  "taglineEn": "Private Pattaya Island Yacht Charters — Direct WhatsApp & PromptPay Quote",
+  "categoryLabel": "Pattaya Ocean Marina Yachts",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ocean Marina, Pattaya",
+  "district": "Ocean Marina, Pattaya",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66653159096",
+  "contactEmail": "info@yacht-pattaya.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Yacht Charters Co. Pattaya (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "yacht-pattaya-co-pkg-1",
+      "name": "Koh Larn & Koh Sak Half-Day Yacht (Up to 10)",
+      "nameEn": "Koh Larn & Koh Sak Half-Day Yacht (Up to 10)",
+      "subtitle": "Captain, slider/paddleboard, sound system & ice",
+      "priceWeekday": 21900,
+      "priceWeekend": 25900,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Captain, slider/paddleboard, sound system & ice",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "yacht-pattaya-co-pkg-2",
+      "name": "Full-Day Luxury Party Catamaran (Up to 20)",
+      "nameEn": "Full-Day Luxury Party Catamaran (Up to 20)",
+      "subtitle": "Ideal for birthdays & corporate outings",
+      "priceWeekday": 42000,
+      "priceWeekend": 49000,
+      "maxGuests": 20,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for birthdays & corporate outings",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

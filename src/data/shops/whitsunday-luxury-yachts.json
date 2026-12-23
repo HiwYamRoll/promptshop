@@ -1,0 +1,67 @@
+{
+  "slug": "whitsunday-luxury-yachts",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Whitsunday Luxury Yacht Charters",
+  "nameEn": "Whitsunday Luxury Yacht Charters",
+  "tagline": "Whitehaven Beach Private Crewed Yacht Charters — 0% Broker Commission",
+  "taglineEn": "Whitehaven Beach Private Crewed Yacht Charters — 0% Broker Commission",
+  "categoryLabel": "Whitsundays Crewed Yachts",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Hamilton Island & Airlie Beach, AU",
+  "district": "Hamilton Island & Airlie Beach, AU",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "61434214446",
+  "contactEmail": "unwind@whitsundayluxuryyachtcharters.com.au",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "whitsunday-luxury-yachts-pkg-1",
+      "name": "Full-Day Private Whitehaven & Reef Yacht",
+      "nameEn": "Full-Day Private Whitehaven & Reef Yacht",
+      "subtitle": "Skipper, host, gourmet lunch & snorkel gear",
+      "priceWeekday": 2690,
+      "priceWeekend": 2990,
+      "maxGuests": 8,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Skipper, host, gourmet lunch & snorkel gear",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "whitsunday-luxury-yachts-pkg-2",
+      "name": "Private 2-Hour Sunset Champagne Sail",
+      "nameEn": "Private 2-Hour Sunset Champagne Sail",
+      "subtitle": "Ideal for couples & luxury celebrations",
+      "priceWeekday": 1150,
+      "priceWeekend": 1290,
+      "maxGuests": 6,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Ideal for couples & luxury celebrations",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#1E293B",
+    "accent": "#C9A227",
+    "surface": "#FAFAF9",
+    "ink": "#141416"
+  }
+}

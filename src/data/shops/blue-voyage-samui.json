@@ -1,0 +1,70 @@
+{
+  "slug": "blue-voyage-samui",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Blue Voyage Thailand (Samui & Krabi)",
+  "nameEn": "Blue Voyage Thailand (Samui & Krabi)",
+  "tagline": "Private Luxury Catamaran & Motor Yacht Experiences — Direct Booking",
+  "taglineEn": "Private Luxury Catamaran & Motor Yacht Experiences — Direct Booking",
+  "categoryLabel": "Luxury Catamaran Fleet",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Koh Samui & Krabi",
+  "district": "Koh Samui & Krabi",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "whatsappNumber": "66626761212",
+  "contactEmail": "reservations@bluevoyagethailand.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Blue Voyage Thailand (Samui & Krabi) (Demo)",
+  "bilingual": true,
+  "highlights": [
+    "0% OTA / Broker Commission",
+    "Instant WhatsApp & LINE Quotes",
+    "Thai PromptPay QR Deposit Ready"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "blue-voyage-samui-pkg-1",
+      "name": "Ang Thong / Koh Phangan Private Catamaran",
+      "nameEn": "Ang Thong / Koh Phangan Private Catamaran",
+      "subtitle": "Dedicated crew, chef lunch, paddleboard & towels",
+      "priceWeekday": 38000,
+      "priceWeekend": 44000,
+      "maxGuests": 12,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Dedicated crew, chef lunch, paddleboard & towels",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "blue-voyage-samui-pkg-2",
+      "name": "Private Krabi 4-Islands Sunset Yacht",
+      "nameEn": "Private Krabi 4-Islands Sunset Yacht",
+      "subtitle": "Skip crowded ferries • direct marina departure",
+      "priceWeekday": 29500,
+      "priceWeekend": 34500,
+      "maxGuests": 10,
+      "extraGuestFee": 1500,
+      "depositPercent": 50,
+      "highlights": [
+        "Skip crowded ferries • direct marina departure",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}

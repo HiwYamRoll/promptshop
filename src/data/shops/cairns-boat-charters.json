@@ -1,0 +1,66 @@
+{
+  "slug": "cairns-boat-charters",
+  "template": "sale-page",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "AUD",
+  "unitLabelTh": "แพ็กเกจ",
+  "unitLabelEn": "charter",
+  "name": "Cairns Boat Charters",
+  "nameEn": "Cairns Boat Charters",
+  "tagline": "Private Great Barrier Reef Boat Charters — Book Direct & Save OTA Fees",
+  "taglineEn": "Private Great Barrier Reef Boat Charters — Book Direct & Save OTA Fees",
+  "categoryLabel": "Great Barrier Reef Charters",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Cairns, Great Barrier Reef, AU",
+  "district": "Cairns, Great Barrier Reef, AU",
+  "openHours": "Open Daily 08:00 – 21:00",
+  "contactEmail": "info@cairnsboatcharters.com",
+  "bilingual": true,
+  "highlights": [
+    "0% Broker / OTA Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Rate CMS"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "cairns-boat-charters-pkg-1",
+      "name": "Private Reef Snorkel Day Charter (Up to 10)",
+      "nameEn": "Private Reef Snorkel Day Charter (Up to 10)",
+      "subtitle": "Outer reef sites, skipper, gear & lunch",
+      "priceWeekday": 1890,
+      "priceWeekend": 2190,
+      "maxGuests": 10,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Outer reef sites, skipper, gear & lunch",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "cairns-boat-charters-pkg-2",
+      "name": "Private Green Island Sunset Escape",
+      "nameEn": "Private Green Island Sunset Escape",
+      "subtitle": "Dedicated crew & chilled coastal platters",
+      "priceWeekday": 1290,
+      "priceWeekend": 1490,
+      "maxGuests": 8,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "Dedicated crew & chilled coastal platters",
+        "Best direct rate — zero platform markup"
+      ],
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0F2A43",
+    "accent": "#0284C7",
+    "surface": "#F4F9FD",
+    "ink": "#0F172A"
+  }
+}
