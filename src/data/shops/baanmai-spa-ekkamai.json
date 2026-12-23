@@ -1,0 +1,82 @@
+{
+  "slug": "baanmai-spa-ekkamai",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "BaanMai Wellness Spa Ekkamai",
+  "nameEn": "BaanMai Wellness Spa Ekkamai",
+  "tagline": "Massage & Holistic Spa in Ekkamai — Instant WhatsApp Reservations",
+  "taglineEn": "Massage & Holistic Spa in Ekkamai — Instant WhatsApp Reservations",
+  "categoryLabel": "Ekkamai Wellness Sanctuary",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sukhumvit 63, Ekkamai",
+  "district": "Sukhumvit 63, Ekkamai",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66806619840",
+  "contactEmail": "booking@baanmaispa.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "BaanMai Wellness Spa Ekkamai (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "baanmai-spa-ekkamai-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Traditional Thai Massage (60m)",
+      "nameEn": "Traditional Thai Massage (60m)",
+      "description": "Restorative stretching & acupressure",
+      "descriptionEn": "Restorative stretching & acupressure",
+      "price": 850,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "baanmai-spa-ekkamai-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Warm Aroma Oil Massage (90m)",
+      "nameEn": "Warm Aroma Oil Massage (90m)",
+      "description": "Signature essential oil blend",
+      "descriptionEn": "Signature essential oil blend",
+      "price": 1450,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "baanmai-spa-ekkamai-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Royal Herbal Compress Retreat (2h)",
+      "nameEn": "Royal Herbal Compress Retreat (2h)",
+      "description": "Deep tension release + tea service",
+      "descriptionEn": "Deep tension release + tea service",
+      "price": 2200,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "bblossom-beauty-bkk",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "B'Blossom Beauty & Spa",
+  "nameEn": "B'Blossom Beauty & Spa",
+  "tagline": "Hair Spa, Facial, Body Massage & Nail Care — Book Your Slot Instantly",
+  "taglineEn": "Hair Spa, Facial, Body Massage & Nail Care — Book Your Slot Instantly",
+  "categoryLabel": "Vietnamese Hair Spa & Nails",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sukhumvit / Thonglor, BKK",
+  "district": "Sukhumvit / Thonglor, BKK",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "Reservation.BBlossom@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "B'Blossom Beauty & Spa (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "bblossom-beauty-bkk-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Signature Hair Wash Spa (60m)",
+      "nameEn": "Signature Hair Wash Spa (60m)",
+      "description": "Herbal scalp rinse + neck massage",
+      "descriptionEn": "Herbal scalp rinse + neck massage",
+      "price": 890,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bblossom-beauty-bkk-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Aroma Body & Facial Combo (90m)",
+      "nameEn": "Aroma Body & Facial Combo (90m)",
+      "description": "Full relaxation glow session",
+      "descriptionEn": "Full relaxation glow session",
+      "price": 1590,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "bblossom-beauty-bkk-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Luxury Spa Manicure & Pedicure",
+      "nameEn": "Luxury Spa Manicure & Pedicure",
+      "description": "Organic scrubs + gel color",
+      "descriptionEn": "Organic scrubs + gel color",
+      "price": 1190,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "the-queen-salon-thonglor",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "The Queen Salon & Spa",
+  "nameEn": "The Queen Salon & Spa",
+  "tagline": "Luxury Hair Salon, Head Spa & Massage in Thonglor — WhatsApp Booking",
+  "taglineEn": "Luxury Hair Salon, Head Spa & Massage in Thonglor — WhatsApp Booking",
+  "categoryLabel": "Hair Salon & Head Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Thonglor, Bangkok",
+  "district": "Thonglor, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "66889328969",
+  "contactEmail": "thequeensalonandspa@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "The Queen Salon & Spa (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "the-queen-salon-thonglor-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Korean/Japanese Haircut & Style",
+      "nameEn": "Korean/Japanese Haircut & Style",
+      "description": "Tailored cut by senior stylist",
+      "descriptionEn": "Tailored cut by senior stylist",
+      "price": 1200,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "the-queen-salon-thonglor-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Luxury Head Spa & Massage (90m)",
+      "nameEn": "Luxury Head Spa & Massage (90m)",
+      "description": "Water halo therapy + shoulder relief",
+      "descriptionEn": "Water halo therapy + shoulder relief",
+      "price": 1890,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "the-queen-salon-thonglor-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Keratin Smooth Treatment",
+      "nameEn": "Keratin Smooth Treatment",
+      "description": "Frizz-free humid-climate shine",
+      "descriptionEn": "Frizz-free humid-climate shine",
+      "price": 3500,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

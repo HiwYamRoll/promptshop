@@ -1,0 +1,81 @@
+{
+  "slug": "kanokthai-spa-ekkamai",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Kanokthai Wellness & Spa",
+  "nameEn": "Kanokthai Wellness & Spa",
+  "tagline": "Thai Massage, Head Spa & Facials in Ekkamai — Book Direct & Save",
+  "taglineEn": "Thai Massage, Head Spa & Facials in Ekkamai — Book Direct & Save",
+  "categoryLabel": "Thai Massage & Head Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Ekkamai, Bangkok",
+  "district": "Ekkamai, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "Info@kanokthaiwellness.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Kanokthai Wellness & Spa (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "kanokthai-spa-ekkamai-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Thai Heritage Massage (90m)",
+      "nameEn": "Thai Heritage Massage (90m)",
+      "description": "Experienced certified therapists",
+      "descriptionEn": "Experienced certified therapists",
+      "price": 1100,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "kanokthai-spa-ekkamai-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Rejuvenating Head Spa (60m)",
+      "nameEn": "Rejuvenating Head Spa (60m)",
+      "description": "Scalp micro-mist + aromatherapy",
+      "descriptionEn": "Scalp micro-mist + aromatherapy",
+      "price": 1390,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "kanokthai-spa-ekkamai-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Hydrating Facial & Body Scrub",
+      "nameEn": "Hydrating Facial & Body Scrub",
+      "description": "Radiant skin renewal session",
+      "descriptionEn": "Radiant skin renewal session",
+      "price": 1990,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

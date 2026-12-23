@@ -1,0 +1,66 @@
+{
+  "slug": "bali-yoga-hub-ubud",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Bali Yoga Hub Ubud",
+  "nameEn": "Bali Yoga Hub Ubud",
+  "tagline": "Sacred Jungle Yoga & Teacher Trainings in Ubud — Instant WhatsApp",
+  "taglineEn": "Sacred Jungle Yoga & Teacher Trainings in Ubud — Instant WhatsApp",
+  "categoryLabel": "Ubud Yoga Studio & Retreats",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Pejeng, Ubud, Bali",
+  "district": "Pejeng, Ubud, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "628881850253",
+  "contactEmail": "info@baliyogahub.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "bali-yoga-hub-ubud-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "3-Day Mini Reset Retreat",
+      "nameEn": "3-Day Mini Reset Retreat",
+      "description": "Yoga, breathwork & plant-based brunch",
+      "descriptionEn": "Yoga, breathwork & plant-based brunch",
+      "price": 260,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bali-yoga-hub-ubud-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Private Hatha / Yin Session",
+      "nameEn": "Private Hatha / Yin Session",
+      "description": "Tailored instruction in nature shala",
+      "descriptionEn": "Tailored instruction in nature shala",
+      "price": 55,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

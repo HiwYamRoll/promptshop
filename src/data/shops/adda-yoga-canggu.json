@@ -1,0 +1,79 @@
+{
+  "slug": "adda-yoga-canggu",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Adda Yoga Bali",
+  "nameEn": "Adda Yoga Bali",
+  "tagline": "Boutique Canggu Yoga, Pilates & Private Classes — Instant WhatsApp",
+  "taglineEn": "Boutique Canggu Yoga, Pilates & Private Classes — Instant WhatsApp",
+  "categoryLabel": "Yoga, Pilates & Breathwork",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Canggu, Bali",
+  "district": "Canggu, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "6287815539543",
+  "contactEmail": "addaflowyoga@gmail.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "adda-yoga-canggu-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Drop-In Yoga / Pilates Class",
+      "nameEn": "Drop-In Yoga / Pilates Class",
+      "description": "Small intimate group shala",
+      "descriptionEn": "Small intimate group shala",
+      "price": 12,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "adda-yoga-canggu-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Private Villa Yoga Session (1–4 Pax)",
+      "nameEn": "Private Villa Yoga Session (1–4 Pax)",
+      "description": "Teacher comes straight to your Bali villa",
+      "descriptionEn": "Teacher comes straight to your Bali villa",
+      "price": 65,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "adda-yoga-canggu-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "5-Class Flex Pack",
+      "nameEn": "5-Class Flex Pack",
+      "description": "Mix yoga, meditation & sound healing",
+      "descriptionEn": "Mix yoga, meditation & sound healing",
+      "price": 52,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

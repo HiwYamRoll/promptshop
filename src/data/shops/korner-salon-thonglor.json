@@ -1,0 +1,81 @@
+{
+  "slug": "korner-salon-thonglor",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Korner Salon Thonglor",
+  "nameEn": "Korner Salon Thonglor",
+  "tagline": "Thonglor Hair, Nail & Scalp Menu — Book Direct in 30 Seconds",
+  "taglineEn": "Thonglor Hair, Nail & Scalp Menu — Book Direct in 30 Seconds",
+  "categoryLabel": "Hair, Nail & Scalp Salon",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Thonglor Soi 25, Bangkok",
+  "district": "Thonglor Soi 25, Bangkok",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "kornerthonglor@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Korner Salon Thonglor (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "korner-salon-thonglor-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Signature Haircut & Styling",
+      "nameEn": "Signature Haircut & Styling",
+      "description": "Consultation + wash & blow-dry",
+      "descriptionEn": "Consultation + wash & blow-dry",
+      "price": 950,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "korner-salon-thonglor-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Gel Manicure & Nail Art",
+      "nameEn": "Gel Manicure & Nail Art",
+      "description": "Japanese organic gel polish",
+      "descriptionEn": "Japanese organic gel polish",
+      "price": 890,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "korner-salon-thonglor-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Head & Scalp Detox Spa",
+      "nameEn": "Head & Scalp Detox Spa",
+      "description": "Deep cleanse + relaxing massage",
+      "descriptionEn": "Deep cleanse + relaxing massage",
+      "price": 1490,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

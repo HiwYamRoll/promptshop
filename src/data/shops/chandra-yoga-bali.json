@@ -1,0 +1,79 @@
+{
+  "slug": "chandra-yoga-bali",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Chandra Yoga Bali",
+  "nameEn": "Chandra Yoga Bali",
+  "tagline": "Berawa & Canggu Yoga & Pilates — Direct Schedule & WhatsApp Booking",
+  "taglineEn": "Berawa & Canggu Yoga & Pilates — Direct Schedule & WhatsApp Booking",
+  "categoryLabel": "Yoga, Meditation & Pilates",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Canggu & Berawa, Bali",
+  "district": "Canggu & Berawa, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "6281237679193",
+  "contactEmail": "hellochandrayogabali@gmail.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "chandra-yoga-bali-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Single Drop-In Class",
+      "nameEn": "Single Drop-In Class",
+      "description": "Morning flow or sunset yin",
+      "descriptionEn": "Morning flow or sunset yin",
+      "price": 11,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "chandra-yoga-bali-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Private Sound Healing / Breathwork",
+      "nameEn": "Private Sound Healing / Breathwork",
+      "description": "In-studio or private villa",
+      "descriptionEn": "In-studio or private villa",
+      "price": 75,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "chandra-yoga-bali-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "10-Class Island Resident Pack",
+      "nameEn": "10-Class Island Resident Pack",
+      "description": "Shareable across Berawa & Canggu",
+      "descriptionEn": "Shareable across Berawa & Canggu",
+      "price": 95,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

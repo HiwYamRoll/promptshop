@@ -1,0 +1,66 @@
+{
+  "slug": "bali-yoga-school-ubud",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Bali Yoga School Ubud",
+  "nameEn": "Bali Yoga School Ubud",
+  "tagline": "Authentic Yoga Retreats & 200h/300h YTT in Ubud — Book Direct",
+  "taglineEn": "Authentic Yoga Retreats & 200h/300h YTT in Ubud — Book Direct",
+  "categoryLabel": "Ubud Yoga Retreats & YTT",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Ubud, Bali",
+  "district": "Ubud, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "918279705844",
+  "contactEmail": "info@baliyogaschool.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "bali-yoga-school-ubud-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "7-Day Holistic Yoga Retreat",
+      "nameEn": "7-Day Holistic Yoga Retreat",
+      "description": "Daily yoga, ayurvedic meals & Bali excursions",
+      "descriptionEn": "Daily yoga, ayurvedic meals & Bali excursions",
+      "price": 790,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "bali-yoga-school-ubud-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "200-Hour Residential YTT Deposit",
+      "nameEn": "200-Hour Residential YTT Deposit",
+      "description": "Reserve direct without platform fees",
+      "descriptionEn": "Reserve direct without platform fees",
+      "price": 299,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

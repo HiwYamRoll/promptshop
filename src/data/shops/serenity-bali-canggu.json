@@ -1,0 +1,79 @@
+{
+  "slug": "serenity-bali-canggu",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Serenity Eco Guesthouse & Yoga",
+  "nameEn": "Serenity Eco Guesthouse & Yoga",
+  "tagline": "Yoga Classes, Retreats & Vegan Café in Canggu — 0% OTA Booking",
+  "taglineEn": "Yoga Classes, Retreats & Vegan Café in Canggu — 0% OTA Booking",
+  "categoryLabel": "Canggu Yoga & Eco Stay",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Canggu, Bali",
+  "district": "Canggu, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "628113888472",
+  "contactEmail": "info@serenitybali.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "serenity-bali-canggu-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Unlimited Daily Yoga Pass (7 Days)",
+      "nameEn": "Unlimited Daily Yoga Pass (7 Days)",
+      "description": "All-levels vinyasa, yin & breathwork",
+      "descriptionEn": "All-levels vinyasa, yin & breathwork",
+      "price": 55,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "serenity-bali-canggu-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Private 1-on-1 Yoga Session",
+      "nameEn": "Private 1-on-1 Yoga Session",
+      "description": "Personalized shala session",
+      "descriptionEn": "Personalized shala session",
+      "price": 45,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": false
+    },
+    {
+      "id": "serenity-bali-canggu-s-3",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "5-Day Eco Yoga Retreat Package",
+      "nameEn": "5-Day Eco Yoga Retreat Package",
+      "description": "Accommodation + vegan meals + classes",
+      "descriptionEn": "Accommodation + vegan meals + classes",
+      "price": 390,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

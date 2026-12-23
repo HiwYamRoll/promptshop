@@ -1,0 +1,68 @@
+{
+  "slug": "sakura-spa-ekkamai",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Sakura Spa Ekkamai",
+  "nameEn": "Sakura Spa Ekkamai",
+  "tagline": "Japanese-Style Relaxation & Body Treatments — Zero-Wait Slot Booking",
+  "taglineEn": "Japanese-Style Relaxation & Body Treatments — Zero-Wait Slot Booking",
+  "categoryLabel": "Japanese Relaxation Spa",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "Sukhumvit 63, Ekkamai",
+  "district": "Sukhumvit 63, Ekkamai",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "contactEmail": "sakuraspathailand@gmail.com",
+  "lineUrl": "https://line.me/ti/p/~nuwissanu251148",
+  "promptPayTarget": "0812345678",
+  "promptPayAccountName": "Sakura Spa Ekkamai (Demo)",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Commission Direct Booking",
+    "Instant WhatsApp / LINE Booking",
+    "Thai PromptPay Deposit QR"
+  ],
+  "items": [
+    {
+      "id": "sakura-spa-ekkamai-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Japanese Aroma Relax (60m)",
+      "nameEn": "Japanese Aroma Relax (60m)",
+      "description": "Calm private tatami-inspired room",
+      "descriptionEn": "Calm private tatami-inspired room",
+      "price": 1200,
+      "durationMinutes": 60,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sakura-spa-ekkamai-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "Deep Tissue Oil Therapy (90m)",
+      "nameEn": "Deep Tissue Oil Therapy (90m)",
+      "description": "Relieves desk & travel stiffness",
+      "descriptionEn": "Relieves desk & travel stiffness",
+      "price": 1750,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#3B1E2E",
+    "accent": "#C0567E",
+    "surface": "#FFF9FB",
+    "ink": "#2B1420"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "joga-yoga-canggu",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Joga Yoga Training Bali",
+  "nameEn": "Joga Yoga Training Bali",
+  "tagline": "200-Hour Yoga Teacher Trainings & Daily Classes in Batu Bolong",
+  "taglineEn": "200-Hour Yoga Teacher Trainings & Daily Classes in Batu Bolong",
+  "categoryLabel": "Yoga Teacher Training",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Batu Bolong, Canggu, Bali",
+  "district": "Batu Bolong, Canggu, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "6281229875331",
+  "contactEmail": "info@jogayogatraining.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "joga-yoga-canggu-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "200-Hour YTT Early-Bird Deposit",
+      "nameEn": "200-Hour YTT Early-Bird Deposit",
+      "description": "Lock your cohort spot direct (0% commission)",
+      "descriptionEn": "Lock your cohort spot direct (0% commission)",
+      "price": 350,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "joga-yoga-canggu-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "7-Day Immersion Pass",
+      "nameEn": "7-Day Immersion Pass",
+      "description": "Deepen alignment & pranayama",
+      "descriptionEn": "Deepen alignment & pranayama",
+      "price": 149,
+      "durationMinutes": 90,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}

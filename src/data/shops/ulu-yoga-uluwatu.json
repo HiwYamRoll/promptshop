@@ -1,0 +1,66 @@
+{
+  "slug": "ulu-yoga-uluwatu",
+  "template": "clinic-salon",
+  "isPreviewDemo": true,
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Ulu Yoga Uluwatu",
+  "nameEn": "Ulu Yoga Uluwatu",
+  "tagline": "Ocean-View Yoga Classes & Retreats in Uluwatu — Book Direct",
+  "taglineEn": "Ocean-View Yoga Classes & Retreats in Uluwatu — Book Direct",
+  "categoryLabel": "Uluwatu Cliffside Yoga",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Uluwatu, Bali",
+  "district": "Uluwatu, Bali",
+  "openHours": "Open Daily 09:00 – 20:00",
+  "whatsappNumber": "628132878349",
+  "contactEmail": "info@uluyoga.com",
+  "bilingual": true,
+  "bookingTimeSlots": [
+    "09:00",
+    "10:30",
+    "13:00",
+    "15:00",
+    "17:00",
+    "18:30"
+  ],
+  "highlights": [
+    "0% Retreat / Class Commission",
+    "Instant WhatsApp & Email Inquiry",
+    "Live Google Sheets Schedule CMS"
+  ],
+  "items": [
+    {
+      "id": "ulu-yoga-uluwatu-s-1",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "5-Class Ocean Shala Pass",
+      "nameEn": "5-Class Ocean Shala Pass",
+      "description": "Aerial, vinyasa & sunset yin",
+      "descriptionEn": "Aerial, vinyasa & sunset yin",
+      "price": 58,
+      "durationMinutes": 75,
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ulu-yoga-uluwatu-s-2",
+      "category": "Featured Menu",
+      "categoryEn": "Featured Menu",
+      "name": "200-Hour Cliffside YTT Deposit",
+      "nameEn": "200-Hour Cliffside YTT Deposit",
+      "description": "Direct booking saves commission markup",
+      "descriptionEn": "Direct booking saves commission markup",
+      "price": 350,
+      "durationMinutes": 120,
+      "available": true,
+      "recommended": false
+    }
+  ],
+  "theme": {
+    "primary": "#0B2923",
+    "accent": "#059669",
+    "surface": "#F3FAF7",
+    "ink": "#0B2923"
+  }
+}
