@@ -1,0 +1,66 @@
+{
+  "slug": "rebelde-boats-split",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "EUR",
+  "unitLabelEn": "charter",
+  "name": "Rebelde Boats Split",
+  "nameEn": "Rebelde Boats Split — Split • Dalmatia Croatia",
+  "tagline": "Direct private boat tours, skippered charters & VIP coastal transfers in Split • Dalmatia Croatia — instant EUR quote on WhatsApp with 0% OTA commission.",
+  "categoryLabel": "Private Yacht & Boat Charter • Split • Dalmatia Croatia",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Split • Dalmatia Croatia (Exact marina pier & pickup time confirmed via WhatsApp)",
+  "district": "Split • Dalmatia Croatia",
+  "openHours": "Daily 08:00 – 20:00 Local Time",
+  "phone": "+385 95 393 3125",
+  "whatsappNumber": "+385953933125",
+  "contactEmail": "rebeldeboats@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0C2D48",
+    "accent": "#1486A8",
+    "surface": "#F4F8FB",
+    "ink": "#0C2D48"
+  },
+  "highlights": [
+    "0% Viator / GetYourGuide Markup",
+    "Live Group Size & Deposit Calculator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Edit Seasonal Rates via Google Sheets"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "rebelde-boats-split-1",
+      "name": "Private Speedboat — Blue Cave, Vis & Hvar Full Day",
+      "subtitle": "Up to 8 guests (+€60 per extra guest)",
+      "priceWeekday": 990,
+      "priceWeekend": 1089,
+      "maxGuests": 8,
+      "extraGuestFee": 60,
+      "depositPercent": 30,
+      "highlights": [
+        "Private licensed skipper, crew & welcome drinks",
+        "Snorkeling gear, towels & customizable coastal stops",
+        "Direct marina pricing — zero broker fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "rebelde-boats-split-2",
+      "name": "Private Half-Day Blue Lagoon & Šolta Island Hopping",
+      "subtitle": "Up to 8 guests — golden hour & signature highlights",
+      "priceWeekday": 690,
+      "priceWeekend": 759,
+      "maxGuests": 8,
+      "extraGuestFee": 60,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth audio, chilled prosecco/soft drinks & sunset views",
+        "Instant WhatsApp availability check",
+        "Flexible rescheduling for weather"
+      ],
+      "recommended": false
+    }
+  ]
+}

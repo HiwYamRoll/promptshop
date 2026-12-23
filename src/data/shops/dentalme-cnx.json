@@ -1,0 +1,76 @@
+{
+  "slug": "dentalme-cnx",
+  "template": "clinic-salon",
+  "defaultLang": "th",
+  "currency": "THB",
+  "name": "เดนทัลมี คลินิกทันตกรรม เชียงใหม่",
+  "nameEn": "Dentalme Dental Clinic Chiang Mai",
+  "tagline": "คลินิกทันตกรรมครบวงจร จัดฟัน ฟอกสีฟัน ขูดหินปูน เชียงใหม่ • ดูโปรโมชัน 2 ภาษาและจองคิวเข้า LINE ทันที",
+  "categoryLabel": "Dental & Orthodontics • Chiang Mai",
+  "heroImage": "./images/salon-hero.jpg",
+  "address": "อำเภอเมือง จังหวัดเชียงใหม่",
+  "district": "เมืองเชียงใหม่",
+  "openHours": "เปิดบริการทุกวัน 10:00 – 20:00 น.",
+  "contactEmail": "dentalme3@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Dentalme Clinic (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#102A38",
+    "accent": "#0D9488",
+    "surface": "#F6FAFA",
+    "ink": "#102A38"
+  },
+  "bookingTimeSlots": [
+    "10:30 – 12:00",
+    "13:30 – 15:00",
+    "15:30 – 17:00",
+    "17:30 – 19:30"
+  ],
+  "highlights": [
+    "โชว์เรทราคาจัดฟันและทำฟันชัดเจน",
+    "รองรับลูกค้าคนไทยและ Expat เชียงใหม่",
+    "จองคิวเลือกวันเวลาเข้า LINE ใน 30 วิ"
+  ],
+  "items": [
+    {
+      "id": "dm-1",
+      "category": "ทันตกรรมทั่วไป",
+      "categoryEn": "General Care",
+      "name": "ขูดหินปูน + ขัดฟัน + ตรวจสุขภาพช่องปาก",
+      "nameEn": "Scaling, Polishing & Checkup",
+      "price": 900,
+      "durationMinutes": 45,
+      "description": "ใช้สิทธิประกันสังคม 900 บาท/ปี ไม่ต้องสำรองจ่าย",
+      "badge": "ยอดนิยม",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dm-2",
+      "category": "จัดฟัน",
+      "categoryEn": "Orthodontics",
+      "name": "ปรึกษาจัดฟันโลหะ / จัดฟันใส + วางแผนการรักษา",
+      "nameEn": "Braces / Clear Aligner Consultation",
+      "price": 500,
+      "durationMinutes": 45,
+      "description": "วางแผนโดยทันตแพทย์จัดฟัน แจ้งโปรผ่อนเริ่มต้นชัดเจน",
+      "badge": "แนะนำ",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dm-3",
+      "category": "ความงาม",
+      "categoryEn": "Whitening",
+      "name": "ฟอกสีฟันขาวในคลินิก (1 ชั่วโมง)",
+      "nameEn": "In-Office Teeth Whitening",
+      "price": 4500,
+      "originalPrice": 6500,
+      "durationMinutes": 60,
+      "description": "ฟันขาวใสขึ้นทันทีอย่างปลอดภัย พร้อมเจลลดอาการเสียวฟัน",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

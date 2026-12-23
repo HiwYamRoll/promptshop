@@ -1,0 +1,68 @@
+{
+  "slug": "cateringever-bkk",
+  "template": "sale-page",
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "งาน",
+  "unitLabelEn": "event",
+  "name": "CateringEver รับจัดเลี้ยงครบวงจร",
+  "nameEn": "CateringEver Organic Catering Bangkok",
+  "tagline": "รับจัดเลี้ยงบุฟเฟต์ โต๊ะจีน ค็อกเทล คอฟฟี่เบรค ผักออร์แกนิคสดจากไร่ • คำนวณงบและขอใบเสนอราคาผ่าน LINE ทันที",
+  "categoryLabel": "Premium Event Catering • BKK",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "ให้บริการทั่วกรุงเทพมหานครและปริมณฑล",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "ติดต่อฝ่ายจัดเลี้ยงทุกวัน 08:00 – 20:00 น.",
+  "lineOaId": "@cateringever",
+  "contactEmail": "Booking@cateringever.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "CateringEver (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "ผักออร์แกนิคสดใหม่ สะอาดมาตรฐานสากล",
+    "คำนวณราคาตามจำนวนแขกส่งเข้า LINE ทันที",
+    "แก้แพ็กเกจและราคาเองผ่าน Google Sheets",
+    "เหมาะใช้ปิดการขายลูกค้าองค์กรและงานทำบุญ"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ce-buffet",
+      "name": "แพ็กเกจบุฟเฟต์ออร์แกนิค (เริ่มต้น 30 ท่าน)",
+      "subtitle": "อาหารคาว 6–8 อย่าง ขนมหวาน น้ำสมุนไพร พร้อมอุปกรณ์ครบชุด",
+      "priceWeekday": 14900,
+      "priceWeekend": 15900,
+      "maxGuests": 30,
+      "extraGuestFee": 390,
+      "depositPercent": 50,
+      "highlights": [
+        "จัดไลน์อาหารสวยงามพร้อมพนักงานดูแลตลอดงาน",
+        "วัตถุดิบคัดสรรสดใหม่จากฟาร์มออร์แกนิค",
+        "ส่งสรุปจำนวนแขกเข้า LINE @cateringever เพื่อออกใบเสนอราคาทันที"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "ce-coffee",
+      "name": "แพ็กเกจ Coffee Break & Snack Box องค์กร (50 ชุด)",
+      "subtitle": "เบเกอรี่อบสดใหม่ + เครื่องดื่มชากาแฟ พร้อมจัดส่งตรงเวลา",
+      "priceWeekday": 6500,
+      "priceWeekend": 6500,
+      "maxGuests": 50,
+      "extraGuestFee": 110,
+      "depositPercent": 50,
+      "highlights": [
+        "เลือกเมนูเบเกอรี่และเครื่องดื่มได้หลากหลาย",
+        "ออกใบกำกับภาษี/ใบเสร็จในนามบริษัทได้",
+        "เหมาะสำหรับงานสัมมนา ประชุมบอร์ด และงานเปิดตัว"
+      ],
+      "recommended": false
+    }
+  ]
+}

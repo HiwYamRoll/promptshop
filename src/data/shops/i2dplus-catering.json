@@ -1,0 +1,68 @@
+{
+  "slug": "i2dplus-catering",
+  "template": "sale-page",
+  "defaultLang": "th",
+  "currency": "THB",
+  "unitLabelTh": "งาน",
+  "unitLabelEn": "event",
+  "name": "I2D Plus Event & Catering",
+  "nameEn": "I2D Plus One-Stop Catering & Events Bangkok",
+  "tagline": "รับจัดเลี้ยงบริษัท โต๊ะจีน บุฟเฟต์ คอฟฟี่เบรค และ Snack Box แบบ One-Stop Service • เช็กงบประมาณเข้า LINE ใน 1 คลิก",
+  "categoryLabel": "Event & Corporate Catering • BKK",
+  "heroImage": "./images/cafe-signature.jpg",
+  "address": "กรุงเทพมหานคร และปริมณฑล",
+  "district": "กรุงเทพฯ • ปริมณฑล",
+  "openHours": "เปิดรับงานทุกวัน 08:00 – 20:00 น.",
+  "phone": "098-250-5533",
+  "contactEmail": "I2DPLUS.LTD@GMAIL.COM",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "I2D Plus (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "One-Stop Service ครบจบทั้งอาหารและอีเวนต์",
+    "คำนวณงบเบื้องต้นตามจำนวนแขกได้ทันที",
+    "ลดเวลาตอบแชทซ้ำ ปิดลูกค้าองค์กรไวขึ้น",
+    "จ่ายครั้งเดียว ไม่มีค่ารายเดือน"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "i2d-corp",
+      "name": "แพ็กเกจจัดเลี้ยงบริษัท / งานทำบุญ (30 ท่าน)",
+      "subtitle": "อาหารบุฟเฟต์ครบชุด + พนักงานบริการ + จัดโต๊ะสวยงาม",
+      "priceWeekday": 13900,
+      "priceWeekend": 14900,
+      "maxGuests": 30,
+      "extraGuestFee": 350,
+      "depositPercent": 50,
+      "highlights": [
+        "เลือกเมนูไทย-นานาชาติได้ตามงบประมาณ",
+        "บริการครบวงจรตั้งแต่จัดเตรียมจนเก็บงาน",
+        "รองรับงานเลี้ยงปีใหม่ ประชุมสัมมนา และงานมงคล"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "i2d-snack",
+      "name": "แพ็กเกจ Coffee Break / Snack Box (50 กล่อง)",
+      "subtitle": "ขนม 2 ชิ้น + น้ำผลไม้/กาแฟ พร้อมส่งถึงห้องประชุม",
+      "priceWeekday": 4900,
+      "priceWeekend": 4900,
+      "maxGuests": 50,
+      "extraGuestFee": 85,
+      "depositPercent": 50,
+      "highlights": [
+        "บรรจุภัณฑ์สะอาดดูดีระดับองค์กร",
+        "จัดส่งตรงเวลาทุกเขตกรุงเทพฯ-ปริมณฑล",
+        "ปรับเพิ่มจำนวนกล่องและคำนวณยอดสดได้ทันที"
+      ],
+      "recommended": false
+    }
+  ]
+}

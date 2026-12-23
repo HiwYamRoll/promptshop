@@ -1,0 +1,66 @@
+{
+  "slug": "enjoy-lagos-boats",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "EUR",
+  "unitLabelEn": "charter",
+  "name": "Enjoy Lagos Boats",
+  "nameEn": "Enjoy Lagos Boats — Lagos Marina • Algarve Portugal",
+  "tagline": "Direct private boat tours, skippered charters & VIP coastal transfers in Lagos Marina • Algarve Portugal — instant EUR quote on WhatsApp with 0% OTA commission.",
+  "categoryLabel": "Private Yacht & Boat Charter • Lagos Marina • Algarve Portugal",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Lagos Marina • Algarve Portugal (Exact marina pier & pickup time confirmed via WhatsApp)",
+  "district": "Lagos Marina • Algarve Portugal",
+  "openHours": "Daily 08:00 – 20:00 Local Time",
+  "phone": "+351 937 145 001",
+  "whatsappNumber": "+351937145001",
+  "contactEmail": "enjoylagosboats@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0C2D48",
+    "accent": "#1486A8",
+    "surface": "#F4F8FB",
+    "ink": "#0C2D48"
+  },
+  "highlights": [
+    "0% Viator / GetYourGuide Markup",
+    "Live Group Size & Deposit Calculator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Edit Seasonal Rates via Google Sheets"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "enjoy-lagos-boats-1",
+      "name": "Private Benagil Cave & Ponta da Piedade Boat Tour",
+      "subtitle": "Up to 6 guests (+€35 per extra guest)",
+      "priceWeekday": 390,
+      "priceWeekend": 429,
+      "maxGuests": 6,
+      "extraGuestFee": 35,
+      "depositPercent": 30,
+      "highlights": [
+        "Private licensed skipper, crew & welcome drinks",
+        "Snorkeling gear, towels & customizable coastal stops",
+        "Direct marina pricing — zero broker fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "enjoy-lagos-boats-2",
+      "name": "Private 2-Hour Golden Coast Sunset Cruise",
+      "subtitle": "Up to 6 guests — golden hour & signature highlights",
+      "priceWeekday": 260,
+      "priceWeekend": 286,
+      "maxGuests": 6,
+      "extraGuestFee": 35,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth audio, chilled prosecco/soft drinks & sunset views",
+        "Instant WhatsApp availability check",
+        "Flexible rescheduling for weather"
+      ],
+      "recommended": false
+    }
+  ]
+}

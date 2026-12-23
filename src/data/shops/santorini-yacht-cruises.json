@@ -1,0 +1,66 @@
+{
+  "slug": "santorini-yacht-cruises",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "EUR",
+  "unitLabelEn": "charter",
+  "name": "Santorini Yacht Cruises",
+  "nameEn": "Santorini Yacht Cruises — Santorini • Cyclades Greece",
+  "tagline": "Direct private boat tours, skippered charters & VIP coastal transfers in Santorini • Cyclades Greece — instant EUR quote on WhatsApp with 0% OTA commission.",
+  "categoryLabel": "Private Yacht & Boat Charter • Santorini • Cyclades Greece",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Santorini • Cyclades Greece (Exact marina pier & pickup time confirmed via WhatsApp)",
+  "district": "Santorini • Cyclades Greece",
+  "openHours": "Daily 08:00 – 20:00 Local Time",
+  "phone": "+30 698 799 0777",
+  "whatsappNumber": "+306987990777",
+  "contactEmail": "santoriniyachtcruises@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1A2B3C",
+    "accent": "#D97706",
+    "surface": "#FBF9F4",
+    "ink": "#1A2B3C"
+  },
+  "highlights": [
+    "0% Viator / GetYourGuide Markup",
+    "Live Group Size & Deposit Calculator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Edit Seasonal Rates via Google Sheets"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "santorini-yacht-cruises-1",
+      "name": "Private 5-Hour Caldera Sunset Catamaran + Greek BBQ",
+      "subtitle": "Up to 6 guests (+€110 per extra guest)",
+      "priceWeekday": 1190,
+      "priceWeekend": 1309,
+      "maxGuests": 6,
+      "extraGuestFee": 110,
+      "depositPercent": 30,
+      "highlights": [
+        "Private licensed skipper, crew & welcome drinks",
+        "Snorkeling gear, towels & customizable coastal stops",
+        "Direct marina pricing — zero broker fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "santorini-yacht-cruises-2",
+      "name": "Private Morning Red Beach, White Beach & Hot Springs Sail",
+      "subtitle": "Up to 6 guests — golden hour & signature highlights",
+      "priceWeekday": 990,
+      "priceWeekend": 1089,
+      "maxGuests": 6,
+      "extraGuestFee": 110,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth audio, chilled prosecco/soft drinks & sunset views",
+        "Instant WhatsApp availability check",
+        "Flexible rescheduling for weather"
+      ],
+      "recommended": false
+    }
+  ]
+}
