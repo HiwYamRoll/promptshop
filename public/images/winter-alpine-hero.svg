@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B1938"/>
+      <stop offset="48%" stop-color="#1E3A8A"/>
+      <stop offset="82%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="78%" cy="28%" r="36%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#FDE68A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="yotei" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="yoteiShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="slope1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+    <linearGradient id="slope2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <rect width="1280" height="720" fill="url(#sunGlow)"/>
+  <circle cx="995" cy="195" r="44" fill="#FFFBEB" opacity="0.9"/>
+
+  <!-- Distant Mount Yotei Silhouette -->
+  <polygon points="180,520 520,175 560,170 940,520" fill="url(#yotei)"/>
+  <polygon points="540,172 560,170 940,520 650,520 570,295" fill="url(#yoteiShadow)" opacity="0.55"/>
+  <!-- Snow ridges -->
+  <polygon points="520,175 540,172 475,285 430,275" fill="#FFFFFF" opacity="0.85"/>
+  <polygon points="540,172 560,170 615,270 568,262" fill="#F1F5F9" opacity="0.8"/>
+
+  <!-- Mid-ground alpine ridge -->
+  <path d="M0,455 Q230,360 470,445 T980,415 T1280,450 L1280,720 L0,720 Z" fill="#1E293B" opacity="0.45"/>
+  <path d="M0,490 Q310,410 640,495 T1280,465 L1280,720 L0,720 Z" fill="url(#slope1)"/>
+
+  <!-- Pine Forest Band -->
+  <g fill="#0F2942">
+    <polygon points="70,545 92,475 114,545"/>
+    <polygon points="110,550 138,460 166,550"/>
+    <polygon points="160,555 182,488 204,555"/>
+    <polygon points="210,560 236,472 262,560"/>
+    <polygon points="265,565 288,495 310,565"/>
+    <polygon points="940,545 968,468 996,545"/>
+    <polygon points="995,540 1028,448 1060,540"/>
+    <polygon points="1055,545 1085,462 1115,545"/>
+    <polygon points="1120,550 1152,455 1184,550"/>
+    <polygon points="1185,555 1218,468 1250,555"/>
+  </g>
+
+  <!-- Foreground Fresh Powder Slope + Ski Tracks -->
+  <path d="M0,560 Q410,495 820,580 T1280,535 L1280,720 L0,720 Z" fill="url(#slope2)"/>
+  <path d="M510,535 C585,575 615,640 735,720" fill="none" stroke="#93C5FD" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M532,533 C607,573 640,638 765,720" fill="none" stroke="#93C5FD" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Warm Luxury Timber Ski Chalet -->
+  <g transform="translate(815,470)">
+    <polygon points="0,48 82,0 164,48" fill="#1E293B"/>
+    <polygon points="12,48 82,7 152,48" fill="#F8FAFC"/>
+    <rect x="18" y="48" width="128" height="68" fill="#3B251A"/>
+    <rect x="34" y="64" width="26" height="32" rx="3" fill="#FBBF24"/>
+    <rect x="69" y="64" width="26" height="32" rx="3" fill="#FDE68A"/>
+    <rect x="104" y="64" width="26" height="32" rx="3" fill="#FBBF24"/>
+  </g>
+
+  <!-- Subtle falling snow particles -->
+  <g fill="#FFFFFF" opacity="0.65">
+    <circle cx="145" cy="140" r="3"/><circle cx="320" cy="95" r="2.5"/><circle cx="485" cy="120" r="3"/>
+    <circle cx="715" cy="105" r="2.5"/><circle cx="860" cy="160" r="3"/><circle cx="1140" cy="130" r="2.5"/>
+    <circle cx="240" cy="260" r="2"/><circle cx="790" cy="240" r="2.5"/><circle cx="1080" cy="285" r="2"/>
+  </g>
+</svg>
