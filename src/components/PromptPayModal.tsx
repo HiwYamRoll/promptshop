@@ -10,6 +10,8 @@ interface PromptPayModalProps {
   accountName?: string;
   amount: number;
   title?: string;
+  lang?: 'th' | 'en';
+  viaWhatsApp?: boolean;
   lineOrderUrl?: string;
   onCopyOrderText?: () => void;
   copiedOrder?: boolean;
@@ -22,12 +24,17 @@ export function PromptPayModal({
   target,
   accountName,
   amount,
-  title = 'สแกนจ่ายผ่านพร้อมเพย์',
+  title,
+  lang = 'th',
+  viaWhatsApp = false,
   lineOrderUrl,
   onCopyOrderText,
   copiedOrder,
   isPreviewDemo,
 }: PromptPayModalProps) {
+  const isEn = lang === 'en';
+  const resolvedTitle = title ?? (isEn ? 'Scan Thai PromptPay QR' : 'สแกนจ่ายผ่านพร้อมเพย์');
+
   const [qrUrl, setQrUrl] = useState<string>('');
   const [error, setError] = useState<string>('');
   const [copiedId, setCopiedId] = useState(false);
@@ -41,12 +48,20 @@ export function PromptPayModal({
         if (active) setQrUrl(res.dataUrl);
       })
       .catch((err) => {
-        if (active) setError(err instanceof Error ? err.message : 'ไม่สามารถสร้าง QR ได้');
+        if (active) {
+          setError(
+            err instanceof Error
+              ? err.message
+              : isEn
+                ? 'Unable to generate PromptPay QR'
+                : 'ไม่สามารถสร้าง QR ได้',
+          );
+        }
       });
     return () => {
       active = false;
     };
-  }, [open, target, amount]);
+  }, [open, target, amount, isEn]);
 
   if (!open) return null;
 
@@ -71,7 +86,7 @@ export function PromptPayModal({
           <div className="flex items-center gap-2.5">
             <QrCode className="h-5 w-5 text-sky-300" />
             <div>
-              <p className="text-sm font-semibold tracking-wide">{title}</p>
+              <p className="text-sm font-semibold tracking-wide">{resolvedTitle}</p>
               <p className="text-xs text-sky-200">Thai QR Payment • EMVCo Standard</p>
             </div>
           </div>
@@ -79,7 +94,7 @@ export function PromptPayModal({
             type="button"
             onClick={onClose}
             className="rounded-full p-1.5 text-white/80 transition hover:bg-white/15 hover:text-white"
-            aria-label="ปิดหน้าต่าง"
+            aria-label={isEn ? 'Close modal' : 'ปิดหน้าต่าง'}
           >
             <X className="h-5 w-5" />
           </button>
@@ -88,13 +103,25 @@ export function PromptPayModal({
         <div className="p-6 text-center">
           {isPreviewDemo && (
             <div className="mb-4 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-left text-xs text-amber-900">
-              <strong>โหมดตัวอย่างเดโม:</strong> QR นี้สร้างด้วยหมายเลขทดสอบ เมื่อเปิดใช้งานจริงจะเปลี่ยนเป็นบัญชีพร้อมเพย์ของร้านคุณโดยตรง
+              {isEn ? (
+                <>
+                  <strong>Demo Preview Mode:</strong> This QR uses a test PromptPay ID. When your
+                  live site launches, it connects directly to your Thai bank PromptPay account.
+                </>
+              ) : (
+                <>
+                  <strong>โหมดตัวอย่างเดโม:</strong> QR นี้สร้างด้วยหมายเลขทดสอบ
+                  เมื่อเปิดใช้งานจริงจะเปลี่ยนเป็นบัญชีพร้อมเพย์ของร้านคุณโดยตรง
+                </>
+              )}
             </div>
           )}
 
           {amount > 0 && (
             <div className="mb-3">
-              <p className="text-xs font-medium text-stone-500">ยอดที่ต้องชำระ</p>
+              <p className="text-xs font-medium text-stone-500">
+                {isEn ? 'Amount Due' : 'ยอดที่ต้องชำระ'}
+              </p>
               <p className="font-display text-3xl font-bold text-stone-900">{formatThb(amount)}</p>
             </div>
           )}
@@ -107,30 +134,42 @@ export function PromptPayModal({
             </div>
           ) : (
             <div className="mx-auto flex h-56 w-56 items-center justify-center rounded-2xl bg-stone-100 text-sm text-stone-500">
-              กำลังสร้าง QR พร้อมเพย์...
+              {isEn ? 'Generating PromptPay QR...' : 'กำลังสร้าง QR พร้อมเพย์...'}
             </div>
           )}
 
           <div className="mt-4 rounded-2xl bg-stone-50 px-4 py-3 text-left text-xs text-stone-700">
             {accountName && (
-              <p className="font-semibold text-stone-900">ชื่อบัญชี: {accountName}</p>
+              <p className="font-semibold text-stone-900">
+                {isEn ? 'Account Name:' : 'ชื่อบัญชี:'} {accountName}
+              </p>
             )}
             <div className="mt-1 flex items-center justify-between gap-2">
-              <span>พร้อมเพย์: {maskPromptPayTarget(target)}</span>
+              <span>
+                {isEn ? 'PromptPay:' : 'พร้อมเพย์:'} {maskPromptPayTarget(target)}
+              </span>
               <button
                 type="button"
                 onClick={handleCopyId}
                 className="inline-flex items-center gap-1 rounded-lg border border-stone-200 bg-white px-2.5 py-1 text-xs font-medium text-stone-700 transition hover:bg-stone-100"
               >
-                {copiedId ? <Check className="h-3.5 w-3.5 text-emerald-600" /> : <Copy className="h-3.5 w-3.5" />}
-                {copiedId ? 'คัดลอกแล้ว' : 'คัดลอกเลข'}
+                {copiedId ? (
+                  <Check className="h-3.5 w-3.5 text-emerald-600" />
+                ) : (
+                  <Copy className="h-3.5 w-3.5" />
+                )}
+                {copiedId ? (isEn ? 'Copied' : 'คัดลอกแล้ว') : isEn ? 'Copy ID' : 'คัดลอกเลข'}
               </button>
             </div>
           </div>
 
           <div className="mt-3 flex items-start gap-2 rounded-xl bg-emerald-50/70 px-3 py-2 text-left text-[11px] text-emerald-900">
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-emerald-700" />
-            <span>กรุณาตรวจสอบชื่อบัญชีปลายทางบนแอปธนาคารก่อนยืนยันโอน แล้วส่งสลิปพร้อมออเดอร์เข้า LINE ร้านได้เลยครับ</span>
+            <span>
+              {isEn
+                ? `Verify the recipient name in your Thai banking app, then tap below to send your booking & payment slip via ${viaWhatsApp ? 'WhatsApp' : 'LINE'}.`
+                : 'กรุณาตรวจสอบชื่อบัญชีปลายทางบนแอปธนาคารก่อนยืนยันโอน แล้วส่งสลิปพร้อมออเดอร์เข้า LINE ร้านได้เลยครับ'}
+            </span>
           </div>
 
           <div className="mt-5 flex flex-col gap-2">
@@ -139,9 +178,19 @@ export function PromptPayModal({
                 href={lineOrderUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#06C755] px-4 py-3 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
+                className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3 text-sm font-semibold text-white transition ${
+                  viaWhatsApp
+                    ? 'bg-[#25D366] hover:bg-[#1ebe5d]'
+                    : 'bg-[#06C755] hover:bg-[#05b34c]'
+                }`}
               >
-                ส่งออเดอร์ & แนบสลิปทาง LINE ร้าน
+                {isEn
+                  ? viaWhatsApp
+                    ? 'Send Booking & Slip via WhatsApp'
+                    : 'Send Booking & Slip via LINE'
+                  : viaWhatsApp
+                    ? 'ส่งออเดอร์ & แนบสลิปทาง WhatsApp'
+                    : 'ส่งออเดอร์ & แนบสลิปทาง LINE ร้าน'}
                 <ExternalLink className="h-4 w-4" />
               </a>
             )}
@@ -151,8 +200,18 @@ export function PromptPayModal({
                 onClick={onCopyOrderText}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-2xl border border-stone-200 bg-white px-4 py-2.5 text-sm font-medium text-stone-700 transition hover:bg-stone-50"
               >
-                {copiedOrder ? <Check className="h-4 w-4 text-emerald-600" /> : <Copy className="h-4 w-4" />}
-                {copiedOrder ? 'คัดลอกข้อความออเดอร์แล้ว' : 'คัดลอกข้อความสรุปออเดอร์'}
+                {copiedOrder ? (
+                  <Check className="h-4 w-4 text-emerald-600" />
+                ) : (
+                  <Copy className="h-4 w-4" />
+                )}
+                {copiedOrder
+                  ? isEn
+                    ? 'Order Summary Copied'
+                    : 'คัดลอกข้อความออเดอร์แล้ว'
+                  : isEn
+                    ? 'Copy Order Summary'
+                    : 'คัดลอกข้อความสรุปออเดอร์'}
               </button>
             )}
           </div>

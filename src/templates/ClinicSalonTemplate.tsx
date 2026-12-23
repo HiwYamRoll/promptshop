@@ -554,6 +554,8 @@ export function ClinicSalonTemplate({ shop, onNavigate }: ClinicSalonTemplatePro
           target={shop.promptPayTarget}
           accountName={shop.promptPayAccountName}
           amount={200}
+          lang={lang}
+          viaWhatsApp={showWhatsApp}
           title={isEn ? 'Scan PromptPay Deposit (฿200)' : 'สแกนมัดจำล็อกคิว (200 บาท)'}
           lineOrderUrl={showWhatsApp ? whatsAppBookingUrl : lineBookingUrl}
           onCopyOrderText={handleCopyBooking}

@@ -610,6 +610,8 @@ export function SalePageTemplate({ shop, onNavigate }: SalePageTemplateProps) {
           target={shop.promptPayTarget}
           accountName={shop.promptPayAccountName}
           amount={pricing.depositThb}
+          lang={lang}
+          viaWhatsApp={showWhatsApp}
           title={
             isEn
               ? `Scan PromptPay Deposit (${activePkg.depositPercent}%)`

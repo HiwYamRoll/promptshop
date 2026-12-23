@@ -141,6 +141,12 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
 
   const isEn = lang === 'en';
 
+  useEffect(() => {
+    document.title = isEn
+      ? 'PromptShop Studio — Mobile Storefronts, QR Menus & WhatsApp Booking ($0/mo Hosting)'
+      : 'PromptShop Studio — เว็บหน้าร้าน เมนู QR & จองคิวเข้า LINE ไม่มีรายเดือน';
+  }, [isEn]);
+
   const switchLang = (next: 'th' | 'en') => {
     setLang(next);
     setPriceCurrency(next === 'en' ? 'USD' : 'THB');
@@ -440,7 +446,7 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
                   <div className="relative h-48 w-full sm:h-52">
                     <img
                       src={activeShop.heroImage}
-                      alt={activeShop.name}
+                      alt={isEn && activeShop.nameEn ? activeShop.nameEn : activeShop.name}
                       className="h-full w-full object-cover"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />
