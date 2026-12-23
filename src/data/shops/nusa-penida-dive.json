@@ -1,0 +1,66 @@
+{
+  "slug": "nusa-penida-dive",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Nusa Penida Dive Center",
+  "nameEn": "Nusa Penida Dive Center — Nusa Penida • Bali",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Nusa Penida • Bali — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Nusa Penida • Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Nusa Penida • Bali (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Nusa Penida • Bali",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+62 878 6226 4544",
+  "whatsappNumber": "+6287862264544",
+  "contactEmail": "infonusapenidadivecenter@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "nusa-penida-dive-1",
+      "name": "Manta Point & Crystal Bay 2 Fun Dives",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 115,
+      "priceWeekend": 115,
+      "maxGuests": 1,
+      "extraGuestFee": 115,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "nusa-penida-dive-2",
+      "name": "PADI Open Water Course (3 Days in Penida)",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 395,
+      "priceWeekend": 395,
+      "maxGuests": 1,
+      "extraGuestFee": 395,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

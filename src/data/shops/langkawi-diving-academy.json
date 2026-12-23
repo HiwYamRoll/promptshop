@@ -1,0 +1,66 @@
+{
+  "slug": "langkawi-diving-academy",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Langkawi Diving Academy",
+  "nameEn": "Langkawi Diving Academy — Langkawi • Malaysia",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Langkawi • Malaysia — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Langkawi • Malaysia",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Langkawi • Malaysia (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Langkawi • Malaysia",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+60 11 5596 9958",
+  "whatsappNumber": "+601155969958",
+  "contactEmail": "businesssm8388@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "langkawi-diving-academy-1",
+      "name": "Pulau Payar Marine Park 2-Dive Trip",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 95,
+      "priceWeekend": 95,
+      "maxGuests": 1,
+      "extraGuestFee": 95,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "langkawi-diving-academy-2",
+      "name": "Open Water Diver Certification Course",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 340,
+      "priceWeekend": 340,
+      "maxGuests": 1,
+      "extraGuestFee": 340,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

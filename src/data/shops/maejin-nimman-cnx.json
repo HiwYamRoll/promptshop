@@ -1,0 +1,55 @@
+{
+  "slug": "maejin-nimman-cnx",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Mae-Jin Restaurant Nimman",
+  "nameEn": "Mae-Jin Restaurant Nimman — Nimmanhaemin • Chiang Mai",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Mae-Jin Restaurant Nimman in Nimmanhaemin • Chiang Mai — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Authentic Thai • Nimman • Nimmanhaemin • Chiang Mai",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Nimmanhaemin • Chiang Mai",
+  "district": "Nimmanhaemin • Chiang Mai",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 86 910 2055",
+  "whatsappNumber": "+66869102055",
+  "contactEmail": "majjn.cnx@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Mae-Jin Restaurant Nimman (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "mj-1",
+      "category": "Signature Thai",
+      "name": "Authentic Northern & Royal Thai Sharing Set (2 Pax)",
+      "price": 690,
+      "description": "Curated tasting of 4 signature Thai dishes prepared fresh to order.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mj-2",
+      "category": "Drinks & Desserts",
+      "name": "Mango Sticky Rice + Thai Craft Iced Tea",
+      "price": 185,
+      "description": "Sweet ripe mango over warm pandan coconut sticky rice.",
+      "image": "./images/cafe-hero.jpg",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "surf-yoga-mirissa",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Surf & Yoga Mirissa",
+  "nameEn": "Surf & Yoga Mirissa — Mirissa • Sri Lanka",
+  "tagline": "Direct class passes, private coaching & session bookings at Surf & Yoga Mirissa (Mirissa • Sri Lanka) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Surf & Yoga Retreat • Sri Lanka • Mirissa • Sri Lanka",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Mirissa • Sri Lanka (Exact map pin & transfer details confirmed in chat)",
+  "district": "Mirissa • Sri Lanka",
+  "openHours": "Daily 07:30 – 20:00",
+  "contactEmail": "surfnyogamirissa@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "bookingTimeSlots": [
+    "07:00 Sunrise Surf",
+    "09:30 Morning Yoga",
+    "15:30 Sunset Surf",
+    "17:30 Yin Yoga"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "sym-1",
+      "category": "Surf & Yoga",
+      "name": "Private 2-Hour Mirissa Surf Coaching + Board",
+      "price": 40,
+      "durationMinutes": 120,
+      "description": "ISA-style local surf coaching with video tips & reef-safe sunblock.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sym-2",
+      "category": "Packages",
+      "name": "5-Day Surf & Daily Yoga South Coast Pack",
+      "price": 245,
+      "durationMinutes": 180,
+      "description": "5 coached surf sessions, 5 yoga classes & tuk-tuk spot transfers.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

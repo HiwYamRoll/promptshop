@@ -1,0 +1,71 @@
+{
+  "slug": "the-wall-fitness-cnx",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "The Wall Studio Chiang Mai",
+  "nameEn": "The Wall Studio Chiang Mai — Huay Kaew • Chiang Mai",
+  "tagline": "Direct class passes, private coaching & session bookings at The Wall Studio Chiang Mai (Huay Kaew • Chiang Mai) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Muay Thai, Yoga & Pilates • Huay Kaew • Chiang Mai",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Huay Kaew • Chiang Mai (Exact map pin & transfer details confirmed in chat)",
+  "district": "Huay Kaew • Chiang Mai",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+66 64 938 2127",
+  "whatsappNumber": "+66649382127",
+  "contactEmail": "thestudiothewall@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "The Wall Studio Chiang Mai (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#271C24",
+    "accent": "#A8586B",
+    "surface": "#FCF9F7",
+    "ink": "#271C24"
+  },
+  "bookingTimeSlots": [
+    "09:00 Pilates / Yoga",
+    "11:00 Lady Muay Thai",
+    "16:30 Mixed Muay Thai",
+    "18:30 Evening Flow"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "twf-1",
+      "category": "Muay Thai",
+      "name": "Mixed or Lady Muay Thai Class (Drop-In)",
+      "price": 400,
+      "durationMinutes": 75,
+      "description": "Beginner-friendly technical Muay Thai fitness in air-conditioned studio.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "twf-2",
+      "category": "Yoga & Pilates",
+      "name": "Mat Pilates & Core Sculpt Session",
+      "price": 380,
+      "durationMinutes": 60,
+      "description": "Strengthen core stability, posture & flexibility with boutique class sizes.",
+      "badge": "Trending",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "twf-3",
+      "category": "Passes",
+      "name": "10-Class All-Access Studio Pass",
+      "price": 3200,
+      "durationMinutes": 75,
+      "description": "Mix & match Muay Thai, Yoga & Pilates classes freely.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

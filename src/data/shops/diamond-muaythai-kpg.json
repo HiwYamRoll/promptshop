@@ -1,0 +1,68 @@
+{
+  "slug": "diamond-muaythai-kpg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Diamond Muay Thai Koh Phangan",
+  "nameEn": "Diamond Muay Thai Koh Phangan — Nai Wok • Koh Phangan",
+  "tagline": "Direct class passes, private coaching & session bookings at Diamond Muay Thai Koh Phangan (Nai Wok • Koh Phangan) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Muay Thai Camp • Nai Wok • Koh Phangan",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Nai Wok • Koh Phangan (Exact map pin & transfer details confirmed in chat)",
+  "district": "Nai Wok • Koh Phangan",
+  "openHours": "Daily 07:30 – 20:00",
+  "contactEmail": "diamondmuaythaibookings@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Diamond Muay Thai Koh Phangan (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1F1412",
+    "accent": "#C2410C",
+    "surface": "#FAF6F2",
+    "ink": "#1F1412"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Training",
+    "10:30 Private 1-on-1",
+    "16:00 Afternoon Training"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "dmt-1",
+      "category": "Training",
+      "name": "Single Group Muay Thai Session",
+      "price": 450,
+      "durationMinutes": 90,
+      "description": "Authentic Thai coaching for beginners to active island fighters.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dmt-2",
+      "category": "Private",
+      "name": "Private 1-on-1 Padwork with Kru",
+      "price": 1000,
+      "durationMinutes": 60,
+      "description": "Focused clinch, elbows, footwork & conditioning tailored to you.",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dmt-3",
+      "category": "Camp Packages",
+      "name": "1-Week All-Access Training Pass",
+      "price": 2800,
+      "durationMinutes": 90,
+      "description": "Train twice daily Monday to Saturday at Koh Phangan iconic camp.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

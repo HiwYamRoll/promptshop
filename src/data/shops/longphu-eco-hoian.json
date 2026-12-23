@@ -1,0 +1,57 @@
+{
+  "slug": "longphu-eco-hoian",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Long Phu Eco Tour Hoi An",
+  "nameEn": "Long Phu Eco Tour Hoi An — Cam Thanh • Hoi An Vietnam",
+  "tagline": "Direct class passes, private coaching & session bookings at Long Phu Eco Tour Hoi An (Cam Thanh • Hoi An Vietnam) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Basket Boat & Cooking Tour • Cam Thanh • Hoi An Vietnam",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Cam Thanh • Hoi An Vietnam (Exact map pin & transfer details confirmed in chat)",
+  "district": "Cam Thanh • Hoi An Vietnam",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+84 906 573 817",
+  "whatsappNumber": "+84906573817",
+  "contactEmail": "longphuhoian@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A1E",
+    "accent": "#2E7D32",
+    "surface": "#F5F8F5",
+    "ink": "#132A1E"
+  },
+  "bookingTimeSlots": [
+    "08:30 Morning Tour",
+    "13:30 Afternoon Tour",
+    "15:30 Sunset Basket Boat"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "lpe-1",
+      "category": "Eco Combos",
+      "name": "Coconut Forest Basket Boat + 4-Dish Cooking Class",
+      "price": 35,
+      "durationMinutes": 240,
+      "description": "Glide through Cam Thanh palm canals, catch crabs & cook authentic Hoi An dishes.",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "lpe-2",
+      "category": "Boat Tours",
+      "name": "Private Coconut Village Basket Boat (Per Boat)",
+      "price": 20,
+      "durationMinutes": 60,
+      "description": "Direct local pricing — zero tour-broker markup.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

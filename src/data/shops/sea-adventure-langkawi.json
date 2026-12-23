@@ -1,0 +1,66 @@
+{
+  "slug": "sea-adventure-langkawi",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "charter",
+  "name": "Sea Adventure Langkawi",
+  "nameEn": "Sea Adventure Langkawi — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Langkawi • Malaysia — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Langkawi • Malaysia",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Langkawi • Malaysia Marina / Pier Departure",
+  "district": "Langkawi • Malaysia",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+60 10 807 1465",
+  "whatsappNumber": "+60108071465",
+  "contactEmail": "seaadventurelangkawi@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sea-adventure-langkawi-1",
+      "name": "Private Kilim Mangrove & Eagle Feeding Boat Tour",
+      "subtitle": "Base rate up to 6 guests (+20 per extra guest)",
+      "priceWeekday": 190,
+      "priceWeekend": 209,
+      "maxGuests": 6,
+      "extraGuestFee": 20,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sea-adventure-langkawi-2",
+      "name": "Guided Jet Ski 8-Islands Safari (Per Ski)",
+      "subtitle": "Up to 6 guests — sunset & golden hour cruising",
+      "priceWeekday": 140,
+      "priceWeekend": 154,
+      "maxGuests": 6,
+      "extraGuestFee": 20,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}

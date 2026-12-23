@@ -1,0 +1,70 @@
+{
+  "slug": "yoga-with-ping-cnx",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Yoga with Ping Nimman",
+  "nameEn": "Yoga with Ping Nimman — Nimman • Chiang Mai",
+  "tagline": "Direct class passes, private coaching & session bookings at Yoga with Ping Nimman (Nimman • Chiang Mai) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Boutique Yoga Studio • Nimman • Chiang Mai",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Nimman • Chiang Mai (Exact map pin & transfer details confirmed in chat)",
+  "district": "Nimman • Chiang Mai",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+66 88 267 8909",
+  "whatsappNumber": "+66882678909",
+  "contactEmail": "yogawithping@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Yoga with Ping Nimman (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A1E",
+    "accent": "#2E7D32",
+    "surface": "#F5F8F5",
+    "ink": "#132A1E"
+  },
+  "bookingTimeSlots": [
+    "08:30 Morning Vinyasa",
+    "10:30 Alignment Flow",
+    "17:30 Sunset Yin & Restore"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "ywp-1",
+      "category": "Group Yoga",
+      "name": "Single Drop-In Yoga Class (Mats Included)",
+      "price": 350,
+      "durationMinutes": 75,
+      "description": "Mindful small-group Vinyasa, Hatha or Yin flow in serene Nimman studio.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ywp-2",
+      "category": "Class Packs",
+      "name": "5-Class Nomad Yoga Pass",
+      "price": 1500,
+      "durationMinutes": 75,
+      "description": "Flexible pass valid for 30 days across all daily classes.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ywp-3",
+      "category": "Private",
+      "name": "Private 1-on-1 or Couple Therapeutic Yoga",
+      "price": 1200,
+      "durationMinutes": 75,
+      "description": "Personalized breathwork, posture alignment & deep mobility session.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "tour-tiger-samui",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "transfer",
+  "unitLabelTh": "เที่ยว",
+  "name": "Tour Tiger Koh Samui",
+  "nameEn": "Tour Tiger Koh Samui — Private Airport Transfers & VIP Vans",
+  "tagline": "Fixed-price private airport transfers, licensed drivers & luxury Toyota Commuter / Alphard vans in Koh Samui • Surat Thani — instant WhatsApp booking.",
+  "categoryLabel": "Private Airport Transfer • Koh Samui • Surat Thani",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Koh Samui • Surat Thani Airport & Hotel Door-to-Door Pickup",
+  "district": "Koh Samui • Surat Thani",
+  "openHours": "24/7 Flight Tracking & Airport Meet-and-Greet",
+  "phone": "+66 83 222 4000",
+  "whatsappNumber": "+66832224000",
+  "contactEmail": "tourtigersamui@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Tour Tiger Koh Samui (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  },
+  "highlights": [
+    "Fixed All-In Price (Fuel & Tolls Included)",
+    "Free Flight Delay Monitoring",
+    "1-Tap WhatsApp Driver Dispatch",
+    "PromptPay & Cash Accepted"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "tour-tiger-samui-sedan",
+      "name": "Private Sedan / SUV (1–3 Passengers + Luggage)",
+      "subtitle": "Airport pickup with name sign — direct to your hotel or villa",
+      "priceWeekday": 650,
+      "priceWeekend": 650,
+      "maxGuests": 3,
+      "extraGuestFee": 200,
+      "depositPercent": 20,
+      "highlights": [
+        "Clean air-conditioned late-model Camry / Fortuner",
+        "Expressway tolls, fuel & 60-min flight wait included",
+        "Free baby seat on request"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "tour-tiger-samui-van",
+      "name": "VIP 9-Seat Commuter Van / Day Tour Charter",
+      "subtitle": "Spacious family & golf group van with reclining captain seats",
+      "priceWeekday": 950,
+      "priceWeekend": 950,
+      "maxGuests": 9,
+      "extraGuestFee": 250,
+      "depositPercent": 20,
+      "highlights": [
+        "Huge luggage space for suitcases & golf/dive bags",
+        "Friendly English-speaking licensed driver",
+        "Available for airport or 8-hour city/island tours"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "tour-tiger-samui-vip",
+      "name": "Executive Toyota Alphard Luxury Transfer",
+      "subtitle": "VIP lounge seating for executives, weddings & resort arrivals",
+      "priceWeekday": 2200,
+      "priceWeekend": 2200,
+      "maxGuests": 5,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "First-class leather captain chairs & bottled water",
+        "Direct hotel/airport/pier VIP service",
+        "Instant WhatsApp confirmation"
+      ],
+      "recommended": false
+    }
+  ]
+}

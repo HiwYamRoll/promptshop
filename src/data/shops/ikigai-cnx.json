@@ -1,0 +1,55 @@
+{
+  "slug": "ikigai-cnx",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Ikigai Restaurant Chiang Mai",
+  "nameEn": "Ikigai Restaurant Chiang Mai — Fa Ham • Chiang Mai",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Ikigai Restaurant Chiang Mai in Fa Ham • Chiang Mai — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Concept Dining • Chiang Mai • Fa Ham • Chiang Mai",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Fa Ham • Chiang Mai",
+  "district": "Fa Ham • Chiang Mai",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 82 126 2915",
+  "whatsappNumber": "+66821262915",
+  "contactEmail": "ikigaiconceptth@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Ikigai Restaurant Chiang Mai (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "iki-1",
+      "category": "Chef Tasting",
+      "name": "Seasonal 5-Course Ikigai Dinner Set",
+      "price": 1490,
+      "description": "Mindfully curated Japanese-inspired seasonal Chiang Mai produce.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Reserve Now",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "iki-2",
+      "category": "Craft Pairings",
+      "name": "Artisan Sake / Matcha Pairing Flight",
+      "price": 650,
+      "description": "Curated pairings matched to your tasting menu.",
+      "image": "./images/cafe-hero.jpg",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

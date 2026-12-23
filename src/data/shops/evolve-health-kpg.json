@@ -1,0 +1,71 @@
+{
+  "slug": "evolve-health-kpg",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Evolve Health Club Koh Phangan",
+  "nameEn": "Evolve Health Club Koh Phangan — Srithanu • Koh Phangan",
+  "tagline": "Direct class passes, private coaching & session bookings at Evolve Health Club Koh Phangan (Srithanu • Koh Phangan) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Gym, Muay Thai & Ice Bath • Srithanu • Koh Phangan",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Srithanu • Koh Phangan (Exact map pin & transfer details confirmed in chat)",
+  "district": "Srithanu • Koh Phangan",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+66 82 909 1738",
+  "whatsappNumber": "+66829091738",
+  "contactEmail": "evolvehc.th@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Evolve Health Club Koh Phangan (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1F1412",
+    "accent": "#C2410C",
+    "surface": "#FAF6F2",
+    "ink": "#1F1412"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Muay Thai",
+    "10:30 Sauna & Ice Bath",
+    "16:00 Afternoon Muay Thai",
+    "18:00 Open Gym / Recovery"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "ev-1",
+      "category": "Day Passes",
+      "name": "Full-Day Gym + Ice Bath + Herbal Sauna Pass",
+      "price": 450,
+      "durationMinutes": 120,
+      "description": "Full access to strength gym, cold plunge ice baths & hot sauna in Srithanu.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ev-2",
+      "category": "Muay Thai",
+      "name": "Muay Thai Group Session + Ice Bath Recovery",
+      "price": 650,
+      "durationMinutes": 120,
+      "description": "High-energy Thai padwork class followed by refreshing ice bath & sauna recovery.",
+      "badge": "Best Combo",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "ev-3",
+      "category": "Weekly / Monthly",
+      "name": "1-Week Unlimited Gym, Muay Thai & Ice Bath",
+      "price": 2900,
+      "durationMinutes": 90,
+      "description": "Ideal for Koh Phangan travelers & digital nomads.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

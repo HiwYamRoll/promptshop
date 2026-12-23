@@ -1,0 +1,52 @@
+{
+  "slug": "beans-to-cup-my",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Beans To Cup Specialty Coffee",
+  "nameEn": "Beans To Cup Specialty Coffee — Kuala Lumpur • Malaysia",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Beans To Cup Specialty Coffee in Kuala Lumpur • Malaysia — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Specialty Coffee & Wholesale • Kuala Lumpur • Malaysia",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Kuala Lumpur • Malaysia",
+  "district": "Kuala Lumpur • Malaysia",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+60 11 7339 6314",
+  "whatsappNumber": "+601173396314",
+  "contactEmail": "beanstocupmy@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "btc-1",
+      "category": "Coffee Subscriptions",
+      "name": "Barista Tasting Flight (3 × 200g Beans)",
+      "price": 29,
+      "description": "Order direct via WhatsApp for freshest roast dates & zero marketplace fees.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "btc-2",
+      "category": "Wholesale",
+      "name": "Office / Café Espresso Starter Pack (2 kg)",
+      "price": 62,
+      "description": "Custom roast profile with direct KL delivery.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

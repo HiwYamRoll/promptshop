@@ -1,0 +1,66 @@
+{
+  "slug": "mobula-divers-elnido",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Mobula Divers Sibaltan",
+  "nameEn": "Mobula Divers Sibaltan — Sibaltan • El Nido PH",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Sibaltan • El Nido PH — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Sibaltan • El Nido PH",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Sibaltan • El Nido PH (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Sibaltan • El Nido PH",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+63 905 278 9822",
+  "whatsappNumber": "+639052789822",
+  "contactEmail": "mobuladiver@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "mobula-divers-elnido-1",
+      "name": "Manta Ray Cleaning Station 2-Dive Safari",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 95,
+      "priceWeekend": 95,
+      "maxGuests": 1,
+      "extraGuestFee": 95,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "mobula-divers-elnido-2",
+      "name": "PADI Open Water Course on Quiet Reefs",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 390,
+      "priceWeekend": 390,
+      "maxGuests": 1,
+      "extraGuestFee": 390,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

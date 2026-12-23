@@ -1,0 +1,71 @@
+{
+  "slug": "phuket-muaythai-rawai",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Phuket Muay Thai Academy Rawai",
+  "nameEn": "Phuket Muay Thai Academy Rawai — Rawai • Phuket",
+  "tagline": "Direct class passes, private coaching & session bookings at Phuket Muay Thai Academy Rawai (Rawai • Phuket) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Muay Thai Academy • Rawai • Phuket",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Rawai • Phuket (Exact map pin & transfer details confirmed in chat)",
+  "district": "Rawai • Phuket",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+66 65 340 7948",
+  "whatsappNumber": "+66653407948",
+  "contactEmail": "phuketmuaythaiacademy@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Phuket Muay Thai Academy Rawai (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1F1412",
+    "accent": "#C2410C",
+    "surface": "#FAF6F2",
+    "ink": "#1F1412"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Group",
+    "10:30 Private Session",
+    "14:00 Private Session",
+    "16:30 Afternoon Group"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "pma-1",
+      "category": "Classes",
+      "name": "Muay Thai Group Training (Drop-In)",
+      "price": 500,
+      "durationMinutes": 90,
+      "description": "Technique drills, 5 rounds Thai pads, heavy bags & sparring options in Rawai.",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pma-2",
+      "category": "Private",
+      "name": "Private 1-on-1 Muay Thai Coaching",
+      "price": 1200,
+      "durationMinutes": 60,
+      "description": "Personal champion trainer dedicated 100% to your technique and fitness.",
+      "badge": "Top Rated",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pma-3",
+      "category": "Passes",
+      "name": "10-Class Flexible Punch Card",
+      "price": 4200,
+      "durationMinutes": 90,
+      "description": "Valid 60 days — great for Rawai/Nai Harn expats and long-stay guests.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

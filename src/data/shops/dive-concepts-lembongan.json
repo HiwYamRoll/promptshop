@@ -1,0 +1,66 @@
+{
+  "slug": "dive-concepts-lembongan",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Dive Concepts Nusa Lembongan",
+  "nameEn": "Dive Concepts Nusa Lembongan — Nusa Lembongan • Bali",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Nusa Lembongan • Bali — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Nusa Lembongan • Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Nusa Lembongan • Bali (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Nusa Lembongan • Bali",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+62 812 3684 5440",
+  "whatsappNumber": "+6281236845440",
+  "contactEmail": "info-lembongan@diveconcepts.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "dive-concepts-lembongan-1",
+      "name": "Manta Point & Mangrove Drift 2 Fun Dives",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 95,
+      "priceWeekend": 95,
+      "maxGuests": 1,
+      "extraGuestFee": 95,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "dive-concepts-lembongan-2",
+      "name": "3-Day Open Water Diver Certification",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 330,
+      "priceWeekend": 330,
+      "maxGuests": 1,
+      "extraGuestFee": 330,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

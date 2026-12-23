@@ -1,0 +1,52 @@
+{
+  "slug": "cuisine-de-garden-cnx",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Cuisine de Garden Chiang Mai",
+  "nameEn": "Cuisine de Garden Chiang Mai — Hang Dong • Chiang Mai",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Cuisine de Garden Chiang Mai in Hang Dong • Chiang Mai — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Nature Fine Dining • CNX • Hang Dong • Chiang Mai",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Hang Dong • Chiang Mai",
+  "district": "Hang Dong • Chiang Mai",
+  "openHours": "Daily 08:00 – 21:00",
+  "contactEmail": "cuisinedegarden@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Cuisine de Garden Chiang Mai (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "cdg-1",
+      "category": "Tasting Menu",
+      "name": "Chef Nature-Inspired Multi-Course Tasting Menu",
+      "price": 2490,
+      "description": "Celebrated Chiang Mai culinary experience inspired by local forest & farm ingredients.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Signature",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cdg-2",
+      "category": "Beverage Pairing",
+      "name": "Curated Wine or Non-Alcoholic Botanical Pairing",
+      "price": 1190,
+      "description": "Elevates each course with boutique pours and house infusions.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

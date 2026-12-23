@@ -1,0 +1,68 @@
+{
+  "slug": "sevenplus-travel-phuket",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "charter",
+  "name": "Seven Plus Boat Charters",
+  "nameEn": "Seven Plus Boat Charters — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Phuket • Thailand — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Phuket • Thailand",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Phuket • Thailand Marina / Pier Departure",
+  "district": "Phuket • Thailand",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+66 62 256 7120",
+  "whatsappNumber": "+66622567120",
+  "contactEmail": "waen7plus@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Seven Plus Boat Charters (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sevenplus-travel-phuket-1",
+      "name": "Private Speedboat Full Day — Phi Phi & Khai Islands",
+      "subtitle": "Base rate up to 8 guests (+900 per extra guest)",
+      "priceWeekday": 18500,
+      "priceWeekend": 20350,
+      "maxGuests": 8,
+      "extraGuestFee": 900,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sevenplus-travel-phuket-2",
+      "name": "Private Half-Day Coral & Racha Island Hopping",
+      "subtitle": "Up to 8 guests — sunset & golden hour cruising",
+      "priceWeekday": 12500,
+      "priceWeekend": 13750,
+      "maxGuests": 8,
+      "extraGuestFee": 900,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}

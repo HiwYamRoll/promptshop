@@ -1,0 +1,66 @@
+{
+  "slug": "sidive-cebu",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "SiDive Mactan Cebu",
+  "nameEn": "SiDive Mactan Cebu — Mactan • Cebu Philippines",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Mactan • Cebu Philippines — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Mactan • Cebu Philippines",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Mactan • Cebu Philippines (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Mactan • Cebu Philippines",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+44 786 346 6103",
+  "whatsappNumber": "+447863466103",
+  "contactEmail": "sidiveph@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "sidive-cebu-1",
+      "name": "Olango Marine Sanctuary 2 Fun Dives",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 79,
+      "priceWeekend": 79,
+      "maxGuests": 1,
+      "extraGuestFee": 79,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "sidive-cebu-2",
+      "name": "PADI Open Water / Junior Diver Course",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 345,
+      "priceWeekend": 345,
+      "maxGuests": 1,
+      "extraGuestFee": 345,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

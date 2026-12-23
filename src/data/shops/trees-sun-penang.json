@@ -1,0 +1,52 @@
+{
+  "slug": "trees-sun-penang",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Trees and Sun Outdoor Penang",
+  "nameEn": "Trees and Sun Outdoor Penang — Georgetown • Penang Malaysia",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Trees and Sun Outdoor Penang in Georgetown • Penang Malaysia — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Outdoor & Water Adventure Gear • Georgetown • Penang Malaysia",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Georgetown • Penang Malaysia",
+  "district": "Georgetown • Penang Malaysia",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+60 14 997 6558",
+  "whatsappNumber": "+60149976558",
+  "contactEmail": "treesandsunoutdoor@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "tsp-1",
+      "category": "Snorkel & Dive Gear",
+      "name": "Pro Freedive Mask, Snorkel & Dry Bag Kit",
+      "price": 45,
+      "description": "Reserve gear for pickup in Georgetown or island delivery via WhatsApp.",
+      "image": "./images/tourism-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "tsp-2",
+      "category": "Camp & Trek",
+      "name": "Ultralight Hammock & Trekking Daypack Set",
+      "price": 59,
+      "description": "Curated tropical outdoor essentials tested for Malaysia trails.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

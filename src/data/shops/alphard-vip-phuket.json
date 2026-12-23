@@ -1,0 +1,85 @@
+{
+  "slug": "alphard-vip-phuket",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "transfer",
+  "unitLabelTh": "เที่ยว",
+  "name": "Alphard Private Rental Phuket",
+  "nameEn": "Alphard Private Rental Phuket — Private Airport Transfers & VIP Vans",
+  "tagline": "Fixed-price private airport transfers, licensed drivers & luxury Toyota Commuter / Alphard vans in Phuket VIP Transport — instant WhatsApp booking.",
+  "categoryLabel": "Private Airport Transfer • Phuket VIP Transport",
+  "heroImage": "./images/villa-hero.jpg",
+  "address": "Phuket VIP Transport Airport & Hotel Door-to-Door Pickup",
+  "district": "Phuket VIP Transport",
+  "openHours": "24/7 Flight Tracking & Airport Meet-and-Greet",
+  "phone": "+66 96 639 1595",
+  "whatsappNumber": "+66966391595",
+  "contactEmail": "owen301450@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Alphard Private Rental Phuket (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#0F172A",
+    "accent": "#D97706",
+    "surface": "#F8FAFC",
+    "ink": "#0F172A"
+  },
+  "highlights": [
+    "Fixed All-In Price (Fuel & Tolls Included)",
+    "Free Flight Delay Monitoring",
+    "1-Tap WhatsApp Driver Dispatch",
+    "PromptPay & Cash Accepted"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "alphard-vip-phuket-sedan",
+      "name": "Private Sedan / SUV (1–3 Passengers + Luggage)",
+      "subtitle": "Airport pickup with name sign — direct to your hotel or villa",
+      "priceWeekday": 1200,
+      "priceWeekend": 1200,
+      "maxGuests": 3,
+      "extraGuestFee": 200,
+      "depositPercent": 20,
+      "highlights": [
+        "Clean air-conditioned late-model Camry / Fortuner",
+        "Expressway tolls, fuel & 60-min flight wait included",
+        "Free baby seat on request"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "alphard-vip-phuket-van",
+      "name": "VIP 9-Seat Commuter Van / Day Tour Charter",
+      "subtitle": "Spacious family & golf group van with reclining captain seats",
+      "priceWeekday": 1600,
+      "priceWeekend": 1600,
+      "maxGuests": 9,
+      "extraGuestFee": 250,
+      "depositPercent": 20,
+      "highlights": [
+        "Huge luggage space for suitcases & golf/dive bags",
+        "Friendly English-speaking licensed driver",
+        "Available for airport or 8-hour city/island tours"
+      ],
+      "recommended": false
+    },
+    {
+      "id": "alphard-vip-phuket-vip",
+      "name": "Executive Toyota Alphard Luxury Transfer",
+      "subtitle": "VIP lounge seating for executives, weddings & resort arrivals",
+      "priceWeekday": 2900,
+      "priceWeekend": 2900,
+      "maxGuests": 5,
+      "extraGuestFee": 0,
+      "depositPercent": 30,
+      "highlights": [
+        "First-class leather captain chairs & bottled water",
+        "Direct hotel/airport/pier VIP service",
+        "Instant WhatsApp confirmation"
+      ],
+      "recommended": false
+    }
+  ]
+}

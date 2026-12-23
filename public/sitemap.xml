@@ -2,7 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hiwyamroll.github.io/promptshop/</loc>
-    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/en</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/s/baan-khao-cafe</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/s/luxe-nail-studio</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/s/siam-pool-villa</loc>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hiwyamroll.github.io/promptshop/#/s/phuket-diving-club</loc>
+    <priority>0.9</priority>
   </url>
 </urlset>

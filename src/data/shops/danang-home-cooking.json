@@ -1,0 +1,57 @@
+{
+  "slug": "danang-home-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Da Nang Home Cooking Class",
+  "nameEn": "Da Nang Home Cooking Class — Da Nang • Vietnam",
+  "tagline": "Direct class passes, private coaching & session bookings at Da Nang Home Cooking Class (Da Nang • Vietnam) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Vietnamese Cooking Class • Da Nang • Vietnam",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Da Nang • Vietnam (Exact map pin & transfer details confirmed in chat)",
+  "district": "Da Nang • Vietnam",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+84 97 612 8977",
+  "whatsappNumber": "+84976128977",
+  "contactEmail": "danangcooking@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "bookingTimeSlots": [
+    "08:30 Morning Market Class",
+    "14:00 Afternoon Class",
+    "17:00 Private Dinner Class"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "dhc-1",
+      "category": "Cooking Classes",
+      "name": "Local Market Tour + 4-Dish Vietnamese Cooking",
+      "price": 39,
+      "durationMinutes": 210,
+      "description": "Cook Pho, Fresh Spring Rolls, Banh Xeo & Egg Coffee in a warm family kitchen.",
+      "badge": "Most Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "dhc-2",
+      "category": "Private",
+      "name": "Private Family / Group Culinary Experience (2 Pax)",
+      "price": 95,
+      "durationMinutes": 240,
+      "description": "Custom Vietnamese menu with private hotel pickup in Da Nang.",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

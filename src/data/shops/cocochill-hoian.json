@@ -1,0 +1,57 @@
+{
+  "slug": "cocochill-hoian",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "CocoChill Hoi An Tours",
+  "nameEn": "CocoChill Hoi An Tours — Hoi An • Vietnam",
+  "tagline": "Direct class passes, private coaching & session bookings at CocoChill Hoi An Tours (Hoi An • Vietnam) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Basket Boat & Cooking • Hoi An • Vietnam",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Hoi An • Vietnam (Exact map pin & transfer details confirmed in chat)",
+  "district": "Hoi An • Vietnam",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+84 905 958 630",
+  "whatsappNumber": "+84905958630",
+  "contactEmail": "cocochillhoian@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "bookingTimeSlots": [
+    "09:00 Morning Experience",
+    "14:00 Afternoon Experience",
+    "16:30 Sunset Boat"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "cch-1",
+      "category": "Experiences",
+      "name": "Basket Boat Ride + Lantern Making + Cooking Combo",
+      "price": 42,
+      "durationMinutes": 240,
+      "description": "Three iconic Hoi An experiences in one seamless direct-booked half day.",
+      "badge": "Best Value",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "cch-2",
+      "category": "Cooking",
+      "name": "Hands-On Hoi An Cooking Class (4 Dishes)",
+      "price": 32,
+      "durationMinutes": 180,
+      "description": "Fresh herb garden pickup & family-recipe sauces.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

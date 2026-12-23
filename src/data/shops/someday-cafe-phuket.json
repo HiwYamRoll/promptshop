@@ -1,0 +1,55 @@
+{
+  "slug": "someday-cafe-phuket",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Someday Café Phuket",
+  "nameEn": "Someday Café Phuket — Old Town • Phuket",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Someday Café Phuket in Old Town • Phuket — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Old Town Café & Events • Old Town • Phuket",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Old Town • Phuket",
+  "district": "Old Town • Phuket",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 82 441 4628",
+  "whatsappNumber": "+66824414628",
+  "contactEmail": "Somedaycafe2023@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Someday Café Phuket (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "scp-1",
+      "category": "Signature Coffee",
+      "name": "Phuket Old Town Dirty Latte",
+      "price": 130,
+      "description": "Double ristretto poured over chilled house cream milk.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "House Pick",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "scp-2",
+      "category": "Catering & Cakes",
+      "name": "Artisan Croffle & Cake Box (6 pcs)",
+      "price": 540,
+      "description": "Great for Phuket Town meetings, villa brunches & birthdays.",
+      "image": "./images/cafe-signature.jpg",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

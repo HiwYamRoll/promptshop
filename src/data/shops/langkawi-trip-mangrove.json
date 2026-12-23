@@ -1,0 +1,66 @@
+{
+  "slug": "langkawi-trip-mangrove",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "charter",
+  "name": "Langkawi Trip Mangrove Tours",
+  "nameEn": "Langkawi Trip Mangrove Tours — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Kilim Geoforest • Langkawi — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Kilim Geoforest • Langkawi",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Kilim Geoforest • Langkawi Marina / Pier Departure",
+  "district": "Kilim Geoforest • Langkawi",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+60 11 1187 0037",
+  "whatsappNumber": "+601111870037",
+  "contactEmail": "langkawitrip99@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "langkawi-trip-mangrove-1",
+      "name": "Private 4-Hour Kilim Geoforest Park Boat Charter",
+      "subtitle": "Base rate up to 6 guests (+15 per extra guest)",
+      "priceWeekday": 135,
+      "priceWeekend": 149,
+      "maxGuests": 6,
+      "extraGuestFee": 15,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "langkawi-trip-mangrove-2",
+      "name": "Private 2-Hour Bat Cave & Floating Fish Farm Tour",
+      "subtitle": "Up to 6 guests — sunset & golden hour cruising",
+      "priceWeekday": 95,
+      "priceWeekend": 105,
+      "maxGuests": 6,
+      "extraGuestFee": 15,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "freediving-malaysia",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "course",
+  "name": "Freediving Adventure Malaysia",
+  "nameEn": "Freediving Adventure Malaysia — Kuala Lumpur • Malaysia",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Kuala Lumpur • Malaysia — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Kuala Lumpur • Malaysia",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Kuala Lumpur • Malaysia (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Kuala Lumpur • Malaysia",
+  "openHours": "Daily 07:30 – 19:30",
+  "contactEmail": "freedivingadventuremalaysia@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "freediving-malaysia-1",
+      "name": "Intro Pool Freediving & Breath-Hold Workshop",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 75,
+      "priceWeekend": 75,
+      "maxGuests": 1,
+      "extraGuestFee": 75,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "freediving-malaysia-2",
+      "name": "Certified Level 1 Ocean Freediver Course",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 260,
+      "priceWeekend": 260,
+      "maxGuests": 1,
+      "extraGuestFee": 260,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

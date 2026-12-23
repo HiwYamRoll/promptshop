@@ -1,0 +1,66 @@
+{
+  "slug": "legend-diving-penida",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Legend Diving Penida",
+  "nameEn": "Legend Diving Penida — Toyapakeh • Nusa Penida Bali",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Toyapakeh • Nusa Penida Bali — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Toyapakeh • Nusa Penida Bali",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Toyapakeh • Nusa Penida Bali (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Toyapakeh • Nusa Penida Bali",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+62 858 5786 1936",
+  "whatsappNumber": "+6285857861936",
+  "contactEmail": "info@penidadivecenter.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "legend-diving-penida-1",
+      "name": "Manta Ray & Drift Reef 2-Dive Boat Trip",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 120,
+      "priceWeekend": 120,
+      "maxGuests": 1,
+      "extraGuestFee": 120,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "legend-diving-penida-2",
+      "name": "Discover Scuba Diving (Beginners — 2 Dives)",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 140,
+      "priceWeekend": 140,
+      "maxGuests": 1,
+      "extraGuestFee": 140,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

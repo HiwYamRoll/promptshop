@@ -1,0 +1,56 @@
+{
+  "slug": "montree-bistro-phuket",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Montree Cafe & Bistro",
+  "nameEn": "Montree Cafe & Bistro — Phuket Town • Phuket",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Montree Cafe & Bistro in Phuket Town • Phuket — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "All-Day Café & Local Bistro • Phuket Town • Phuket",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Phuket Town • Phuket",
+  "district": "Phuket Town • Phuket",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 91 740 9898",
+  "whatsappNumber": "+66917409898",
+  "contactEmail": "montreecafeandbistro@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Montree Cafe & Bistro (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "mbp-1",
+      "category": "Phuket Signatures",
+      "name": "Phuket Braised Pork Belly (Moo Hong) + Rice",
+      "price": 220,
+      "description": "Heritage Southern recipe slow-simmered with aromatic spices.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Must Try",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "mbp-2",
+      "category": "Specialty Drinks",
+      "name": "Yuzu Espresso Tonic / Dirty Coffee",
+      "price": 135,
+      "description": "Refreshing craft espresso crafted for warm Phuket afternoons.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

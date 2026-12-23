@@ -1,0 +1,68 @@
+{
+  "slug": "pattaya-yacht-charters",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "charter",
+  "name": "Pattaya Yacht Charters",
+  "nameEn": "Pattaya Yacht Charters — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Ocean Marina • Pattaya — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Ocean Marina • Pattaya",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Ocean Marina • Pattaya Marina / Pier Departure",
+  "district": "Ocean Marina • Pattaya",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+66 87 645 7771",
+  "whatsappNumber": "+66876457771",
+  "contactEmail": "info@pattayayachtcharters.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Pattaya Yacht Charters (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "pattaya-yacht-charters-1",
+      "name": "Full-Day Luxury Catamaran — Koh Phai & Monkey Island",
+      "subtitle": "Base rate up to 10 guests (+1000 per extra guest)",
+      "priceWeekday": 26900,
+      "priceWeekend": 29590,
+      "maxGuests": 10,
+      "extraGuestFee": 1000,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "pattaya-yacht-charters-2",
+      "name": "4-Hour Sunset Yacht Party from Ocean Marina",
+      "subtitle": "Up to 10 guests — sunset & golden hour cruising",
+      "priceWeekday": 18900,
+      "priceWeekend": 20790,
+      "maxGuests": 10,
+      "extraGuestFee": 1000,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}

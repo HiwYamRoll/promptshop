@@ -17,8 +17,8 @@ import {
   Zap,
 } from 'lucide-react';
 import { AGENCY_CONFIG } from '../config/agency';
-import { FLAGSHIP_SHOPS } from '../data/shops';
-import { formatMoney, formatThb } from '../lib/line-order';
+import { FLAGSHIP_SHOPS, GALLERY_SHOPS, TOTAL_SHOP_COUNT } from '../data/shops';
+import { buildLineDeepLink, formatMoney, formatThb } from '../lib/line-order';
 import { generatePromptPayQrDataUrl } from '../lib/promptpay';
 
 interface AgencyHomeProps {
@@ -131,6 +131,11 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [copiedLine, setCopiedLine] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
+  const [galleryFilter, setGalleryFilter] = useState<'all' | 'cafe-menu' | 'clinic-salon' | 'sale-page'>('all');
+  const [reqBizName, setReqBizName] = useState('');
+  const [reqBizType, setReqBizType] = useState('');
+  const [reqBizLink, setReqBizLink] = useState('');
+  const [copiedReq, setCopiedReq] = useState(false);
 
   useEffect(() => {
     setLang(initialLang);
@@ -199,6 +204,45 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
     'Hi PromptShop Studio,\n\nI would like a free custom mobile storefront / QR menu demo for my business:\n- Business Name:\n- Location / City:\n- Type (Cafe / Dive / Tour / Villa / Salon / Other):\n- Preferred WhatsApp / LINE / Website link:\n\nThank you!',
   );
   const mailtoUrl = `mailto:${AGENCY_CONFIG.contactEmail}?subject=${emailSubject}&body=${emailBody}`;
+
+  const filteredGallery =
+    galleryFilter === 'all'
+      ? GALLERY_SHOPS
+      : GALLERY_SHOPS.filter((s) => s.template === galleryFilter);
+
+  const customDemoMessage = isEn
+    ? [
+        'Hi PromptShop Studio! Please build a FREE custom mobile demo for my business:',
+        `• Business Name: ${reqBizName.trim() || '(my business)'}`,
+        `• Category / Niche: ${reqBizType.trim() || 'Cafe / Tour / Salon / Clinic'}`,
+        `• Website / IG / Maps: ${reqBizLink.trim() || '(will share in chat)'}`,
+        'Thank you!',
+      ].join('\n')
+    : [
+        'สวัสดีครับ PromptShop Studio ขอให้ช่วยทำเว็บตัวอย่างฟรีสำหรับร้านของผมครับ:',
+        `• ชื่อร้าน/ธุรกิจ: ${reqBizName.trim() || '(แจ้งชื่อร้าน)'}`,
+        `• ประเภทธุรกิจ: ${reqBizType.trim() || 'คาเฟ่ / คลินิก / พูลวิลล่า / ทัวร์'}`,
+        `• ลิงก์เพจ / IG / Google Maps: ${reqBizLink.trim() || '(ส่งให้ในแชท)'}`,
+        'ขอบคุณครับ!',
+      ].join('\n');
+
+  const customEmailHref = `mailto:${AGENCY_CONFIG.contactEmail}?subject=${encodeURIComponent(
+    isEn
+      ? `Free Demo Request — ${reqBizName.trim() || 'My Business'}`
+      : `ขอตัวอย่างเว็บฟรี — ${reqBizName.trim() || 'ร้านของฉัน'}`,
+  )}&body=${encodeURIComponent(customDemoMessage)}`;
+
+  const customLineShareHref = buildLineDeepLink({ message: customDemoMessage });
+
+  const handleCopyReq = async () => {
+    try {
+      await navigator.clipboard.writeText(customDemoMessage);
+      setCopiedReq(true);
+      setTimeout(() => setCopiedReq(false), 1800);
+    } catch {
+      // ignore
+    }
+  };
 
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0B2923]">
@@ -726,6 +770,85 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
         </div>
       </section>
 
+      {/* 12-Industry Live Showcase Gallery */}
+      <section id="gallery" className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p className="text-xs font-bold tracking-[0.16em] text-[#059669] uppercase">
+              {isEn
+                ? `${TOTAL_SHOP_COUNT}+ Built Industry Prototypes`
+                : `ตัวอย่างจริงกว่า ${TOTAL_SHOP_COUNT}+ ธุรกิจ`}
+            </p>
+            <h2 className="mt-1 text-2xl font-bold text-[#0B2923] sm:text-3xl">
+              {isEn
+                ? 'Explore Live Storefronts Across 12 Industries'
+                : 'ดูตัวอย่างเว็บจริงแยกตามประเภทธุรกิจ (กดเล่นได้ทุกหน้า)'}
+            </h2>
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {(
+              [
+                ['all', isEn ? 'All (12)' : 'ทั้งหมด (12)'],
+                ['cafe-menu', isEn ? 'Cafés & Food' : 'คาเฟ่ & อาหาร'],
+                ['clinic-salon', isEn ? 'Clinics, Salons & Gyms' : 'คลินิก / ทำเล็บ / ค่ายมวย'],
+                ['sale-page', isEn ? 'Tours, Villas & Solar' : 'ทัวร์ / วิลล่า / โซล่า'],
+              ] as const
+            ).map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                onClick={() => setGalleryFilter(key)}
+                className={`rounded-full px-3.5 py-1.5 text-xs font-bold transition ${
+                  galleryFilter === key
+                    ? 'bg-[#0B2923] text-white'
+                    : 'border border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                }`}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {filteredGallery.map((shop) => (
+            <button
+              key={shop.slug}
+              type="button"
+              onClick={() => onNavigate(`#/s/${shop.slug}`)}
+              className="group overflow-hidden rounded-2xl border border-slate-200 bg-white text-left shadow-2xs transition hover:-translate-y-0.5 hover:border-emerald-500/50 hover:shadow-md"
+            >
+              <div className="relative h-32 w-full overflow-hidden bg-slate-100">
+                <img
+                  src={shop.heroImage}
+                  alt={isEn && shop.nameEn ? shop.nameEn : shop.name}
+                  className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                  loading="lazy"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+                <span className="absolute bottom-2 left-2.5 rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-bold text-[#0B2923]">
+                  {shop.currency} • {shop.defaultLang === 'en' ? 'EN / WhatsApp' : 'TH / LINE'}
+                </span>
+              </div>
+              <div className="p-3.5">
+                <p className="truncate text-[11px] font-semibold text-[#059669]">
+                  {shop.categoryLabel}
+                </p>
+                <h3 className="mt-0.5 truncate text-sm font-bold text-[#0B2923]">
+                  {isEn && shop.nameEn ? shop.nameEn : shop.name}
+                </h3>
+                <p className="mt-1 flex items-center justify-between text-[11px] text-slate-500">
+                  <span className="truncate">{shop.district}</span>
+                  <span className="shrink-0 font-bold text-[#059669] group-hover:underline">
+                    {isEn ? 'Preview →' : 'ทดลองเล่น →'}
+                  </span>
+                </p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </section>
+
       {/* Pricing Section */}
       <section id="pricing" className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="text-center">
@@ -887,8 +1010,117 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
         </div>
       </section>
 
+      {/* 60-Second Free Custom Demo Request Builder */}
+      <section id="free-demo-form" className="mx-auto max-w-4xl px-4 pb-16 sm:px-6">
+        <div className="rounded-[2rem] border border-emerald-200 bg-[#0B2923] p-6 text-white shadow-xl sm:p-8">
+          <div className="max-w-2xl">
+            <p className="text-xs font-bold tracking-[0.16em] text-emerald-300 uppercase">
+              {isEn ? 'Zero-Risk 24h Preview' : 'ขอทำเว็บตัวอย่างฟรีใน 24 ชม.'}
+            </p>
+            <h2 className="mt-1 text-2xl font-bold sm:text-3xl">
+              {isEn
+                ? 'Want to See Your Own Business Live First? Takes 30 Seconds.'
+                : 'อยากเห็นหน้าเว็บของร้านคุณเองบนมือถือ? กรอก 3 ช่องส่งให้เราทำตัวอย่างฟรี!'}
+            </h2>
+            <p className="mt-1.5 text-xs text-emerald-100/80 sm:text-sm">
+              {isEn
+                ? 'Fill in your business name & link below — we generate your ready-to-send brief and reply with a working live demo link.'
+                : 'กรอกชื่อร้านและประเภทธุรกิจ ระบบจะจัดข้อความให้กดส่งเข้า LINE หรืออีเมลได้ทันที ไม่มีค่าใช้จ่ายใดๆ ครับ'}
+            </p>
+          </div>
+
+          <div className="mt-6 grid gap-3 sm:grid-cols-3">
+            <input
+              type="text"
+              value={reqBizName}
+              onChange={(e) => setReqBizName(e.target.value)}
+              placeholder={isEn ? 'Business Name (e.g. Blue Bay Dive)' : 'ชื่อร้าน / ธุรกิจของคุณ'}
+              className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-3 text-xs text-white placeholder:text-emerald-100/60 focus:border-emerald-400 focus:outline-none"
+            />
+            <input
+              type="text"
+              value={reqBizType}
+              onChange={(e) => setReqBizType(e.target.value)}
+              placeholder={isEn ? 'Type (Cafe / Dive / Villa / Salon)' : 'ประเภท (คาเฟ่ / คลินิก / วิลล่า / ทัวร์)'}
+              className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-3 text-xs text-white placeholder:text-emerald-100/60 focus:border-emerald-400 focus:outline-none"
+            />
+            <input
+              type="text"
+              value={reqBizLink}
+              onChange={(e) => setReqBizLink(e.target.value)}
+              placeholder={isEn ? 'Instagram / Google Maps / Website' : 'ลิงก์เพจ FB / IG / Google Maps'}
+              className="rounded-xl border border-white/20 bg-white/10 px-3.5 py-3 text-xs text-white placeholder:text-emerald-100/60 focus:border-emerald-400 focus:outline-none"
+            />
+          </div>
+
+          <div className="mt-4 flex flex-wrap gap-2.5">
+            {isEn ? (
+              <>
+                <a
+                  href={customEmailHref}
+                  className="inline-flex items-center gap-2 rounded-2xl bg-emerald-500 px-5 py-3 text-xs font-bold text-white transition hover:bg-emerald-400 sm:text-sm"
+                >
+                  <Mail className="h-4 w-4" />
+                  Send Free Demo Request via Email
+                </a>
+                <a
+                  href={AGENCY_CONFIG.contactLineUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#05b34c] sm:text-sm"
+                >
+                  Chat on LINE (Thailand)
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+              </>
+            ) : (
+              <>
+                <a
+                  href={AGENCY_CONFIG.contactLineUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-2xl bg-[#06C755] px-5 py-3 text-xs font-bold text-white transition hover:bg-[#05b34c] sm:text-sm"
+                >
+                  แอด LINE ({AGENCY_CONFIG.contactLineId}) ขอตัวอย่างฟรี
+                  <ExternalLink className="h-4 w-4" />
+                </a>
+                <a
+                  href={customLineShareHref}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-2xl bg-emerald-600 px-4 py-3 text-xs font-bold text-white transition hover:bg-emerald-500 sm:text-sm"
+                >
+                  ส่งข้อความนี้ผ่าน LINE
+                </a>
+                <a
+                  href={customEmailHref}
+                  className="inline-flex items-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-xs font-bold text-white transition hover:bg-white/20 sm:text-sm"
+                >
+                  <Mail className="h-4 w-4" />
+                  ส่งทางอีเมล
+                </a>
+              </>
+            )}
+            <button
+              type="button"
+              onClick={handleCopyReq}
+              className="inline-flex items-center gap-1.5 rounded-2xl border border-white/25 bg-white/10 px-4 py-3 text-xs font-bold text-emerald-100 transition hover:bg-white/20"
+            >
+              {copiedReq ? <Check className="h-4 w-4 text-emerald-300" /> : <Copy className="h-4 w-4" />}
+              {copiedReq
+                ? isEn
+                  ? 'Brief Copied!'
+                  : 'คัดลอกข้อความแล้ว!'
+                : isEn
+                  ? 'Copy Brief'
+                  : 'คัดลอกข้อความ'}
+            </button>
+          </div>
+        </div>
+      </section>
+
       {/* Footer */}
-      <footer className="border-t border-slate-200 bg-white py-8 text-center text-xs text-slate-500">
+      <footer className="border-t border-slate-200 bg-white pb-20 pt-8 text-center text-xs text-slate-500 sm:pb-8">
         <p className="font-semibold text-[#0B2923]">
           {AGENCY_CONFIG.brandName} ({AGENCY_CONFIG.brandNameTh})
         </p>
@@ -933,6 +1165,28 @@ export function AgencyHome({ initialLang = 'th', onNavigate }: AgencyHomeProps) 
           )}
         </p>
       </footer>
+
+      {/* Sticky Mobile Bottom CTA Bar */}
+      <div className="no-print fixed right-0 bottom-0 left-0 z-40 border-t border-slate-200 bg-white/95 px-3 py-2.5 shadow-lg backdrop-blur-md sm:hidden">
+        <div className="flex items-center justify-between gap-2">
+          <div className="min-w-0">
+            <p className="truncate text-xs font-bold text-[#0B2923]">
+              {isEn ? 'Free Custom Demo First' : 'ทำเว็บตัวอย่างให้ดูก่อนฟรี'}
+            </p>
+            <p className="truncate text-[10px] text-slate-500">
+              {isEn ? 'From $49 / ฿990 • $0/mo' : 'เริ่ม 990฿ จ่ายครั้งเดียวจบ'}
+            </p>
+          </div>
+          <a
+            href={isEn ? mailtoUrl : AGENCY_CONFIG.contactLineUrl}
+            target={isEn ? undefined : '_blank'}
+            rel={isEn ? undefined : 'noreferrer'}
+            className="shrink-0 rounded-xl bg-[#059669] px-4 py-2 text-xs font-bold text-white shadow-xs"
+          >
+            {isEn ? 'Request Free Demo' : 'ทักขอตัวอย่างฟรี'}
+          </a>
+        </div>
+      </div>
     </div>
   );
 }

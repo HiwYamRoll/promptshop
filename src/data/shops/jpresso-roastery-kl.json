@@ -1,0 +1,53 @@
+{
+  "slug": "jpresso-roastery-kl",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Jpresso Coffee Roastery KL",
+  "nameEn": "Jpresso Coffee Roastery KL — Kuala Lumpur • Malaysia",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Jpresso Coffee Roastery KL in Kuala Lumpur • Malaysia — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Specialty Roastery • KL • Kuala Lumpur • Malaysia",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Kuala Lumpur • Malaysia",
+  "district": "Kuala Lumpur • Malaysia",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+60 11 4036 6833",
+  "whatsappNumber": "+601140366833",
+  "contactEmail": "jpresso.my@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "jp-1",
+      "category": "Fresh Roasted Beans",
+      "name": "House Espresso Blend (500g Whole/Ground)",
+      "price": 19,
+      "description": "Roasted fresh weekly in Kuala Lumpur — velvety cocoa & roasted almond notes.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "jp-2",
+      "category": "Single Origin",
+      "name": "Ethiopia Yirgacheffe Filter Roast (250g)",
+      "price": 14,
+      "description": "Bright floral jasmine & sweet stone fruit profile.",
+      "image": "./images/cafe-signature.jpg",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

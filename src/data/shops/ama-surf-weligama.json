@@ -1,0 +1,66 @@
+{
+  "slug": "ama-surf-weligama",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "package",
+  "name": "Ama Surf Camp Weligama",
+  "nameEn": "Ama Surf Camp Weligama — Weligama • Mirissa Sri Lanka",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Weligama • Mirissa Sri Lanka — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Weligama • Mirissa Sri Lanka",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Weligama • Mirissa Sri Lanka (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Weligama • Mirissa Sri Lanka",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+94 71 759 9973",
+  "whatsappNumber": "+94717599973",
+  "contactEmail": "info@amasurfcamp.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "ama-surf-weligama-1",
+      "name": "1-Night Surf Camp Stay + Lesson + Breakfast",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 89,
+      "priceWeekend": 89,
+      "maxGuests": 1,
+      "extraGuestFee": 89,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "ama-surf-weligama-2",
+      "name": "7-Night All-Inclusive Weligama Surf Camp",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 590,
+      "priceWeekend": 590,
+      "maxGuests": 1,
+      "extraGuestFee": 590,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

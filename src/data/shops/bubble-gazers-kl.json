@@ -1,0 +1,66 @@
+{
+  "slug": "bubble-gazers-kl",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "Bubble Gazers Dive Travel",
+  "nameEn": "Bubble Gazers Dive Travel — Kuala Lumpur • Redang • Tioman",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Kuala Lumpur • Redang • Tioman — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Kuala Lumpur • Redang • Tioman",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Kuala Lumpur • Redang • Tioman (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Kuala Lumpur • Redang • Tioman",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+60 12 550 1227",
+  "whatsappNumber": "+60125501227",
+  "contactEmail": "bubblegazers@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "bubble-gazers-kl-1",
+      "name": "3D2N Tioman / Redang Fun Dive Package",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 290,
+      "priceWeekend": 290,
+      "maxGuests": 1,
+      "extraGuestFee": 290,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "bubble-gazers-kl-2",
+      "name": "PADI Open Water Island Getaway Package",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 380,
+      "priceWeekend": 380,
+      "maxGuests": 1,
+      "extraGuestFee": 380,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

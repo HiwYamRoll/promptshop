@@ -1,0 +1,59 @@
+{
+  "slug": "sor-dejdamrong-phuket",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Sor Dejdamrong Muay Thai",
+  "nameEn": "Sor Dejdamrong Muay Thai — Kathu • Phuket",
+  "tagline": "Direct class passes, private coaching & session bookings at Sor Dejdamrong Muay Thai (Kathu • Phuket) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "World Champion Muay Thai • Kathu • Phuket",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Kathu • Phuket (Exact map pin & transfer details confirmed in chat)",
+  "district": "Kathu • Phuket",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+66 98 949 8703",
+  "whatsappNumber": "+66989498703",
+  "contactEmail": "Sordejdamrongmuaythaigym@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Sor Dejdamrong Muay Thai (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#1F1412",
+    "accent": "#C2410C",
+    "surface": "#FAF6F2",
+    "ink": "#1F1412"
+  },
+  "bookingTimeSlots": [
+    "08:00 Morning Group",
+    "11:00 Private 1-on-1",
+    "16:00 Afternoon Group"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "sdm-1",
+      "category": "Classes",
+      "name": "Group Muay Thai Session (All Levels)",
+      "price": 500,
+      "durationMinutes": 90,
+      "description": "Train under former ONE & Lumpinee World Champion Kru Rong team in Kathu.",
+      "badge": "Champion Gym",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "sdm-2",
+      "category": "Private",
+      "name": "Private 1-on-1 Technical Session",
+      "price": 1200,
+      "durationMinutes": 60,
+      "description": "Master fight IQ, timing, and authentic Muay Thai combinations.",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

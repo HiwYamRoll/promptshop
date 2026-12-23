@@ -1,0 +1,64 @@
+{
+  "slug": "oceantribe-siargao",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "OceanTribe Dive Siargao",
+  "nameEn": "OceanTribe Dive Siargao — Siargao Island • Philippines",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Siargao Island • Philippines — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Siargao Island • Philippines",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Siargao Island • Philippines (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Siargao Island • Philippines",
+  "openHours": "Daily 07:30 – 19:30",
+  "contactEmail": "oceantribeph@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "oceantribe-siargao-1",
+      "name": "Blue Cathedral & Reef 2-Dive Boat Trip",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 85,
+      "priceWeekend": 85,
+      "maxGuests": 1,
+      "extraGuestFee": 85,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "oceantribe-siargao-2",
+      "name": "SSI Open Water Certification (3 Days)",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 360,
+      "priceWeekend": 360,
+      "maxGuests": 1,
+      "extraGuestFee": 360,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

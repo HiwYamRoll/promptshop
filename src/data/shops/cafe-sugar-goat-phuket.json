@@ -1,0 +1,65 @@
+{
+  "slug": "cafe-sugar-goat-phuket",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Cafe Sugar Goat Phuket",
+  "nameEn": "Cafe Sugar Goat Phuket — Boat Avenue • Phuket",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Cafe Sugar Goat Phuket in Boat Avenue • Phuket — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Bakery, Brunch & Custom Cakes • Boat Avenue • Phuket",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Boat Avenue • Phuket",
+  "district": "Boat Avenue • Phuket",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 84 458 1360",
+  "whatsappNumber": "+66844581360",
+  "contactEmail": "sugargoatcompany@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Cafe Sugar Goat Phuket (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "csg-1",
+      "category": "Brunch & Coffee",
+      "name": "Signature Iced Oat Latte + Brioche Toast",
+      "price": 290,
+      "description": "Artisan house roast paired with warm butter brioche brunch.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Bestseller",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "csg-2",
+      "category": "Custom Cakes",
+      "name": "Custom Celebration Cake Pre-Order (1.5 lb)",
+      "price": 1450,
+      "description": "Order custom birthday or villa party cakes directly on WhatsApp.",
+      "image": "./images/cafe-signature.jpg",
+      "badge": "Pre-Order",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "csg-3",
+      "category": "Pastries",
+      "name": "Assorted Bakery Box (4 pcs)",
+      "price": 420,
+      "description": "Fresh morning croissants, brownies & seasonal tarts for Boat Avenue pickup.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "chaloklum-diving-kpg",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "trip",
+  "name": "Chaloklum Diving Koh Phangan",
+  "nameEn": "Chaloklum Diving Koh Phangan — Chaloklum • Koh Phangan",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in Chaloklum • Koh Phangan — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • Chaloklum • Koh Phangan",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Chaloklum • Koh Phangan (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "Chaloklum • Koh Phangan",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+66 94 695 6305",
+  "whatsappNumber": "+66946956305",
+  "contactEmail": "chaloklumdiving@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Chaloklum Diving Koh Phangan (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "chaloklum-diving-kpg-1",
+      "name": "Sail Rock 2-Dive Speedboat Trip",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 3400,
+      "priceWeekend": 3400,
+      "maxGuests": 1,
+      "extraGuestFee": 3400,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "chaloklum-diving-kpg-2",
+      "name": "PADI Open Water Certification Course",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 12900,
+      "priceWeekend": 12900,
+      "maxGuests": 1,
+      "extraGuestFee": 12900,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

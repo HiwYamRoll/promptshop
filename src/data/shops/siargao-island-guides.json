@@ -1,0 +1,64 @@
+{
+  "slug": "siargao-island-guides",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "charter",
+  "name": "Siargao Island Guides & Tours",
+  "nameEn": "Siargao Island Guides & Tours — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Siargao Island • Philippines — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Siargao Island • Philippines",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Siargao Island • Philippines Marina / Pier Departure",
+  "district": "Siargao Island • Philippines",
+  "openHours": "Daily 08:00 – 20:00",
+  "contactEmail": "siargao.guides@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "siargao-island-guides-1",
+      "name": "Private Tri-Island Hopping (Naked, Daku & Guyam)",
+      "subtitle": "Base rate up to 4 guests (+20 per extra guest)",
+      "priceWeekday": 145,
+      "priceWeekend": 160,
+      "maxGuests": 4,
+      "extraGuestFee": 20,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "siargao-island-guides-2",
+      "name": "Private Sugba Lagoon + Land Tour Full Day",
+      "subtitle": "Up to 4 guests — sunset & golden hour cruising",
+      "priceWeekday": 120,
+      "priceWeekend": 132,
+      "maxGuests": 4,
+      "extraGuestFee": 20,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}

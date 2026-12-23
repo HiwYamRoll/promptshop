@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { getShopBySlug } from './data/shops';
+import { getShopBySlugSync, loadShopBySlug } from './data/shops';
+import type { ShopConfig } from './lib/site-schema';
 import { AgencyHome } from './pages/AgencyHome';
 import { CafeMenuTemplate } from './templates/CafeMenuTemplate';
 import { ClinicSalonTemplate } from './templates/ClinicSalonTemplate';
@@ -26,6 +27,15 @@ function parseHashRoute(hash: string): {
 
 export function App() {
   const [hash, setHash] = useState<string>(() => window.location.hash || '#/');
+  const parsed = parseHashRoute(hash);
+  const slug = parsed.slug;
+
+  const [loadedShop, setLoadedShop] = useState<ShopConfig | undefined>(() =>
+    slug ? getShopBySlugSync(slug) : undefined,
+  );
+  const [loadingSlug, setLoadingSlug] = useState<string | null>(() =>
+    slug && !getShopBySlugSync(slug) ? slug : null,
+  );
 
   useEffect(() => {
     const onHashChange = () => {
@@ -36,33 +46,72 @@ export function App() {
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
 
+  useEffect(() => {
+    if (!slug) {
+      setLoadedShop(undefined);
+      setLoadingSlug(null);
+      return;
+    }
+
+    const syncHit = getShopBySlugSync(slug);
+    if (syncHit) {
+      setLoadedShop(syncHit);
+      setLoadingSlug(null);
+      return;
+    }
+
+    let cancelled = false;
+    setLoadingSlug(slug);
+    loadShopBySlug(slug)
+      .then((shop) => {
+        if (!cancelled) {
+          setLoadedShop(shop);
+          setLoadingSlug(null);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setLoadedShop(undefined);
+          setLoadingSlug(null);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
+
   const navigate = useCallback((nextHash: string) => {
     window.location.hash = nextHash;
   }, []);
-
-  const parsed = parseHashRoute(hash);
 
   if (parsed.route === 'invoice') {
     return <InvoiceGenerator onNavigate={navigate} />;
   }
 
-  if (parsed.route === 'poster' && parsed.slug) {
-    const shop = getShopBySlug(parsed.slug);
-    if (shop) {
-      return <QrPosterPage shop={shop} onNavigate={navigate} />;
+  if ((parsed.route === 'poster' || parsed.route === 'shop') && slug) {
+    if (loadingSlug === slug) {
+      return (
+        <div className="flex min-h-screen items-center justify-center bg-[#F8FAFC] text-[#0B2923]">
+          <div className="text-center">
+            <div className="mx-auto h-9 w-9 animate-spin rounded-full border-2 border-emerald-200 border-t-[#059669]" />
+            <p className="mt-3 text-xs font-semibold text-slate-500">Loading storefront...</p>
+          </div>
+        </div>
+      );
     }
-  }
 
-  if (parsed.route === 'shop' && parsed.slug) {
-    const shop = getShopBySlug(parsed.slug);
-    if (shop) {
-      if (shop.template === 'cafe-menu') {
-        return <CafeMenuTemplate shop={shop} onNavigate={navigate} />;
+    if (loadedShop && loadedShop.slug === slug) {
+      if (parsed.route === 'poster') {
+        return <QrPosterPage shop={loadedShop} onNavigate={navigate} />;
       }
-      if (shop.template === 'clinic-salon') {
-        return <ClinicSalonTemplate shop={shop} onNavigate={navigate} />;
+      if (loadedShop.template === 'cafe-menu') {
+        return <CafeMenuTemplate shop={loadedShop} onNavigate={navigate} />;
       }
-      return <SalePageTemplate shop={shop} onNavigate={navigate} />;
+      if (loadedShop.template === 'clinic-salon') {
+        return <ClinicSalonTemplate shop={loadedShop} onNavigate={navigate} />;
+      }
+      return <SalePageTemplate shop={loadedShop} onNavigate={navigate} />;
     }
   }
 

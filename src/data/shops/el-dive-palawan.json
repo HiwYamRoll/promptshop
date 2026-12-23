@@ -1,0 +1,66 @@
+{
+  "slug": "el-dive-palawan",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "USD",
+  "unitLabelEn": "trip",
+  "name": "El Dive Palawan",
+  "nameEn": "El Dive Palawan — El Nido • Palawan PH",
+  "tagline": "Direct small-group scuba, freediving & boat adventures in El Nido • Palawan PH — live group quote & 1-tap WhatsApp booking with 0% OTA markup.",
+  "categoryLabel": "Dive & Marine Center • El Nido • Palawan PH",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "El Nido • Palawan PH (Meeting point & hotel pickup details confirmed via WhatsApp)",
+  "district": "El Nido • Palawan PH",
+  "openHours": "Daily 07:30 – 19:30",
+  "phone": "+63 999 171 2915",
+  "whatsappNumber": "+639991712915",
+  "contactEmail": "info.eldive@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#0B2F3A",
+    "accent": "#0EA5A4",
+    "surface": "#F4F9FA",
+    "ink": "#0B2F3A"
+  },
+  "highlights": [
+    "0% OTA Commission Direct Pricing",
+    "Instant WhatsApp Availability Check",
+    "Live Group Size & Deposit Calculator",
+    "Edit Seasonal Rates via Google Sheet"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "el-dive-palawan-1",
+      "name": "Certified Diver 3-Dive Bacuit Bay Boat",
+      "subtitle": "Per diver — includes certified guide, boat transfers, tanks, weights & lunch",
+      "priceWeekday": 85,
+      "priceWeekend": 85,
+      "maxGuests": 1,
+      "extraGuestFee": 85,
+      "depositPercent": 30,
+      "highlights": [
+        "Small buddy groups (max 4 divers per guide)",
+        "Fresh lunch, fruits, water & surface snacks onboard",
+        "Zero third-party booking fees"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "el-dive-palawan-2",
+      "name": "Discover Scuba Diving (Beginners — 2 Dives)",
+      "subtitle": "Per diver — full rental gear, instruction & digital certification options",
+      "priceWeekday": 99,
+      "priceWeekend": 99,
+      "maxGuests": 1,
+      "extraGuestFee": 99,
+      "depositPercent": 30,
+      "highlights": [
+        "Experienced multilingual instructors",
+        "Well-serviced equipment included",
+        "Flexible start dates every week"
+      ],
+      "recommended": false
+    }
+  ]
+}

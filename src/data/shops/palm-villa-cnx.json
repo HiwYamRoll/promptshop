@@ -1,0 +1,56 @@
+{
+  "slug": "palm-villa-cnx",
+  "template": "cafe-menu",
+  "defaultLang": "en",
+  "currency": "THB",
+  "name": "Palm Villa Chiang Mai",
+  "nameEn": "Palm Villa Chiang Mai — Chiang Mai • Thailand",
+  "tagline": "Mobile QR menu & direct WhatsApp pre-ordering for Palm Villa Chiang Mai in Chiang Mai • Thailand — zero app downloads, zero delivery commissions.",
+  "categoryLabel": "Garden Café & Boutique Resort • Chiang Mai • Thailand",
+  "heroImage": "./images/cafe-hero.jpg",
+  "secondaryImage": "./images/cafe-signature.jpg",
+  "address": "Chiang Mai • Thailand",
+  "district": "Chiang Mai • Thailand",
+  "openHours": "Daily 08:00 – 21:00",
+  "phone": "+66 64 597 6494",
+  "whatsappNumber": "+66645976494",
+  "contactEmail": "palmvillacnx@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Palm Villa Chiang Mai (Demo)",
+  "bilingual": true,
+  "theme": {
+    "primary": "#231914",
+    "accent": "#B45309",
+    "surface": "#FAF6F0",
+    "ink": "#231914"
+  },
+  "highlights": [
+    "Scan QR & Order via WhatsApp",
+    "0% Delivery App Commission",
+    "Edit Menu & Sold-Out Live via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "pvc-1",
+      "category": "Garden Dining",
+      "name": "Northern Thai Khao Soi & Craft Iced Coffee Set",
+      "price": 240,
+      "description": "Enjoy authentic homemade Chiang Mai flavors in a lush palm garden.",
+      "image": "./images/cafe-hero.jpg",
+      "badge": "Popular",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "pvc-2",
+      "category": "Boutique Stay",
+      "name": "Garden Suite Direct Stay Inquiry (Per Night)",
+      "price": 2400,
+      "description": "Book directly via WhatsApp for complimentary breakfast & zero OTA fees.",
+      "image": "./images/villa-hero.jpg",
+      "badge": "Direct Rate",
+      "available": true,
+      "recommended": true
+    }
+  ]
+}

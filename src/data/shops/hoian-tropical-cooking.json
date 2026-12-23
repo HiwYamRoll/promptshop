@@ -1,0 +1,56 @@
+{
+  "slug": "hoian-tropical-cooking",
+  "template": "clinic-salon",
+  "defaultLang": "en",
+  "currency": "USD",
+  "name": "Hoi An Tropical Cooking Tours",
+  "nameEn": "Hoi An Tropical Cooking Tours — Hoi An • Vietnam",
+  "tagline": "Direct class passes, private coaching & session bookings at Hoi An Tropical Cooking Tours (Hoi An • Vietnam) — reserve your spot in 30 seconds on WhatsApp.",
+  "categoryLabel": "Cooking & Cycling Tour • Hoi An • Vietnam",
+  "heroImage": "./images/cafe-hero.jpg",
+  "address": "Hoi An • Vietnam (Exact map pin & transfer details confirmed in chat)",
+  "district": "Hoi An • Vietnam",
+  "openHours": "Daily 07:30 – 20:00",
+  "phone": "+84 905 609 469",
+  "whatsappNumber": "+84905609469",
+  "contactEmail": "hoiantropical.cookingtour@gmail.com",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A1E",
+    "accent": "#2E7D32",
+    "surface": "#F5F8F5",
+    "ink": "#132A1E"
+  },
+  "bookingTimeSlots": [
+    "08:30 Morning Market & Cycle",
+    "14:30 Afternoon Cooking"
+  ],
+  "highlights": [
+    "0% Commission Direct Rates",
+    "30-Sec WhatsApp Slot Booking",
+    "Edit Schedule & Promos via Google Sheet"
+  ],
+  "items": [
+    {
+      "id": "htc-1",
+      "category": "Small Group",
+      "name": "Countryside Cycling + Market + 4-Dish Cooking",
+      "price": 38,
+      "durationMinutes": 270,
+      "description": "Ride through peaceful Tra Que herb gardens and cook Cao Lau, Spring Rolls & Banh Xeo.",
+      "badge": "Top Rated",
+      "available": true,
+      "recommended": true
+    },
+    {
+      "id": "htc-2",
+      "category": "Private",
+      "name": "Private Hoi An Culinary Tour (2 Guests)",
+      "price": 98,
+      "durationMinutes": 270,
+      "description": "Dedicated local chef & tailored vegan/gluten-free menu available.",
+      "available": true,
+      "recommended": false
+    }
+  ]
+}

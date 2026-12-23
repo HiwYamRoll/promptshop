@@ -1,0 +1,68 @@
+{
+  "slug": "yachtale-phuket",
+  "template": "sale-page",
+  "defaultLang": "en",
+  "currency": "THB",
+  "unitLabelEn": "charter",
+  "name": "Yachtale Phuket Catamarans",
+  "nameEn": "Yachtale Phuket Catamarans — Private Yacht & Boat Charters",
+  "tagline": "Private luxury catamarans, speedboats & island hopping charters in Phuket • Andaman Sea — calculate exact boat rate & book direct on WhatsApp.",
+  "categoryLabel": "Private Charter • Phuket • Andaman Sea",
+  "heroImage": "./images/tourism-hero.jpg",
+  "address": "Phuket • Andaman Sea Marina / Pier Departure",
+  "district": "Phuket • Andaman Sea",
+  "openHours": "Daily 08:00 – 20:00",
+  "phone": "+66 84 249 8742",
+  "whatsappNumber": "+66842498742",
+  "contactEmail": "yachtalephuket@gmail.com",
+  "promptPayTarget": "0899999999",
+  "promptPayAccountName": "Yachtale Phuket Catamarans (Demo)",
+  "bilingual": false,
+  "theme": {
+    "primary": "#132A34",
+    "accent": "#D95D39",
+    "surface": "#F8F5F0",
+    "ink": "#132A34"
+  },
+  "highlights": [
+    "Save 15–25% vs Charter Brokers",
+    "Live Group Size & Deposit Estimator",
+    "1-Tap WhatsApp Captain Confirmation",
+    "Supports Custom Sunset & BBQ Add-ons"
+  ],
+  "items": [],
+  "salePackages": [
+    {
+      "id": "yachtale-phuket-1",
+      "name": "Full-Day Private Sailing Catamaran (Phi Phi / Racha)",
+      "subtitle": "Base rate up to 8 guests (+1200 per extra guest)",
+      "priceWeekday": 24900,
+      "priceWeekend": 27390,
+      "maxGuests": 8,
+      "extraGuestFee": 1200,
+      "depositPercent": 30,
+      "highlights": [
+        "Private boat, captain, crew, fuel & soft drinks",
+        "Snorkeling gear, towels & seasonal tropical fruit",
+        "Customizable island itinerary"
+      ],
+      "recommended": true
+    },
+    {
+      "id": "yachtale-phuket-2",
+      "name": "Half-Day Promthep Cape Sunset Sail",
+      "subtitle": "Up to 8 guests — sunset & golden hour cruising",
+      "priceWeekday": 16900,
+      "priceWeekend": 18590,
+      "maxGuests": 8,
+      "extraGuestFee": 1200,
+      "depositPercent": 30,
+      "highlights": [
+        "Bluetooth sound system & chilled cooler onboard",
+        "Ideal for birthdays, couples & private groups",
+        "Direct operator pricing"
+      ],
+      "recommended": false
+    }
+  ]
+}
